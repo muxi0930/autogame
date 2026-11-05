@@ -6,22 +6,24 @@
 
 2026-11-05 后续实现增加了地图/战斗 Skill（通用 Skill 共九个）、拓扑地图与路径建议、任务/覆盖/资源/战斗采样、技能候选与回归记录、通用 Skill 提案、离线知识审计、知识对照报告、三种辅助角色和控制权交接。**本轮按要求暂不验证，新增实现及受影响的旧功能均未重新运行测试。** [扩展流程](docs/extended-workflows.md) 和 [协作约定](docs/agents.md) 给出实际调用格式；[实施状态](docs/implementation-report.md#后续规划实现本轮未验证) 区分历史验收与当前代码。
 
+开发期间的临时游戏项目及其本地运行数据已清理，仓库不预置已接入游戏。使用前按下述步骤创建自己的游戏项目；文档中的历史验收记录不表示当前仍保留对应游戏与原始证据。
+
 ## 使用
 
 ```sh
 source "/Users/zhui/Work/p/Codex-workspace/py3venv/bin/activate"
 python3 "/Users/zhui/Work/p/autogame/tools/gamectl/gamectl.py" devices
-python3 "/Users/zhui/Work/p/autogame/tools/gamectl/gamectl.py" status --device "127.0.0.1:16384"
+python3 "/Users/zhui/Work/p/autogame/tools/gamectl/gamectl.py" status --device "<ADB_SERIAL>"
 ```
 
-首次接入：`game init --game ID --name 名称`，然后 `game configure --game ID --device SERIAL --package PACKAGE`，工具从设备核实包名与版本，不预填玩法知识。MuMu 的 ADB 端口以当前实例为准。
+首次接入：`game init --game ID --name 名称`，然后 `game configure --game ID --device SERIAL --package PACKAGE`，工具从设备核实包名与版本，不预填玩法知识。示例中的 `<GAME_ID>`、`<ADB_SERIAL>` 需替换为新建游戏 ID 和实际设备标识。
 
 运行带独立限时监督的全新游戏会话：
 
 ```sh
 source "/Users/zhui/Work/p/Codex-workspace/py3venv/bin/activate"
 python3 "/Users/zhui/Work/p/autogame/tools/gamectl/gamectl.py" run \
-  --game "game-001" --device "127.0.0.1:16384" \
+  --game "<GAME_ID>" --device "<ADB_SERIAL>" \
   --goal "读取已有知识，自主完成当前另一个普通游戏任务，并保留完成证据"
 ```
 
