@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "game-profile",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "game_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "platform": {
+      "const": "android"
+    },
+    "package_name": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "game_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "device_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "control_mode": {
+      "const": "adb"
+    },
+    "knowledge_version": {
+      "type": "integer",
+      "minimum": 1
+    }
+  },
+  "required": [
+    "game_id",
+    "name",
+    "package_name",
+    "game_version",
+    "device_id"
+  ]
+}

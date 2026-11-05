@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "knowledge",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "statement": {
+      "type": "string"
+    },
+    "game_id": {
+      "type": "string"
+    },
+    "game_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "status": {
+      "enum": [
+        "hypothesis",
+        "probable",
+        "confirmed",
+        "rejected"
+      ]
+    },
+    "applicable_conditions": {
+      "type": "object"
+    },
+    "experiments": {
+      "type": "array"
+    },
+    "verified_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "evidence": {
+      "type": "array"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "unresolved_conflicts": {
+      "type": "array"
+    }
+  },
+  "required": [
+    "id",
+    "statement",
+    "game_id",
+    "status",
+    "applicable_conditions",
+    "experiments",
+    "verified_count",
+    "evidence",
+    "revision"
+  ]
+}

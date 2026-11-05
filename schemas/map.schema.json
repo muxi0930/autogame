@@ -1,0 +1,178 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Evidence-backed game map",
+  "type": "object",
+  "properties": {
+    "map_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "scope": {
+      "enum": [
+        "structure",
+        "instance"
+      ]
+    },
+    "instance_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "game_id": {
+      "type": "string"
+    },
+    "game_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "expected_revision": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "coordinate_system": {
+      "enum": [
+        "topological",
+        "estimated",
+        "world"
+      ]
+    },
+    "known_total_regions": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "total_observation_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "title": "Map node",
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "position": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "number"
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "position_basis": {
+            "type": "string"
+          },
+          "explored": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "observation_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "id",
+          "type",
+          "explored",
+          "position"
+        ]
+      }
+    },
+    "connections": {
+      "type": "array",
+      "items": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "title": "Directed connection",
+        "type": "object",
+        "properties": {
+          "from": {
+            "type": "string"
+          },
+          "to": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "unknown",
+              "hypothesis",
+              "probable",
+              "confirmed",
+              "blocked"
+            ]
+          },
+          "bidirectional": {
+            "type": "boolean"
+          },
+          "observation_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "experiments": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "applicable_conditions": {
+            "type": "object"
+          },
+          "unresolved_conflicts": {
+            "type": "array"
+          },
+          "conflict_resolution": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "from",
+          "to",
+          "status"
+        ]
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "map_id",
+    "scope",
+    "coordinate_system",
+    "nodes",
+    "connections"
+  ]
+}

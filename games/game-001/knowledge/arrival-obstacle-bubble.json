@@ -1,0 +1,28 @@
+{
+  "id": "arrival-obstacle-bubble",
+  "statement": "在2.89.0码头初始清理引导、首个绿色草丛气泡标8且顶部计数270的实测中，点击黄色箭头指向气泡一次后进入房屋剧情；跳过剧情后显示资源262及修复喷泉的新引导，支持草丛清理完成并消耗8。即时截图可能仍是原画面，应重新观察核实，不能立即重复点击。原草丛消失为场景推进和扣费的联合推断，未捕捉同机位消失帧；不外推其他障碍和费用，资源正式名称未知。",
+  "status": "probable",
+  "applicable_conditions": {
+    "scene": "arrival_tutorial",
+    "interaction": "highlighted_obstacle_bubble",
+    "obstacle": "first_green_grass",
+    "displayed_cost": 8,
+    "before_resource_counter": 270
+  },
+  "experiments": [
+    "experiment-eeceda67c23f4627"
+  ],
+  "unresolved_conflicts": [],
+  "game_id": "game-001",
+  "game_version": "2.89.0",
+  "verified_count": 1,
+  "evidence": [
+    "/Users/zhui/Work/p/autogame/games/game-001/traces/session-b445fbb4b2ac4a30/observation-abfc4d82a32b4472.json",
+    "/Users/zhui/Work/p/autogame/games/game-001/traces/session-b445fbb4b2ac4a30/action-dfd9c2daf82a4b14.json",
+    "/Users/zhui/Work/p/autogame/games/game-001/traces/session-b445fbb4b2ac4a30/observation-fc6a82ee21be41ba.json",
+    "/Users/zhui/Work/p/autogame/games/game-001/traces/session-b445fbb4b2ac4a30/observation-abfc4d82a32b4472.png",
+    "/Users/zhui/Work/p/autogame/games/game-001/traces/session-b445fbb4b2ac4a30/observation-fc6a82ee21be41ba.png"
+  ],
+  "updated_at": "2026-11-05T07:16:44.746624+00:00",
+  "revision": 1
+}

@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "experiment",
+  "type": "object",
+  "properties": {
+    "experiment_id": {
+      "type": "string"
+    },
+    "game_id": {
+      "type": "string"
+    },
+    "game_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "hypothesis": {
+      "type": "string"
+    },
+    "conditions": {
+      "type": "object"
+    },
+    "before_observation_id": {
+      "type": "string"
+    },
+    "after_observation_id": {
+      "type": "string"
+    },
+    "action_id": {
+      "type": "string"
+    },
+    "result": {
+      "enum": [
+        "supported",
+        "refuted",
+        "inconclusive"
+      ]
+    },
+    "reason": {
+      "type": "string"
+    },
+    "evidence": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "experiment_id",
+    "game_id",
+    "hypothesis",
+    "conditions",
+    "before_observation_id",
+    "after_observation_id",
+    "action_id",
+    "result",
+    "evidence"
+  ]
+}

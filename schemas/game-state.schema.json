@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "game-state",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "game_id": {
+      "type": "string"
+    },
+    "session_id": {
+      "type": "string"
+    },
+    "device_id": {
+      "type": "string"
+    },
+    "controller_actor": {
+      "type": "string"
+    },
+    "package_name": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "active",
+        "ended",
+        "stopped",
+        "expired"
+      ]
+    },
+    "started_at": {
+      "type": "string"
+    },
+    "deadline_at": {
+      "type": "string"
+    },
+    "deadline_epoch": {
+      "type": "number"
+    },
+    "limits": {
+      "type": "object"
+    },
+    "observation_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "state_estimate": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "pending_action_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "unresolved_actions": {
+      "type": "array"
+    },
+    "recovery_required": {
+      "type": "boolean"
+    },
+    "active_task": {
+      "type": "object",
+      "required": [
+        "description",
+        "completion_criteria",
+        "completed_steps",
+        "result",
+        "evidence"
+      ],
+      "properties": {
+        "description": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "completion_criteria": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "completed_steps": {
+          "type": "array"
+        },
+        "result": {
+          "enum": [
+            null,
+            "success",
+            "failure",
+            "unknown"
+          ]
+        },
+        "evidence": {
+          "type": "array"
+        }
+      }
+    },
+    "blocked_reason": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "knowledge_used": {
+      "type": "array"
+    }
+  },
+  "required": [
+    "game_id",
+    "session_id",
+    "device_id",
+    "status",
+    "active_task",
+    "limits",
+    "deadline_epoch",
+    "pending_action_id",
+    "unresolved_actions"
+  ]
+}

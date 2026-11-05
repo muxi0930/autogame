@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "observation",
+  "type": "object",
+  "properties": {
+    "observation_id": {
+      "type": "string"
+    },
+    "screenshot_path": {
+      "type": "string"
+    },
+    "captured_at": {
+      "type": "string"
+    },
+    "started_at": {
+      "type": "string"
+    },
+    "device_id": {
+      "type": "string"
+    },
+    "package_name": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "width": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "height": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "rotation": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "orientation": {
+      "enum": [
+        "portrait",
+        "landscape"
+      ]
+    },
+    "coordinates": {
+      "type": "object"
+    },
+    "ui_tree": {
+      "type": [
+        "object",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "observation_id",
+    "screenshot_path",
+    "captured_at",
+    "device_id",
+    "width",
+    "height",
+    "coordinates"
+  ]
+}

@@ -2,7 +2,7 @@
 
 **项目目标：** 构建一套基于 Codex 的通用手机休闲游戏自主探索、学习、游玩和评估系统。
 
-**修订状态：** 已按分轮确认的设计决定整合，并采纳本地 Python CLI 执行方案。本次交付为实施规划，尚未开始程序开发或模拟器实测。领域术语见 [CONTEXT.md](CONTEXT.md)，重要决策见 [ADR-0001](docs/adr/0001-autonomous-game-learning.md) 与 [ADR-0002](docs/adr/0002-local-cli-control.md)。
+**修订状态：** 已按分轮确认的设计决定整合，并采纳本地 Python CLI 执行方案。2026-11-05 已实现首版核心工具与七个通用 Skill，并在 MuMu《梦幻魔法屋》完成两个不同引导任务的跨会话文件知识复用。实现、实测证据与尚未覆盖的验收项见 [实施报告](docs/implementation-report.md)；下文保留设计范围，不表示所有后续能力均已实现。领域术语见 [CONTEXT.md](CONTEXT.md)，重要决策见 [ADR-0001](docs/adr/0001-autonomous-game-learning.md) 与 [ADR-0002](docs/adr/0002-local-cli-control.md)。
 
 **核心技术路线：**
 - 决策引擎：Codex CLI / Codex App。
@@ -12,6 +12,8 @@
 - 手机控制：Android ADB / 无障碍服务。
 - 视觉感知：Codex 直接理解截图；OpenCV、OCR、UI Tree 和局部识别按实际需要补充。
 - 评估系统：任务完成验证、操作轨迹、探索率、成功率和效率分析。
+
+**后续实现状态（2026-11-05）：** 用户已授权补齐规划中的工具、流程、Skill 和配置，并明确暂不验证、感知与输入后端仍按需。本轮已补齐九个通用 Skill、地图记录与路由、完整评估采样、专属技能候选/回归/启用、通用提案、知识审计与对照、辅助角色和交接配置，并编写对应 Schema 与测试用例。所有本轮新增或修改内容均为“已实现、未验证”，不能沿用首版历史测试结果作为当前通过结论。第二款游戏与实际地图/战斗验收尚未进行，OCR、定位配准、持续触摸和多指等条件性扩展仍保留按需状态。具体交付映射见 [实施报告](docs/implementation-report.md#后续规划实现本轮未验证)，命令见 [扩展流程](docs/extended-workflows.md)。
 
 ---
 

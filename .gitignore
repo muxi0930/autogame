@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+build/
+dist/
+.DS_Store
+.skill-update.lock
+games/*/state/
+games/*/traces/
+games/*/evaluations/

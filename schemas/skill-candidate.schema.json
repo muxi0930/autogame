@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Game-specific skill candidate",
+  "type": "object",
+  "properties": {
+    "skill_id": {
+      "type": "string"
+    },
+    "reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "applicable_conditions": {
+      "type": "object"
+    },
+    "exit_conditions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "knowledge_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "required_cases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "observation_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "entrypoint": {
+      "type": "string"
+    },
+    "files": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "candidate_id": {
+      "type": "string"
+    },
+    "game_id": {
+      "type": "string"
+    },
+    "game_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "base_candidate_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "knowledge_revisions": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 1
+      }
+    },
+    "status": {
+      "const": "candidate"
+    }
+  },
+  "required": [
+    "skill_id",
+    "reason",
+    "applicable_conditions",
+    "exit_conditions",
+    "required_cases",
+    "observation_ids",
+    "entrypoint",
+    "files"
+  ]
+}

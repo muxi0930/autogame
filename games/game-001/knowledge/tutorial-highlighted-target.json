@@ -1,0 +1,25 @@
+{
+  "id": "tutorial-highlighted-target",
+  "statement": "在码头初始引导中，点击黄色箭头指向且有强调边缘的行李箱可收起该物体并推进引导。其他高亮目标可作为待验证交互候选，不能直接假定都具有相同行为。",
+  "status": "probable",
+  "applicable_conditions": {
+    "scene": "arrival_tutorial",
+    "interaction": "highlighted_target"
+  },
+  "experiments": [
+    "experiment-73ee5daeef0446cc"
+  ],
+  "unresolved_conflicts": [],
+  "game_id": "game-001",
+  "game_version": "2.89.0",
+  "verified_count": 1,
+  "evidence": [
+    "/Users/zhui/Work/p/autogame/games/game-001/traces/session-f74270a21f6941cd/observation-bd71dbf13c2f4a4a.json",
+    "/Users/zhui/Work/p/autogame/games/game-001/traces/session-f74270a21f6941cd/action-c8587425a9de4974.json",
+    "/Users/zhui/Work/p/autogame/games/game-001/traces/session-f74270a21f6941cd/observation-b2e99d5974b04d20.json",
+    "/Users/zhui/Work/p/autogame/games/game-001/traces/session-f74270a21f6941cd/observation-bd71dbf13c2f4a4a.png",
+    "/Users/zhui/Work/p/autogame/games/game-001/traces/session-f74270a21f6941cd/observation-b2e99d5974b04d20.png"
+  ],
+  "updated_at": "2026-11-05T07:10:37.420619+00:00",
+  "revision": 1
+}

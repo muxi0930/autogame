@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Paired knowledge comparison input",
+  "type": "object",
+  "properties": {
+    "baseline_session_id": {
+      "type": "string"
+    },
+    "knowledge_session_id": {
+      "type": "string"
+    },
+    "initial_observations": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "Start observations",
+      "type": "object",
+      "properties": {
+        "baseline": {
+          "type": "string"
+        },
+        "knowledge": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "baseline",
+        "knowledge"
+      ]
+    },
+    "initial_conditions": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "Start conditions",
+      "type": "object",
+      "properties": {
+        "baseline": {
+          "type": "object",
+          "required": [
+            "progress",
+            "resources",
+            "scene",
+            "difficulty"
+          ]
+        },
+        "knowledge": {
+          "type": "object",
+          "required": [
+            "progress",
+            "resources",
+            "scene",
+            "difficulty"
+          ]
+        }
+      },
+      "required": [
+        "baseline",
+        "knowledge"
+      ]
+    }
+  },
+  "required": [
+    "baseline_session_id",
+    "knowledge_session_id",
+    "initial_observations",
+    "initial_conditions"
+  ]
+}

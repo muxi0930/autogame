@@ -1,0 +1,185 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Gameplay measurement",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "kind": {
+      "enum": [
+        "task",
+        "resource",
+        "combat",
+        "coverage"
+      ]
+    },
+    "observation_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "expected_revision": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "description": {
+      "type": "string"
+    },
+    "completion_criteria": {
+      "type": "string"
+    },
+    "result": {
+      "enum": [
+        null,
+        "success",
+        "failure",
+        "unknown",
+        "victory",
+        "defeat",
+        "escaped"
+      ]
+    },
+    "resource": {
+      "type": "string"
+    },
+    "unit": {
+      "type": "string"
+    },
+    "acquired": {
+      "type": "number",
+      "minimum": 0
+    },
+    "spent": {
+      "type": "number",
+      "minimum": 0
+    },
+    "duration_seconds": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "started_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "ended_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "deaths": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "domain": {
+      "enum": [
+        "screens",
+        "regions"
+      ]
+    },
+    "known": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "explored": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "total": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    }
+  },
+  "required": [
+    "id",
+    "kind",
+    "observation_ids"
+  ],
+  "oneOf": [
+    {
+      "properties": {
+        "kind": {
+          "const": "task"
+        },
+        "result": {
+          "enum": [
+            null,
+            "success",
+            "failure",
+            "unknown"
+          ]
+        }
+      },
+      "required": [
+        "description",
+        "completion_criteria",
+        "result"
+      ]
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "resource"
+        }
+      },
+      "required": [
+        "resource",
+        "unit",
+        "acquired",
+        "spent",
+        "duration_seconds",
+        "started_at",
+        "ended_at"
+      ]
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "combat"
+        },
+        "result": {
+          "enum": [
+            "victory",
+            "defeat",
+            "escaped",
+            "unknown"
+          ]
+        }
+      },
+      "required": [
+        "result",
+        "deaths"
+      ]
+    },
+    {
+      "properties": {
+        "kind": {
+          "const": "coverage"
+        }
+      },
+      "required": [
+        "domain",
+        "known",
+        "explored",
+        "total"
+      ]
+    }
+  ]
+}
