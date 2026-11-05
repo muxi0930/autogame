@@ -1,0 +1,25 @@
+{
+  "id": "tutorial-living-room-debris",
+  "statement": "新手客厅大扫除中，选择杂物后点击显示的12能量按钮，可清除该处杂物。",
+  "status": "probable",
+  "applicable_conditions": {
+    "game_version": "2.89.0",
+    "screen": "新手客厅大扫除",
+    "object": "杂物"
+  },
+  "experiments": [
+    "experiment-88b400e39ded4af6"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 1,
+  "evidence": [
+    "/Users/zhui/Work/p/autogame/games/dream-magic-house/traces/session-62b0475c894d4633/observation-18d430fe3a654b8e.json",
+    "/Users/zhui/Work/p/autogame/games/dream-magic-house/traces/session-62b0475c894d4633/action-9e237d0355b749d4.json",
+    "/Users/zhui/Work/p/autogame/games/dream-magic-house/traces/session-62b0475c894d4633/observation-845af2ba8f5448ea.json",
+    "/Users/zhui/Work/p/autogame/games/dream-magic-house/traces/session-62b0475c894d4633/observation-18d430fe3a654b8e.png",
+    "/Users/zhui/Work/p/autogame/games/dream-magic-house/traces/session-62b0475c894d4633/observation-845af2ba8f5448ea.png"
+  ],
+  "updated_at": "2026-11-05T10:29:14.536692+00:00",
+  "revision": 1
+}

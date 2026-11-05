@@ -2,7 +2,7 @@
 
 使用中文沟通。执行 Python 或 pip 前加载虚拟环境：
 `source "/Users/zhui/Work/p/Codex-workspace/py3venv/bin/activate"`。
-当前锁定 Python 3.14.2，核心运行只依赖标准库与 ADB。遵循最小变更；review、解释、诊断不自动修改代码。
+当前锁定 Python 3.14.2，核心运行依赖标准库、ADB 与用于截图压缩的 Pillow。遵循最小变更；review、解释、诊断不自动修改代码。
 
 ## 游戏任务
 
@@ -11,6 +11,7 @@
 - 每轮显式绑定设备、包名与会话。设备独占锁位于 `/tmp/gamectl-<uid>`；真实任务不能更换 runtime-dir 绕过互斥。
 - Observe → Understand → Plan → Execute → Verify → Record。返回截图路径后，必须用 `view_image` 或当前入口的本地图像工具实际读图，再调用 `observation annotate`。
 - 输入与游戏成功分开记录。存在 pending / unresolved 动作时先核实，不重复消耗。坐标使用原始截图像素，旋转或页面变化后重新观察。
+- 截图只保存压缩 JPEG，默认短边上限 768、质量 90，不放大小图。width/height 保留原始设备尺寸，screenshot_width/screenshot_height 为实际图像尺寸；使用压缩图坐标时 tap/long-press/swipe 加 --coordinate-space screenshot 自动换算，默认输入仍为原始坐标。
 - 模型常识只能提出假设；不主动查外部游戏攻略。界面、规则和策略必须来自游戏画面、游戏内文字或已保存的自学证据。
 - 关键步骤即时 checkpoint。默认 30 分钟，单一条件累计等待 60 秒，同条件同操作连续失败 3 次必须重新观察并记录策略调整；CLI 进程重启不重置限额。
 - 资源不足、长计时等待单独报告，不计作无效操作。有相关可行任务则转向，否则保存并结束，等待用户继续。

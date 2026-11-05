@@ -5,12 +5,16 @@ import time
 from .adb import Adb
 from .common import GamectlError, new_id, now, read_json, write_json
 from .session import Sessions
+from .images import compress_screenshot
 
 
 class Controller:
-    def __init__(self, root, *, adb="adb", runtime=None):
+    def __init__(self, root, *, adb="adb", runtime=None, screenshot_short_edge=768):
+        if screenshot_short_edge <= 0:
+            raise GamectlError("INVALID_ARGUMENTS", "截图短边必须大于零")
         self.sessions = Sessions(root, runtime)
         self.adb_binary = adb
+        self.screenshot_short_edge = screenshot_short_edge
 
     def transport(self, state):
         return Adb(self.adb_binary, state["device_id"], check=lambda: self.sessions.check(state),
@@ -23,14 +27,18 @@ class Controller:
         rotation = adb.rotation()
         data, width, height = adb.screenshot()
         captured = now()
+        data, image_width, image_height = compress_screenshot(data, self.screenshot_short_edge)
         oid = new_id("observation")
         directory = self.sessions.trace_dir(state)
-        path = directory / f"{oid}.png"
+        path = directory / f"{oid}.jpg"
         path.write_bytes(data)
         result = {"observation_id": oid, "screenshot_path": str(path), "started_at": started,
                   "captured_at": captured, "device_id": state["device_id"],
                   "package_name": package, "game_version": state["game_version"],
                   "width": width, "height": height, "rotation": rotation,
+                  "screenshot_width": image_width, "screenshot_height": image_height,
+                  "screenshot_format": "jpeg", "screenshot_quality": 90,
+                  "screenshot_to_native": {"scale_x": width / image_width, "scale_y": height / image_height},
                   "orientation": "landscape" if width > height else "portrait",
                   "coordinates": {"space": "native_screenshot_pixels", "scale_x": 1, "scale_y": 1,
                                   "offset_x": 0, "offset_y": 0, "calibration": "unverified"},
@@ -93,7 +101,7 @@ class Controller:
             state["status"] = "stopped" if exc.code == "STOPPED" else "expired"
             state["blocked_reason"] = {"kind": "user_stop" if exc.code == "STOPPED" else "segment_timeout"}
 
-    def action(self, sid, kind, parameters, *, observe=False):
+    def action(self, sid, kind, parameters, *, observe=False, coordinate_space="native"):
         with self.sessions.locked(sid) as state:
             adb = self.transport(state)
             if (state["pending_action_id"] or state["unresolved_actions"]) and kind != "app_launch":
@@ -113,6 +121,19 @@ class Controller:
                 if rotation != last["rotation"]:
                     raise GamectlError("ORIENTATION_CHANGED", "设备方向已变化；重新观察后再使用坐标")
             if kind in {"tap", "long_press", "swipe"}:
+                if coordinate_space not in {"native", "screenshot"}:
+                    raise GamectlError("INVALID_ARGUMENTS", "坐标空间必须为 native 或 screenshot")
+                parameters = dict(parameters)
+                if coordinate_space == "screenshot":
+                    image_width = last.get("screenshot_width", last["width"])
+                    image_height = last.get("screenshot_height", last["height"])
+                    fields = [("x", "y")] if kind != "swipe" else [("from_x", "from_y"), ("to_x", "to_y")]
+                    for x_key, y_key in fields:
+                        x, y = parameters[x_key], parameters[y_key]
+                        if not (0 <= x < image_width and 0 <= y < image_height):
+                            raise GamectlError("COORDINATES_OUTSIDE", "输入坐标超出最近压缩截图范围")
+                        parameters[x_key] = min(last["width"] - 1, round(x * last["width"] / image_width))
+                        parameters[y_key] = min(last["height"] - 1, round(y * last["height"] / image_height))
                 points = [(parameters["x"], parameters["y"])] if kind != "swipe" else [
                     (parameters["from_x"], parameters["from_y"]), (parameters["to_x"], parameters["to_y"])]
                 if any(not (0 <= x < last["width"] and 0 <= y < last["height"]) for x, y in points):

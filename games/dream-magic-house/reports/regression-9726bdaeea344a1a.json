@@ -1,0 +1,17 @@
+{
+  "report_id": "regression-9726bdaeea344a1a",
+  "game_id": "dream-magic-house",
+  "at": "2026-11-05T10:29:14.592748+00:00",
+  "kind": "offline_evidence_consistency",
+  "gameplay_verified": false,
+  "entries": [
+    {
+      "id": "tutorial-living-room-debris",
+      "revision": 1,
+      "issues": [],
+      "counterexamples": [],
+      "result": "consistent"
+    }
+  ],
+  "needs_review": 0
+}

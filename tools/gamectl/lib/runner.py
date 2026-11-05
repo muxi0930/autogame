@@ -74,6 +74,8 @@ def run_codex(controller, game, device, goal, *, limits=None, codex="codex", mod
 games/{game}/manifest.json、knowledge/INDEX.md、skills/INDEX.md、state/current_session.json。
 统一入口为 {entry}，每个命令显式加 --session {sid}。执行 Python 前加载项目约定的虚拟环境。
 每次 observe 后实际调用本地图像读取工具，再提交 observation annotate。
+截图为压缩 JPEG，width/height 是原始设备尺寸，screenshot_width/screenshot_height 是图像尺寸。
+使用压缩图坐标时 tap/long-press/swipe 必须加 --coordinate-space screenshot，由控制器换算。
 不得查外部游戏攻略、预设游戏规则、真实付费或重置存档。
 这是已授权的游戏任务执行；游戏内已有资源可按目标需要使用。
 关键动作、任务完成及阻碍实时保存检查点。资源不足或长等待无可行相关任务时保存并结束。
@@ -85,5 +87,6 @@ games/{game}/manifest.json、knowledge/INDEX.md、skills/INDEX.md、state/curren
         argv += ["--model", model]
     argv.append("-")
     env = {**os.environ, "GAMECTL_RUNTIME_DIR": str(sessions.runtime), "GAMECTL_SESSION": sid,
-           "GAMECTL_ADB": controller.adb_binary}
+           "GAMECTL_ADB": controller.adb_binary,
+           "GAMECTL_SCREENSHOT_SHORT_EDGE": str(controller.screenshot_short_edge)}
     return supervise(sessions, state, argv, prompt=prompt, env=env)

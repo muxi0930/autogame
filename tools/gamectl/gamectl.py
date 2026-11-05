@@ -35,6 +35,9 @@ def parser():
     p.add_argument("--adb", default=os.environ.get("GAMECTL_ADB", "adb"))
     p.add_argument("--runtime-dir", help="测试隔离使用；实际控制任务必须共享默认目录")
     p.add_argument("--session")
+    p.add_argument("--screenshot-short-edge", type=int,
+                   default=int(os.environ.get("GAMECTL_SCREENSHOT_SHORT_EDGE", "768")),
+                   help="截图短边上限，默认 768；等比缩小且不放大")
     sub = p.add_subparsers(dest="command", required=True)
     sub.add_parser("devices")
     for name in ("connect", "status", "packages"):
@@ -74,6 +77,9 @@ def parser():
             cmd.add_argument(f"--{field}", type=int, required=True)
         if name == "key":
             cmd.add_argument("--key", choices=["BACK", "HOME", "ENTER", "MENU", "APP_SWITCH"], required=True)
+        else:
+            cmd.add_argument("--coordinate-space", choices=["native", "screenshot"], default="native",
+                             help="默认原始设备坐标；screenshot 使用最近压缩图坐标并自动换算")
         cmd.add_argument("--observe", action="store_true")
     wait = sub.add_parser("wait")
     wait.add_argument("--duration-ms", required=True, type=int)
@@ -179,7 +185,8 @@ def configure_game(controller, args):
 
 
 def dispatch(args):
-    controller = Controller(args.root, adb=args.adb, runtime=args.runtime_dir)
+    controller = Controller(args.root, adb=args.adb, runtime=args.runtime_dir,
+                            screenshot_short_edge=args.screenshot_short_edge)
     sessions = controller.sessions
     command = args.command
     expected = os.environ.get("GAMECTL_SESSION")
@@ -240,7 +247,8 @@ def dispatch(args):
     if command in {"tap", "swipe", "long-press", "key"}:
         names = {"tap": ["x", "y"], "swipe": ["from_x", "from_y", "to_x", "to_y", "duration_ms"],
                  "long-press": ["x", "y", "duration_ms"], "key": ["key"]}[command]
-        return controller.action(sid, command.replace("-", "_"), {name: getattr(args, name) for name in names}, observe=args.observe)
+        return controller.action(sid, command.replace("-", "_"), {name: getattr(args, name) for name in names},
+                                 observe=args.observe, coordinate_space=getattr(args, "coordinate_space", "native"))
     if command == "app":
         if args.operation == "current":
             with sessions.locked(sid) as state:

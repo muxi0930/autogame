@@ -35,6 +35,9 @@ elif args[:2] == ["exec-out", "screencap"]:
     if (base / "screenshot-fails").exists():
         print("capture failed", file=sys.stderr)
         sys.exit(1)
+    if (base / "screenshot.png").exists():
+        sys.stdout.buffer.write((base / "screenshot.png").read_bytes())
+        sys.exit(0)
     def chunk(kind, content):
         return struct.pack(">I", len(content)) + kind + content + struct.pack(">I", zlib.crc32(kind + content))
     png = b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", 16, 16, 8, 2, 0, 0, 0))

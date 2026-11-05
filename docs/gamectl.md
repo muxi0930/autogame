@@ -26,12 +26,14 @@
 
 `command_status=completed/error` 表示 CLI 是否完成规定工作；`action_status=succeeded/failed/unknown/not_started` 表示输入结果；`verification_status=unverified/success/failure/unknown` 表示看图后的游戏验证。
 动作成功而截图失败时 action_status 仍为 succeeded，退出码非零，pending 保留。操作前写 intent 和检查点，输入成功后立即保存部分结果，异常退出也能追查。
-截图保存绝对路径、原始尺寸、方向、采集时间和默认 1:1 原生像素映射。`calibration=unverified` 是元数据默认值；当前设备实测校准结论保存在 profile，不能据此推断其他设备也校准完成。
+截图只保存压缩 JPEG：LANCZOS 等比缩小，默认短边不超过 768，不放大小图；JPEG 质量 90、4:4:4 色度采样。全局参数 `--screenshot-short-edge 640` 可调整短边上限，对 observe、动作后的 --observe 和 run 内的新会话调用均适用。本地压缩不会减少 ADB 原图传输量，也不清理历史截图。
+
+截图保存绝对路径、原始尺寸 width/height、实际图像尺寸 screenshot_width/screenshot_height、方向和采集时间。screenshot_to_native.scale_x/scale_y 表示图像坐标乘以该比例后得到设备坐标。默认输入和 coordinates 元数据仍使用原始设备像素；tap/long-press/swipe 可加 `--coordinate-space screenshot`，由控制器按最近截图换算、四舍五入为设备整数坐标，动作 parameters 记录换算后的原始坐标。UI Tree 坐标仍为原始设备坐标，不应使用截图坐标模式。`calibration=unverified` 是元数据默认值；尺寸换算不代表设备已经实测校准，当前设备实测校准结论保存在 profile，不能据此推断其他设备也校准完成。
 UI Tree 单独时间戳，不保证与截图同帧。未知语义保持 null；state show 返回最近估计，不读取游戏内部状态。
 
 ## annotate 输入
 
-实际用 view_image 加载 PNG 后提交（工具无法证明模型真的看图，image_viewed 是审计声明）：
+实际用 view_image 加载截图后提交（工具无法证明模型真的看图，image_viewed 是审计声明）：
 
 ```json
 {
