@@ -1,0 +1,25 @@
+{
+  "id": "ui-adventure-map-character-reset",
+  "statement": "鬼怪監獄冒险地图中角色被炮筒发射到其他平台后，镜头goto只移动镜头不移动角色；执行 app stop 后重新 app launch，游戏会加载回冒险地图并把角色复位到片场默认位置，任务进度保留。",
+  "status": "probable",
+  "applicable_conditions": {
+    "game_version": "2.89.0",
+    "scene": "adventure-map",
+    "map": "鬼怪監獄"
+  },
+  "experiments": [
+    "experiment-05746af59306499e"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 1,
+  "evidence": [
+    "games/dream-magic-house/traces/session-64175d1e3d2d447d/observation-e084d0dcab534df7.json",
+    "games/dream-magic-house/traces/session-64175d1e3d2d447d/action-bfeb676fb2ce4071.json",
+    "games/dream-magic-house/traces/session-64175d1e3d2d447d/observation-774ff35aa83b435d.json",
+    "games/dream-magic-house/traces/session-64175d1e3d2d447d/observation-e084d0dcab534df7.jpg",
+    "games/dream-magic-house/traces/session-64175d1e3d2d447d/observation-774ff35aa83b435d.jpg"
+  ],
+  "updated_at": "2026-11-06T05:34:36.122138+00:00",
+  "revision": 1
+}

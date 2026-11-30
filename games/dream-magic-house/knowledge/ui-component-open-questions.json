@@ -1,0 +1,15 @@
+{
+  "id": "ui-component-open-questions",
+  "statement": "仍待补充：推进器小活动、排行榜等左侧动态按钮仅在对应后台活动开启时出现，本轮未在左侧按钮群直接定位其独立图标；排行榜仅观察到启动弹窗与巫師聯賽内的積分排行榜页。常规任务板与建築倉庫已按用户指认确认。",
+  "status": "hypothesis",
+  "applicable_conditions": {
+    "screen": "main-hub"
+  },
+  "experiments": [],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 0,
+  "evidence": [],
+  "updated_at": "2026-11-06T04:44:51.951382+00:00",
+  "revision": 3
+}

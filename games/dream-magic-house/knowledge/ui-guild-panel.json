@@ -1,0 +1,24 @@
+{
+  "id": "ui-guild-panel",
+  "statement": "点击底栏蓝色旗帜图标（截图像素约225,330）打开公會面板；含加入/創建两个标签、公會ID搜索与搜尋/快速加入、公会列表（人数x/30、查看詳情），关闭X在画面右上角约(594,24)。",
+  "status": "probable",
+  "applicable_conditions": {
+    "scene": "main-hub",
+    "action": "tap-bottom-guild"
+  },
+  "experiments": [
+    "experiment-00ca6a8c5a804e0c"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 1,
+  "evidence": [
+    "games/dream-magic-house/traces/session-8661653c27a64abc/observation-1a057316ab264044.json",
+    "games/dream-magic-house/traces/session-8661653c27a64abc/action-16be98d716b94f32.json",
+    "games/dream-magic-house/traces/session-8661653c27a64abc/observation-adacd03a96ef469a.json",
+    "games/dream-magic-house/traces/session-8661653c27a64abc/observation-1a057316ab264044.jpg",
+    "games/dream-magic-house/traces/session-8661653c27a64abc/observation-adacd03a96ef469a.jpg"
+  ],
+  "updated_at": "2026-11-06T04:36:37.613558+00:00",
+  "revision": 1
+}

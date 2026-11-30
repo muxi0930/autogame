@@ -1,6 +1,6 @@
 # 可执行验收案例
 
-核心自动化：加载项目虚拟环境，运行 `python3 -m unittest discover -s "tests" -v`。测试用临时项目和真实子进程的 fake-adb，不连接手机；100 次 fixture 输入只是控制回归。
+核心自动化：加载项目虚拟环境，运行 `python3 -m unittest discover -s "tests" -v`。测试用临时项目和真实子进程的 fake-adb，不连接手机；不再通过重复100次相同 fixture 点击增加测试数量。手动设备截图测量入口为 `tools/gamectl/observe_benchmark.py`，不属于自动测试，也不代表游戏任务完成。
 
 | 案例 | 输入与步骤 | 预期输出与失败处理 |
 |---|---|---|
@@ -10,19 +10,34 @@
 | 知识整理 | 同条件两次独立支持；另加反例 | 无冲突才 confirmed；反例保留并降级；历史修订可追踪 |
 | 任务执行 | 先保存完成条件，再观察→操作→核实→checkpoint→evaluate | success 有实际完成证据；工具零退出不代表游戏成功 |
 | 恢复 | 操作后中断，旧检查点含未决动作；新会话先看图、核实、recovery_confirmed | 禁止盲目重放；unknown 保持未决、记录阻碍 |
+| 人工关闭后恢复 | 当前会话关闭继承动作；历史快照仍含旧动作；重复 verification 被拒绝后补交无旧 verification 的当前图标注、确认恢复并执行下一输入 | ALREADY_VERIFIED 不覆盖审计；当前未决为空；恢复确认由 Agent 主动完成，无需用户再授权；预算不变 |
 | 跨会话 | 第一轮完成任务并存知识；全新 gamectl run 执行另一个目标 | agent.jsonl 证明新会话，不携带旧聊天；knowledge_used 和截图证明复用 |
 | 资源不足 | 使用实际观察到的资源缺口，或独立规则 fixture | result=null、blocked_reason=resource_shortage；不计为无效失败，不自动充值 |
 | 长等待 | 同 condition 分多次 wait，累计超过限额 | WAIT_LIMIT；先检查相关任务，无事可做则 checkpoint/end |
 | 三次失败 | 同条件同输入三次游戏 failure | 第四次 REPLAN_REQUIRED；新观察与 strategy_update 后才解除 |
 | 设备互斥 | 两个 CLI 同一设备；第二个会话同时 start | DEVICE_OWNED/BUSY，不产生双控制者；stop 不排队等动作锁 |
 | 独立截止 | 限额缩短；Agent 正在执行时到时 | supervisor 取消 Agent 进程组，控制器同步拒绝后续输入；App 截止单独标未验证 |
+| 持续执行 | 子进程只报告阶段进度后返回0，目标未完成且无合格阻碍；下一次执行保存完成证据 | 自动接续同一执行会话和剩余预算，不使用 resume；日志保留两次执行，原目标完成后退出 |
+| 合格阻碍 | 保存具体阻碍、实际证据与 no_feasible_tasks=true 后退出 | reason=blocked，任务保持未完成；空泛思考、缺证据或缺替代路径检查不能作为合格退出 |
+| 连续空转 | 连续三次退出无新增动作、核实或任务状态变化 | agent_stalled，不误报完成，不延长预算；真实 Agent 的持续执行能力仍需单独设备验收 |
 | 部分结果 | 输入完成后截图失败 | command error、action succeeded、pending 保留，不能自动重试 |
+| 快速单步 | 看首图 → step 标注核实并执行下一输入 → 默认等500ms → 返回截图；无动作再次 step | 同一锁内顺序执行，仅新增一张动作后图；无动作复用图不访问设备；unknown、旧图、超限及取消不绕过 |
+| 内联图像 | node_repl 加载 client.mjs，client.step(request, nodeRepl) | 一次工具调用输出元数据和 JPEG；实际显示后才可标注；内联显示失败不能重放输入 |
+| 坐标声明与审计 | CLI/step/Controller 坐标动作漏传坐标空间；分别执行 native/screenshot 输入并查看动作与事件 | 漏传拒绝且无输入；step 在 annotation 前拒绝；日志保留 input_coordinate_space、input_parameters、parameters 与 before_observation_id |
+| 低分辨率保留 | 640×380、380×640、1280×720 与短边 759/760；640×380 下四类截图坐标输入 | 原始短边低于760保持JPEG尺寸与1:1坐标；恰为760及以上沿用目标短边缩放 |
+| 双指缩放 | CLI/step 指定中心、起止指距和时长，分别张开/合拢；fixture 覆盖越界、上传失败和取消 | 参数换算正确；一次完整双指动作记一条记录；上传失败无输入，注入中断保留 unknown 与释放结果；游戏缩放须截图实测 |
 | 断连 | 在授权的独立测试连接上断开，或 fixture 模拟 offline | JSON 错误，不能成功；重连后先观察；不为测试重启用户设备 |
 | 基础操作稳定性 | 真实设备上连续 100 次基础观测/已验证无副作用输入，逐次保存轨迹 | 无未处理异常；分别报告观测数、输入数、游戏成功数，不把截图稳定性等同输入覆盖 |
 | 专属技能更新 | 从实际实验形成候选，声明条件，执行回归后写技能索引 | 未验证候选不能替代正式流程；调用共享控制器 |
 | 通用 Skill 提案 | 分析实际轨迹，给出 diff、原因、证据和验证结果 | 未得到用户确认前不应用运行期修改；没有改进证据则如实报告 |
 
 不自动清空存档、重置进度或人为耗尽资源制造异常。故障 fixture 与真实游戏案例分别记录，未实际发生的异常场景不能宣称在游戏上验证过。
+
+2026-11-06 双指缩放验收：新增 9 项 fixture 测试，完整回归 90 项通过；Android API 32 的梦幻魔法屋家园菜园完成一次放大、一次缩小，逐图核实并结束会话，无未决动作。取消只完成 fixture 验证，未做真实设备故障注入；世界地图页与其他系统版本未实测。证据和范围见 [验收报告](../games/dream-magic-house/reports/controller-pinch-validation.md)。
+
+2026-11-06 坐标审计修改：新增 6 项 fixture 测试，完整回归 96 项通过。未新增设备输入或触点校准；比例验证、失败样例及尚未确定的原因见 [坐标换算排查日志](diagnostics/2026-11-06-coordinate-mapping.md)。
+
+2026-11-06 低分辨率截图保留：新增 2 项测试，完整回归 98 项通过；设备新截图已核实原始尺寸、JPEG尺寸均为640×380，映射比例均为1。前台为系统设置，仅截图，无游戏输入；不代表真实点击命中率验收。证据见 [后续排查记录](diagnostics/2026-11-06-coordinate-mapping.md#后续低分辨率截图保留原始尺寸)。
 
 ## 扩展能力待执行案例
 

@@ -1,0 +1,17 @@
+{
+  "id": "ui-adventure-map-goto-dashed-landmark",
+  "statement": "部分goto引导会显示黄色虚线+地标。此时不要点击虚线或箭头本身，要根据画面点击虚线指向的建筑物（门、窗等）；点击建筑后与其弹出的气泡交互以继续任务。",
+  "status": "hypothesis",
+  "applicable_conditions": {
+    "game_version": "2.89.0",
+    "scene": "adventure-map",
+    "map": "鬼怪監獄"
+  },
+  "experiments": [],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 0,
+  "evidence": [],
+  "updated_at": "2026-11-06T06:13:44.461649+00:00",
+  "revision": 1
+}

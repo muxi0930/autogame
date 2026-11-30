@@ -1,0 +1,40 @@
+{
+  "report_id": "regression-2bd617d49b4a4877",
+  "game_id": "dream-magic-house",
+  "at": "2026-11-05T13:44:41.079473+00:00",
+  "kind": "offline_evidence_consistency",
+  "gameplay_verified": false,
+  "entries": [
+    {
+      "id": "global-story-skip-rules",
+      "revision": 1,
+      "issues": [],
+      "counterexamples": [],
+      "result": "consistent"
+    },
+    {
+      "id": "global-task-guidance-rules",
+      "revision": 1,
+      "issues": [
+        "missing_direct_support"
+      ],
+      "counterexamples": [],
+      "result": "needs_review"
+    },
+    {
+      "id": "tutorial-giant-ice-stages",
+      "revision": 1,
+      "issues": [],
+      "counterexamples": [],
+      "result": "consistent"
+    },
+    {
+      "id": "tutorial-living-room-debris",
+      "revision": 1,
+      "issues": [],
+      "counterexamples": [],
+      "result": "consistent"
+    }
+  ],
+  "needs_review": 1
+}

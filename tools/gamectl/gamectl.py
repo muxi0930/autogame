@@ -36,8 +36,8 @@ def parser():
     p.add_argument("--runtime-dir", help="测试隔离使用；实际控制任务必须共享默认目录")
     p.add_argument("--session")
     p.add_argument("--screenshot-short-edge", type=int,
-                   default=int(os.environ.get("GAMECTL_SCREENSHOT_SHORT_EDGE", "768")),
-                   help="截图短边上限，默认 768；等比缩小且不放大")
+                   default=int(os.environ.get("GAMECTL_SCREENSHOT_SHORT_EDGE", "360")),
+                   help="原图短边低于760时不缩放；否则短边上限默认360（16:9横屏640×360），不放大")
     sub = p.add_subparsers(dest="command", required=True)
     sub.add_parser("devices")
     for name in ("connect", "status", "packages"):
@@ -67,27 +67,41 @@ def parser():
     launch = app.add_parser("launch")
     launch.add_argument("--package")
     launch.add_argument("--observe", action="store_true")
+    launch.add_argument("--title", help="简短中文动作标题，输入前写入轨迹")
     app.add_parser("current")
-    app.add_parser("stop")
-    for name in ("tap", "long-press", "swipe", "key"):
+    app.add_parser("stop").add_argument("--title", help="简短中文动作标题")
+    for name in ("tap", "long-press", "swipe", "pinch", "key"):
         cmd = sub.add_parser(name)
         fields = {"tap": ["x", "y"], "long-press": ["x", "y", "duration-ms"],
-                  "swipe": ["from-x", "from-y", "to-x", "to-y", "duration-ms"], "key": []}[name]
+                  "swipe": ["from-x", "from-y", "to-x", "to-y", "duration-ms"],
+                  "pinch": ["center-x", "center-y", "start-distance", "end-distance", "duration-ms"],
+                  "key": []}[name]
         for field in fields:
             cmd.add_argument(f"--{field}", type=int, required=True)
         if name == "key":
             cmd.add_argument("--key", choices=["BACK", "HOME", "ENTER", "MENU", "APP_SWITCH"], required=True)
         else:
-            cmd.add_argument("--coordinate-space", choices=["native", "screenshot"], default="native",
-                             help="默认原始设备坐标；screenshot 使用最近压缩图坐标并自动换算")
+            cmd.add_argument("--coordinate-space", choices=["native", "screenshot"], required=True,
+                             help="必须明确选择：native 为设备坐标；screenshot 为最近压缩图坐标并自动换算")
         cmd.add_argument("--observe", action="store_true")
+        cmd.add_argument("--title", help="简短中文动作标题，输入前写入轨迹")
     wait = sub.add_parser("wait")
-    wait.add_argument("--duration-ms", required=True, type=int)
+    wait.add_argument("--duration-ms", default=500, type=int, help="默认 500ms；只在可见加载/动画未结束时追加等待")
     wait.add_argument("--condition", required=True, help="同一等待条件使用同一稳定标识")
     sub.add_parser("observe").add_argument("--ui-tree", action="store_true")
+    step = sub.add_parser("step", help="核实上一图、执行单个输入、默认等待500ms并返回下一图；无动作时复用已有图")
+    source = step.add_mutually_exclusive_group(required=True)
+    source.add_argument("--input-file")
+    source.add_argument("--input-json", help="直接传入 JSON 对象，避免临时标注文件")
     annotation = sub.add_parser("observation").add_subparsers(dest="operation", required=True).add_parser("annotate")
     annotation.add_argument("--observation", required=True)
     annotation.add_argument("--input-file", required=True)
+    close = sub.add_parser("action").add_subparsers(dest="operation", required=True).add_parser(
+        "close", help="仅经用户明确授权，将指定未决动作按失败关闭；不代表画面验证失败")
+    close.add_argument("--action", required=True)
+    close.add_argument("--user-approved", action="store_true")
+    close.add_argument("--authorization", required=True, help="用户明确授权的原文或说明")
+    close.add_argument("--reason", required=True)
     sub.add_parser("state").add_subparsers(dest="operation", required=True).add_parser("show")
     tail = sub.add_parser("trace").add_subparsers(dest="operation", required=True).add_parser("tail")
     tail.add_argument("--limit", type=int, default=20)
@@ -136,10 +150,10 @@ def parser():
     return p
 
 
-def input_file(path):
-    if not Path(path).is_absolute():
-        raise GamectlError("ABSOLUTE_PATH_REQUIRED", "输入 JSON 使用绝对路径")
-    data = read_json(path)
+def input_file(path, root):
+    if Path(path).is_absolute():
+        raise GamectlError("RELATIVE_PATH_REQUIRED", "输入 JSON 使用相对项目根目录的路径")
+    data = read_json(Path(root) / path)
     if not isinstance(data, dict):
         raise GamectlError("INVALID_INPUT", "输入 JSON 必须为对象")
     return data
@@ -215,7 +229,7 @@ def dispatch(args):
         manifest = read_json(sessions.root / "games" / identifier(args.game) / "manifest.json")
         if manifest.get("package_name") and adb.package_version(manifest["package_name"]) != manifest["game_version"]:
             raise GamectlError("VERSION_CHANGED", "游戏版本变化，先 configure 核实并重新验证受影响知识")
-        limits = input_file(args.limits_file) if args.limits_file else None
+        limits = input_file(args.limits_file, sessions.root) if args.limits_file else None
         if command == "run":
             return run_codex(controller, args.game, args.device, args.goal, limits=limits, codex=args.codex, model=args.model)
         return sessions.start(args.game, args.device, limits=limits, goal=args.goal)
@@ -237,33 +251,41 @@ def dispatch(args):
             return sessions.end(sid)
         if args.operation == "handoff":
             return sessions.handoff(sid, args.from_actor, args.to_actor, args.reason)
-        return records.checkpoint(sid, input_file(args.input_file))
+        return records.checkpoint(sid, input_file(args.input_file, sessions.root))
     if command == "observe":
         return controller.observe(sid, ui_tree=args.ui_tree)
+    if command == "step":
+        data = json.loads(args.input_json) if args.input_json is not None else input_file(args.input_file, sessions.root)
+        return controller.step(sid, data)
     if command == "observation":
-        return records.annotate(sid, args.observation, input_file(args.input_file))
+        return records.annotate(sid, args.observation, input_file(args.input_file, sessions.root))
+    if command == "action":
+        return records.close_action(sid, args.action, user_approved=args.user_approved,
+                                    authorization=args.authorization, reason=args.reason)
     if command == "wait":
         return controller.wait(sid, args.duration_ms, args.condition)
-    if command in {"tap", "swipe", "long-press", "key"}:
+    if command in {"tap", "swipe", "long-press", "pinch", "key"}:
         names = {"tap": ["x", "y"], "swipe": ["from_x", "from_y", "to_x", "to_y", "duration_ms"],
-                 "long-press": ["x", "y", "duration_ms"], "key": ["key"]}[command]
+                 "long-press": ["x", "y", "duration_ms"],
+                 "pinch": ["center_x", "center_y", "start_distance", "end_distance", "duration_ms"],
+                 "key": ["key"]}[command]
         return controller.action(sid, command.replace("-", "_"), {name: getattr(args, name) for name in names},
-                                 observe=args.observe, coordinate_space=getattr(args, "coordinate_space", "native"))
+                                 observe=args.observe, coordinate_space=getattr(args, "coordinate_space", None), title=args.title)
     if command == "app":
         if args.operation == "current":
             with sessions.locked(sid) as state:
                 return {"package_name": controller.transport(state).current_package()}
         if args.operation == "launch" and args.package and args.package != sessions.load(sid)["package_name"]:
             raise GamectlError("WRONG_PACKAGE", "启动包必须与会话绑定包一致")
-        return controller.action(sid, f"app_{args.operation}", {}, observe=getattr(args, "observe", False))
+        return controller.action(sid, f"app_{args.operation}", {}, observe=getattr(args, "observe", False), title=args.title)
     if command in {"experiment", "knowledge"}:
         if args.operation == "audit":
             return audit_knowledge(sessions, sid)
-        return getattr(records, command)(sid, input_file(args.input_file))
+        return getattr(records, command)(sid, input_file(args.input_file, sessions.root))
     if command == "map":
         maps = Maps(sessions)
         if args.operation == "record":
-            return maps.record(sid, input_file(args.input_file))
+            return maps.record(sid, input_file(args.input_file, sessions.root))
         if args.operation == "list":
             state = sessions.load(sid)
             directory = sessions.root / "games" / state["game_id"] / "knowledge" / "maps"
@@ -273,14 +295,14 @@ def dispatch(args):
         return maps.route(sid, args.map, args.start, args.goal, instance_id=args.instance, allow_probable=args.allow_probable)
     if command == "metric":
         if args.operation == "record":
-            return record_measurement(sessions, sid, input_file(args.input_file))
+            return record_measurement(sessions, sid, input_file(args.input_file, sessions.root))
         return {"measurements": latest_measurements(sessions.trace_dir(sessions.load(sid)))}
     if command == "skill":
         lifecycle = SkillLifecycle(sessions)
         if args.operation == "candidate":
-            return lifecycle.candidate(sid, input_file(args.input_file))
+            return lifecycle.candidate(sid, input_file(args.input_file, sessions.root))
         if args.operation == "validate":
-            return lifecycle.validate(sid, args.candidate, input_file(args.input_file))
+            return lifecycle.validate(sid, args.candidate, input_file(args.input_file, sessions.root))
         if args.operation == "activate":
             return lifecycle.activate(sid, args.candidate)
         directory = lifecycle.directory(sessions.load(sid))
@@ -289,14 +311,14 @@ def dispatch(args):
     if command == "proposal":
         proposals = Proposals(sessions)
         if args.operation == "record":
-            return proposals.record(sid, input_file(args.input_file))
+            return proposals.record(sid, input_file(args.input_file, sessions.root))
         if args.operation == "decide":
-            return proposals.decide(sid, args.proposal, input_file(args.input_file))
+            return proposals.decide(sid, args.proposal, input_file(args.input_file, sessions.root))
         if args.operation == "apply":
             return proposals.apply(sid, args.proposal)
         return read_json(proposals.directory(sessions.load(sid)) / f"{identifier(args.proposal)}.json")
     if command == "compare":
-        return compare_sessions(sessions, sid, input_file(args.input_file))
+        return compare_sessions(sessions, sid, input_file(args.input_file, sessions.root))
     if command == "evaluate":
         return evaluate(sessions, sid)
     raise GamectlError("UNKNOWN_COMMAND", command)
@@ -316,7 +338,7 @@ def main(argv=None):
     print(json.dumps(result, ensure_ascii=False, allow_nan=False), flush=True)
     if result["command_status"] == "error":
         return 1
-    if args.command == "run" and result.get("reason") != "completed":
+    if args.command == "run" and result.get("reason") not in {"completed", "blocked"}:
         return 1
     return 0
 

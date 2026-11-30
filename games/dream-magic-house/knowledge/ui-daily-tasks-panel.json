@@ -1,0 +1,24 @@
+{
+  "id": "ui-daily-tasks-panel",
+  "statement": "点击主界面底栏白色柜子图标（截图像素约95,330）打开每日任務；面板显示今日剩余时间、3项任务进度（种植/消除障碍/消耗能量）、积分与30/100/300/1000奖励轨道，右上X关闭。",
+  "status": "probable",
+  "applicable_conditions": {
+    "scene": "main-hub",
+    "action": "tap-bottom-daily"
+  },
+  "experiments": [
+    "experiment-b270a2105f104838"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 1,
+  "evidence": [
+    "games/dream-magic-house/traces/session-8661653c27a64abc/observation-101fea9350e14c7c.json",
+    "games/dream-magic-house/traces/session-8661653c27a64abc/action-a97d0a2d35ed47b9.json",
+    "games/dream-magic-house/traces/session-8661653c27a64abc/observation-011fd87dccc943d5.json",
+    "games/dream-magic-house/traces/session-8661653c27a64abc/observation-101fea9350e14c7c.jpg",
+    "games/dream-magic-house/traces/session-8661653c27a64abc/observation-011fd87dccc943d5.jpg"
+  ],
+  "updated_at": "2026-11-06T04:36:37.537374+00:00",
+  "revision": 1
+}

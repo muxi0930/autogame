@@ -1,0 +1,37 @@
+{
+  "id": "ui-adventure-map-garden-bloom-harvest",
+  "statement": "鬼怪監獄「赠礼求情」(taskId:122804) 采集机制：点任务详情子任务行的放大镜后，橙色虚线引出灰尘/泥土处的水滴气泡（原价25、折后18），点该气泡消耗体力，一旁花圃随即长出向日葵与水果堆；再点向日葵（气泡10）或水果堆（气泡15）出现蓝色采集气泡，点气泡后角色自动前往并扣体力，任务详情计数+1（每处只给1个）。本轮采集鲜花1/4、鲜果2/4后花圃被采空，其余花/果来源未找到；制作果篮0/1未开始。",
+  "status": "probable",
+  "applicable_conditions": {
+    "game_version": "2.89.0",
+    "map": "鬼怪監獄",
+    "task_id": "122804"
+  },
+  "experiments": [
+    "experiment-24626ab2828340fb",
+    "experiment-473f3a469ebd402b",
+    "experiment-604c283251a240b7"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 3,
+  "evidence": [
+    "games/dream-magic-house/traces/session-c4f53d941fa5441c/observation-bea24346acec440c.json",
+    "games/dream-magic-house/traces/session-c4f53d941fa5441c/action-47bd6ce1a57f4669.json",
+    "games/dream-magic-house/traces/session-c4f53d941fa5441c/observation-36c831f10d2f47aa.json",
+    "games/dream-magic-house/traces/session-c4f53d941fa5441c/observation-bea24346acec440c.jpg",
+    "games/dream-magic-house/traces/session-c4f53d941fa5441c/observation-36c831f10d2f47aa.jpg",
+    "games/dream-magic-house/traces/session-c4f53d941fa5441c/observation-adcb2d1adb3d4d6f.json",
+    "games/dream-magic-house/traces/session-c4f53d941fa5441c/action-8aff5dd86c654e28.json",
+    "games/dream-magic-house/traces/session-c4f53d941fa5441c/observation-4a3e57d0d65a4c80.json",
+    "games/dream-magic-house/traces/session-c4f53d941fa5441c/observation-adcb2d1adb3d4d6f.jpg",
+    "games/dream-magic-house/traces/session-c4f53d941fa5441c/observation-4a3e57d0d65a4c80.jpg",
+    "games/dream-magic-house/traces/session-c4f53d941fa5441c/observation-f1574d0dc2184e3d.json",
+    "games/dream-magic-house/traces/session-c4f53d941fa5441c/action-5b5fd6f8ea3f4094.json",
+    "games/dream-magic-house/traces/session-c4f53d941fa5441c/observation-b12713b78d214203.json",
+    "games/dream-magic-house/traces/session-c4f53d941fa5441c/observation-f1574d0dc2184e3d.jpg",
+    "games/dream-magic-house/traces/session-c4f53d941fa5441c/observation-b12713b78d214203.jpg"
+  ],
+  "updated_at": "2026-11-06T06:40:46.633435+00:00",
+  "revision": 1
+}

@@ -1,0 +1,24 @@
+{
+  "id": "ui-activity-promo-popup-queue",
+  "statement": "启动或回主界面时会连续出现多则活动推广弹窗；每则含标题、插画、一句说明、立即前往按钮与剩余时间，右上X关闭当前弹窗后展示下一则活动。",
+  "status": "probable",
+  "applicable_conditions": {
+    "scene": "startup-activity-popup",
+    "action": "tap-close"
+  },
+  "experiments": [
+    "experiment-c042aa51edfd433f"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 1,
+  "evidence": [
+    "games/dream-magic-house/traces/session-8661653c27a64abc/observation-d1f4169780054351.json",
+    "games/dream-magic-house/traces/session-8661653c27a64abc/action-50d74756591548bd.json",
+    "games/dream-magic-house/traces/session-8661653c27a64abc/observation-d04963f520e845ff.json",
+    "games/dream-magic-house/traces/session-8661653c27a64abc/observation-d1f4169780054351.jpg",
+    "games/dream-magic-house/traces/session-8661653c27a64abc/observation-d04963f520e845ff.jpg"
+  ],
+  "updated_at": "2026-11-06T04:36:37.276756+00:00",
+  "revision": 1
+}

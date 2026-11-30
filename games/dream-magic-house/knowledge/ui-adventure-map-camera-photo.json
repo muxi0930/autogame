@@ -1,0 +1,26 @@
+{
+  "id": "ui-adventure-map-camera-photo",
+  "statement": "鬼怪監獄片场摄影机的实体热区在截图约322,192；点击其上方或黄色箭头的屏幕位置只会移动角色，箭头本身有动画，截图帧可能停留在偏离目标的时刻，不能以箭头尖端作为点击坐标。点击摄影机本体会出现胶片气泡（显示当前 x/4），点击气泡推进收集/拍照；收集到4/4后再点气泡会触发入獄照拍摄（角色手持编号牌），随后进入剧情。",
+  "status": "probable",
+  "applicable_conditions": {
+    "game_version": "2.89.0",
+    "scene": "adventure-map",
+    "map": "鬼怪監獄",
+    "object": "摄影机"
+  },
+  "experiments": [
+    "experiment-5a8cb2b1c1904156"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 1,
+  "evidence": [
+    "games/dream-magic-house/traces/session-ec1b1ac691824989/observation-ea1fb54653b6473a.json",
+    "games/dream-magic-house/traces/session-ec1b1ac691824989/action-86408ea0b6714981.json",
+    "games/dream-magic-house/traces/session-ec1b1ac691824989/observation-dbdcb9a4e93f4b65.json",
+    "games/dream-magic-house/traces/session-ec1b1ac691824989/observation-ea1fb54653b6473a.jpg",
+    "games/dream-magic-house/traces/session-ec1b1ac691824989/observation-dbdcb9a4e93f4b65.jpg"
+  ],
+  "updated_at": "2026-11-06T05:56:31.313294+00:00",
+  "revision": 1
+}

@@ -1,0 +1,26 @@
+{
+  "id": "ui-adventure-map-daily-tasks",
+  "statement": "鬼怪監獄冒险地图底部左侧纸笔图标（截图约97,322）打开每日任務面板：副标题完成任務獲得積分并显示今日剩余时间；三张任务卡（種植任意作物8個0/8、消除任意障礙物10個7/10、消耗200點能量103/200）各带前往按钮；底部为30/100/300/1000积分档位的奖励轨道，并标注獎勵更新時間3天；X位于截图约614,24。",
+  "status": "probable",
+  "applicable_conditions": {
+    "game_version": "2.89.0",
+    "scene": "adventure-map",
+    "map": "鬼怪監獄",
+    "action": "tap-daily-icon"
+  },
+  "experiments": [
+    "experiment-86148aa45df24e1e"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 1,
+  "evidence": [
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/observation-3b61754f3d8a4e15.json",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/action-e00a1366d0aa4dd6.json",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/observation-8c99931a570c4e51.json",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/observation-3b61754f3d8a4e15.jpg",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/observation-8c99931a570c4e51.jpg"
+  ],
+  "updated_at": "2026-11-06T05:12:22.796149+00:00",
+  "revision": 1
+}

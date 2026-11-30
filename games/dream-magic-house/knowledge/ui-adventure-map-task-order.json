@@ -1,0 +1,25 @@
+{
+  "id": "ui-adventure-map-task-order",
+  "statement": "冒险地图任务进度页的任务面板按横向排列，可左右滑动；向右滑动任务列表会显示更靠左/更早的任务（本轮从美味花糖滑到放鬆時間）。完成顺序应优先从左到右：若目标任务不是最左，先把列表滑到最左端，优先完成最左侧任务，再依次向右推进。",
+  "status": "probable",
+  "applicable_conditions": {
+    "game_version": "2.89.0",
+    "scene": "adventure-map",
+    "map": "鬼怪監獄"
+  },
+  "experiments": [
+    "experiment-e9c29728b1af4733"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 1,
+  "evidence": [
+    "games/dream-magic-house/traces/session-6f6fcc57551a4873/observation-6cc18b5f7ec14de8.json",
+    "games/dream-magic-house/traces/session-6f6fcc57551a4873/action-9cb51832501d406b.json",
+    "games/dream-magic-house/traces/session-6f6fcc57551a4873/observation-77b5e70115404871.json",
+    "games/dream-magic-house/traces/session-6f6fcc57551a4873/observation-6cc18b5f7ec14de8.jpg",
+    "games/dream-magic-house/traces/session-6f6fcc57551a4873/observation-77b5e70115404871.jpg"
+  ],
+  "updated_at": "2026-11-06T06:11:13.776154+00:00",
+  "revision": 2
+}

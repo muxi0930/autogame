@@ -1,0 +1,20 @@
+{
+  "id": "global-story-skip-rules",
+  "statement": "游戏全局操作规则（用户指定）：所有剧情演出时，若用户或当前任务无特殊要求，一律使用右上角的跳过按钮跳过剧情；只有用户或当前任务明确要求观看、阅读或核实剧情内容时例外。跳过后重新观察并核实结果，不把跳过输入成功等同于任务完成。",
+  "status": "hypothesis",
+  "applicable_conditions": {
+    "game_id": "dream-magic-house",
+    "game_version": "2.89.0",
+    "scope": "全游戏剧情演出",
+    "exception": "用户或当前任务有特殊要求时遵循特殊要求"
+  },
+  "experiments": [],
+  "evidence": [],
+  "user_guidance": true,
+  "source": "用户于2026-11-05当前会话明确指定，操作政策立即适用，不受机制可信度标签影响；家园神秘石碑剧情已实际验证一次右上跳过成功（experiment-84ceaca32d6241e4），其他剧情效果未逐一验证，不声称全局confirmed",
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 0,
+  "updated_at": "2026-11-05T13:45:00.210991+00:00",
+  "revision": 2
+}

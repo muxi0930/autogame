@@ -1,0 +1,17 @@
+{
+  "id": "ui-adventure-map-task-behavior-types",
+  "statement": "按行为区分：①点击任务详情中的子任务行=自动goto，关闭详情并把镜头带到目标区域（收集膠卷→炮筒区，拍照→片场摄影机），但不移动角色；②在目标附近点地面会召出蓝色气泡（数字=能量消耗），点气泡让角色就位并扣除对应能量；③炮筒是发射交互，角色就位后点炮筒会把角色发射到新平台（宝箱/火把/雕像区），属于跨区移动；④点击地面/普通物件只移动角色，不推进任务；⑤剧情演出用右上跳過逐段推进，结束后回进度页领取，进度+1%。入獄第一步仍需在角色与目标同区时完成收集与拍照。",
+  "status": "hypothesis",
+  "applicable_conditions": {
+    "game_version": "2.89.0",
+    "scene": "adventure-map",
+    "map": "鬼怪監獄"
+  },
+  "experiments": [],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 0,
+  "evidence": [],
+  "updated_at": "2026-11-06T05:31:21.180336+00:00",
+  "revision": 2
+}

@@ -1,0 +1,24 @@
+{
+  "id": "ui-world-map-page",
+  "statement": "点击底栏右下地图图标（截图像素约584,331）打开世界地图页；顶部横幅为当前区域名（如越獄風雲），中部为地图节点，底部横向栏含家園和多个带倒计时的活动区域入口。",
+  "status": "probable",
+  "applicable_conditions": {
+    "scene": "main-hub",
+    "action": "tap-bottom-map"
+  },
+  "experiments": [
+    "experiment-f856cfe52ad5408b"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 1,
+  "evidence": [
+    "games/dream-magic-house/traces/session-8661653c27a64abc/observation-02b4336ed8f4483e.json",
+    "games/dream-magic-house/traces/session-8661653c27a64abc/action-01ed67e65cac49f7.json",
+    "games/dream-magic-house/traces/session-8661653c27a64abc/observation-129e83ea30df42a7.json",
+    "games/dream-magic-house/traces/session-8661653c27a64abc/observation-02b4336ed8f4483e.jpg",
+    "games/dream-magic-house/traces/session-8661653c27a64abc/observation-129e83ea30df42a7.jpg"
+  ],
+  "updated_at": "2026-11-06T04:36:37.770889+00:00",
+  "revision": 1
+}

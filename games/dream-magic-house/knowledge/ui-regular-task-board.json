@@ -1,0 +1,24 @@
+{
+  "id": "ui-regular-task-board",
+  "statement": "主界面左下角、最左下角建筑仓库图标上方的剪贴板图标（截图像素约37,249）是常规任务板；点击后打开当前主线任务页（本轮为浮雕謎題），页内再点木牌上的卡片按钮进入任务详情。冒险地图中的主线任务入口与此一致（用户说明）。",
+  "status": "probable",
+  "applicable_conditions": {
+    "screen": "main-hub",
+    "action": "tap-task-board"
+  },
+  "experiments": [
+    "experiment-ece0a8b331e84c9e"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 1,
+  "evidence": [
+    "games/dream-magic-house/traces/session-b96d0cf1337e4e06/observation-a7424d04d38b4588.json",
+    "games/dream-magic-house/traces/session-b96d0cf1337e4e06/action-a09136bd0a834556.json",
+    "games/dream-magic-house/traces/session-b96d0cf1337e4e06/observation-317c2cf3ac9f42d8.json",
+    "games/dream-magic-house/traces/session-b96d0cf1337e4e06/observation-a7424d04d38b4588.jpg",
+    "games/dream-magic-house/traces/session-b96d0cf1337e4e06/observation-317c2cf3ac9f42d8.jpg"
+  ],
+  "updated_at": "2026-11-06T04:44:51.677570+00:00",
+  "revision": 1
+}

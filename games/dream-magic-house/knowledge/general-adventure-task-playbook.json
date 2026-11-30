@@ -1,0 +1,27 @@
+{
+  "id": "general-adventure-task-playbook",
+  "statement": "冒险地图通用任务经验（跨地图适用性待验证）：先阅读任务详情并明确子目标、进度及完成条件；指引丢失时从任务详情重新定位，等待镜头稳定并按实际画面确认目标和角色位置。指引附近若有阻挡，可有界检查相关障碍，确认代价与结果后再重新定位，勿将附近所有物件视为必需。部分交互需先选择对象再操作气泡；区分输入成功与游戏结果，角色移动或动画未结束时先观察，不重复消耗，结合资源变化及任务计数核实。采集与制作前检查所需材料及设施，外观相近的物件是否计入任务须以计数验证；当前目标不明时检查相关可行任务或前置条件。子目标完成后检查是否需要领取，领取后再核对奖励、任务状态与总进度。限时活动结束时保存画面、进度和未决动作；再次恢复时先观察并核实未决动作，避免重复输入。",
+  "status": "hypothesis",
+  "applicable_conditions": {
+    "scene": "adventure-map",
+    "scope": "跨地图候选策略，具体机制以当前画面验证"
+  },
+  "experiments": [],
+  "source_evidence": [
+    "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-3715aeb2c7c7485e.jpg",
+    "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-70ce6d46f8814ee8.jpg",
+    "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-4ceecdd081c14904.jpg",
+    "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-b9b628adfcfd4a38.jpg",
+    "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-c2654cb74f9f48a9.jpg",
+    "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-af1a12b5d1064cf7.jpg",
+    "games/dream-magic-house/knowledge/global-task-guidance-rules.json",
+    "games/dream-magic-house/knowledge/ui-adventure-map-main-progress-claim.json"
+  ],
+  "limitations": "仅依据当前游戏已有轨迹提炼；其他地图与版本尚未独立验证，非已验证技能。制作交互方式不确定，不应假定点击或拖动一定启动制作。",
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 0,
+  "evidence": [],
+  "updated_at": "2026-11-06T07:13:19.478094+00:00",
+  "revision": 1
+}

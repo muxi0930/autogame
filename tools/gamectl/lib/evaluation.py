@@ -25,14 +25,19 @@ def evaluate(sessions, sid):
         directory = sessions.trace_dir(state)
         actions = sorted((read_json(path) for path in directory.glob("action-*.json")), key=lambda a: a["started_at"])
         events = read_events(directory / "events.jsonl")
-        results = [a["verification_status"] for a in actions]
+        assessed = [a for a in actions if a.get("resolution", {}).get("kind") != "user_authorized_close"]
+        results = [a["verification_status"] for a in assessed]
         unresolved = sum(value in {"unknown", "unverified"} for value in results)
-        blocked = [a for a in actions if a.get("verification", {}).get("blocked_reason")]
+        blocked = [a for a in assessed if a.get("verification", {}).get("blocked_reason")]
         failures = Counter()
         previous_failure = None
         repeated_failures = 0
         failed_actions = 0
         for action in actions:
+            if action.get("resolution", {}).get("kind") == "user_authorized_close":
+                failures["user_authorized_close"] += 1
+                previous_failure = None
+                continue
             verification = action.get("verification", {})
             if verification.get("blocked_reason"):
                 failures[verification["blocked_reason"].get("kind", "blocked")] += 1
@@ -51,7 +56,7 @@ def evaluate(sessions, sid):
                           if isinstance(a.get("state", {}).get("current_screen"), str)})
         observed = {e["observation_id"]: e for e in events if e["event"] == "observation"}
         cycles = []
-        for a in actions:
+        for a in assessed:
             verification = a.get("verification")
             before = observed.get(a.get("before_observation_id"))
             if verification and before:
@@ -92,8 +97,9 @@ def evaluate(sessions, sid):
                   "task_unknown_count": sum(t.get("result") in {None, "unknown"} for t in tasks),
                   "planned_tasks": tasks,
                   "control_success_rate": fraction(sum(a["action_status"] == "succeeded" for a in actions), len(actions)),
-                  "game_success_rate": fraction(results.count("success"), len(actions)),
-                  "invalid_operation_rate": fraction(sum(a["verification_status"] == "failure" and a not in blocked for a in actions), len(actions)),
+                  "game_success_rate": fraction(results.count("success"), len(assessed)),
+                  "invalid_operation_rate": fraction(sum(a["verification_status"] == "failure" and a not in blocked for a in assessed), len(assessed)),
+                  "user_closed_actions": len(actions) - len(assessed),
                   "unverified_or_unknown_actions": unresolved,
                   "control_unknown_actions": sum(a["action_status"] in {"unknown", "not_started"} for a in actions),
                   "blocked_actions": len(blocked), "annotations": len(annotations),
@@ -129,7 +135,8 @@ def evaluate(sessions, sid):
             f"# 游戏评估 {sid}\n\n目标：{state['active_task']['description']}\n\n"
             f"结果：{state['active_task']['result'] or '未完成'}\n\n"
             f"控制成功：{report['control_success_rate']['numerator']} / {len(actions)}；"
-            f"游戏验证成功：{results.count('success')} / {len(actions)}；未知或未验证：{unresolved}。\n\n"
+            f"游戏验证成功：{results.count('success')} / {len(assessed)}；未知或未验证：{unresolved}；"
+            f"人工授权关闭：{report['user_closed_actions']}（不计入游戏验证与无效操作率）。\n\n"
             f"受阻原因：{state['blocked_reason']}\n\n"
             f"知识引用：{state['knowledge_used']}\n\n"
             f"完成证据：{state['active_task'].get('evidence', [])}\n\n"
@@ -140,4 +147,4 @@ def evaluate(sessions, sid):
             f"控制循环耗时：{report['observed_control_cycle_latency']}\n\n"
             "无采样指标使用 null；地图未知总量时仅估计已知区域覆盖；严格知识对照需单独生成报告。\n\n"
             f"完整统计见 [{report_path.name}]({report_path.name})。\n", encoding="utf-8")
-        return {"report_path": str(report_path), "markdown_path": str(markdown), "report": report}
+        return {"report_path": sessions.reference(report_path), "markdown_path": sessions.reference(markdown), "report": report}

@@ -48,4 +48,4 @@ def audit_knowledge(sessions, sid):
                   "entries": entries, "needs_review": sum(bool(e["issues"]) for e in entries)}
         path = game / "reports" / f"{report['report_id']}.json"
         write_json(path, report)
-        return {"report_path": str(path), "report": report}
+        return {"report_path": sessions.reference(path), "report": report}

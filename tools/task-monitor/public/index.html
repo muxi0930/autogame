@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>证据工作台 · 本地任务监看</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand-group">
+      <div class="brand"><span class="brand-mark" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="3" width="5" height="5"/><path d="M11 4h6M11 7h6M3 12h14M3 16h10"/></svg></span><span>证据工作台</span></div>
+      <span class="header-context">梦幻魔法屋 / 本地任务监看</span>
+    </div>
+    <div class="preview-meta"><button id="follow-current" class="text-button" aria-pressed="true">跟随当前</button><time class="snapshot-time" id="snapshot-time">等待首次同步</time></div>
+  </header>
+  <div class="workspace">
+    <aside class="sessions-pane" aria-label="会话选择">
+      <div class="rail-heading"><h2>会话</h2><span class="count-label">全部</span></div>
+      <div class="session-list" id="session-list"></div>
+      <label class="sr-only" for="session-select">选择会话</label><select class="mobile-session-select" name="session" id="session-select"></select>
+      <div class="rail-info"><strong>同一目标，连续证据。</strong>按会话回看每一次输入、<br>画面变化与核实结果。</div>
+      <div class="rail-footer"><div class="source-label"><svg width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2.5 5h5l2 2h8v9h-15z"/></svg>本地证据</div><code>games/dream-magic-house/<br>traces</code><div style="margin-top:12px"><span id="running-summary">正在读取会话</span></div></div>
+    </aside>
+    <section class="steps-pane" id="steps-pane" aria-labelledby="steps-heading">
+      <div class="task-context"><div class="task-topline"><span class="eyebrow">当前会话任务</span><span class="task-state" id="task-state"></span></div><h1 id="task-title">正在读取本地任务</h1><div class="task-caption"><span class="task-standard" id="task-standard"></span><span class="task-pending" id="task-pending">目标达成情况未核实</span></div></div>
+      <div class="steps-head">
+        <div class="section-heading"><h2 id="steps-heading">执行步骤</h2><span class="count-label" id="step-range">全部步骤</span><button class="mobile-list-toggle" id="mobile-list-toggle" aria-expanded="false" aria-controls="step-list">查看列表<svg width="13" height="13" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m5 7 5 5 5-5"/></svg></button></div>
+        <label class="sr-only" for="step-select">选择步骤</label><select class="mobile-step-picker" id="step-select" name="step"></select>
+        <div class="step-counts" id="step-counts"></div>
+        <div class="step-controls">
+          <label class="search-field" for="step-search"><svg width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4 4"/></svg><input id="step-search" type="search" name="search" autocomplete="off" placeholder="搜索步骤、画面或操作 ID" aria-label="搜索步骤、画面或操作 ID"></label>
+          <div class="filter-row"><span id="filtered-count">12 条记录</span><label><span class="sr-only">按游戏核实状态筛选</span><select id="status-filter" name="status"><option value="all">全部核实状态</option><option value="success">核实成功</option><option value="failure">未达预期</option><option value="unverified">待核实</option><option value="unknown">结果未知</option><option value="closed">人工关闭</option></select></label></div>
+        </div>
+      </div>
+      <div class="step-list" id="step-list" aria-label="执行步骤列表"></div>
+      <div class="steps-footer">按执行时间排序 · 早 → 晚</div>
+    </section>
+    <main class="detail-pane" id="detail-pane" aria-labelledby="detail-title">
+      <div class="detail-content"><p id="load-notice" class="filter-context-note" role="status" hidden></p><div id="step-detail">
+        <p class="filter-context-note" id="filter-context-note" role="status" hidden>当前详情不在筛选结果中；以下保留上次选择的详情。</p>
+        <div class="detail-heading"><div><div class="detail-title"><h2 id="detail-title">步骤证据</h2><span class="unrecorded" id="title-state">待游戏核实</span></div><div class="step-meta" id="step-meta"></div></div><div class="detail-navigation"><button class="icon-button" id="previous-step" aria-label="上一步" title="上一步"><svg width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m12 5-5 5 5 5"/></svg></button><button class="icon-button" id="next-step" aria-label="下一步" title="下一步"><svg width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m8 5 5 5-5 5"/></svg></button></div></div>
+        <section class="evidence-panel" aria-label="操作前后截图证据">
+          <div class="evidence-toolbar"><div class="segmented" aria-label="截图显示方式"><button type="button" data-image-mode="before" aria-pressed="false">操作前</button><button type="button" data-image-mode="after" aria-pressed="true">操作后</button><button type="button" data-image-mode="compare" aria-pressed="false">前后对照</button></div><button class="enlarge-button" id="enlarge-image" aria-label="放大截图"><svg width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M7 3H3v4M13 3h4v4M3 13v4h4M17 13v4h-4M3 3l5 5M17 3l-5 5M3 17l5-5M17 17l-5-5"/></svg><span>放大</span></button></div>
+          <div class="media-stage" id="media-stage"></div>
+          <div class="media-caption"><span class="screen-caption" id="screen-caption"></span><span class="image-spec" id="image-spec">640 × 380 · JPG</span></div>
+        </section>
+        <div class="result-grid" id="result-grid" aria-label="输入执行和游戏核实结果"></div>
+        <section class="records-panel" aria-label="步骤详细数据">
+          <div class="record-tabs" role="tablist" aria-label="数据详情"><button id="tab-parameters" role="tab" aria-selected="true" aria-controls="record-body" data-record-tab="parameters">操作参数</button><button id="tab-verification" role="tab" aria-selected="false" aria-controls="record-body" tabindex="-1" data-record-tab="verification">核实记录</button><button id="tab-raw" role="tab" aria-selected="false" aria-controls="record-body" tabindex="-1" data-record-tab="raw">原始 JSON</button></div>
+          <div class="record-body" id="record-body" role="tabpanel" aria-labelledby="tab-parameters" tabindex="0"></div>
+        </section>
+        </div><div class="data-footer"><svg width="13" height="13" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="10" cy="10" r="7"/><path d="M10 9v5M10 6v1"/></svg><span>截图与记录来自本地 traces；会话状态依据控制器落盘记录。</span></div>
+        <details class="session-records"><summary>会话详情与全部文件 <span id="file-count"></span></summary><div id="session-records"></div></details>
+      </div>
+    </main>
+  </div>
+  <dialog id="image-dialog" aria-labelledby="dialog-title"><div class="dialog-heading"><h2 id="dialog-title">截图证据</h2><button class="icon-button" id="close-dialog" aria-label="关闭截图"><svg width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m5 5 10 10M15 5 5 15"/></svg></button></div><div class="dialog-body"><img id="dialog-image" alt=""><p class="dialog-caption" id="dialog-caption"></p></div><div class="dialog-footer"><span>保留截图比例 · 最大按原始尺寸显示</span><span>按 Esc 关闭</span></div></dialog>
+  <script type="module" src="/app.mjs"></script>
+</body>
+</html>

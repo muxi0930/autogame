@@ -82,7 +82,7 @@ class Maps:
             if previous:
                 append_json(path.parent / "history.jsonl", previous)
             write_json(path, record)
-            return {"map_path": str(path), "map": record}
+            return {"map_path": self.sessions.reference(path), "map": record}
 
     def show(self, sid, map_id, instance_id=None):
         state = self.sessions.load(sid)

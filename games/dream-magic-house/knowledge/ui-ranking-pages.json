@@ -1,0 +1,15 @@
+{
+  "id": "ui-ranking-pages",
+  "statement": "排行榜相关界面：启动弹窗为1/2/3领奖台插画、活动说明、立即前往与倒计时；巫師聯賽内可进入積分排行榜页，含排名/獎勵标签、票券数量、0/5积分进度与挑战按钮。独立的全服排行榜按钮未在当前左侧按钮群出现。",
+  "status": "hypothesis",
+  "applicable_conditions": {
+    "screen": "main-hub"
+  },
+  "experiments": [],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 0,
+  "evidence": [],
+  "updated_at": "2026-11-06T04:45:22.588595+00:00",
+  "revision": 1
+}

@@ -1,0 +1,23 @@
+{
+  "id": "global-refining-continuous-input",
+  "statement": "用户说明的全局规则：精炼台需要持续投入材料以增加精炼进度；进度未满时，单纯等待时间不会完成精炼。应依据画面持续投入所需材料，观察进度与产出并核对任务计数。",
+  "status": "hypothesis",
+  "applicable_conditions": {
+    "game_id": "dream-magic-house",
+    "game_version": "2.89.0",
+    "scope": "精炼台操作"
+  },
+  "experiments": [],
+  "user_guidance": true,
+  "source_note": "用户于本会话明确说明；尚未按独立实验验证。",
+  "context_evidence": [
+    "games/dream-magic-house/traces/session-59a97d3281d848ab/observation-0a6004a90cbc438c.jpg",
+    "games/dream-magic-house/traces/session-59a97d3281d848ab/observation-6eb7b3617ad84179.jpg"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 0,
+  "evidence": [],
+  "updated_at": "2026-11-30T09:27:30.301783+00:00",
+  "revision": 1
+}

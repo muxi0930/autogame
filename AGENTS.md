@@ -1,17 +1,27 @@
 # 手机游戏 Agent 项目约定
 
 使用中文沟通。执行 Python 或 pip 前加载虚拟环境：
-`source "/Users/zhui/Work/p/Codex-workspace/py3venv/bin/activate"`。
+`source ".venv/bin/activate"`。
 当前锁定 Python 3.14.2，核心运行依赖标准库、ADB 与用于截图压缩的 Pillow。遵循最小变更；review、解释、诊断不自动修改代码。
+项目文件引用统一使用相对路径：CLI 输入、输出、截图、证据、检查点和知识引用均相对项目根目录；Markdown 链接相对当前文档。禁止写入个人电脑目录或项目绝对路径。仅在实际文件访问和调用要求绝对路径的外部工具时，按当前项目位置动态解析；共享设备锁仍使用系统临时目录，不改成项目独占目录绕过互斥。命令示例从项目根目录执行，虚拟环境位于 `.venv`。
+临时标注与检查点输入优先使用 `step --input-json` 或本地图像适配器，不在项目根目录写临时 JSON。必须使用 `--input-file` 时，输入草稿放在 `games/<game_id>/traces/<session_id>/inputs/`；正式证据仍由统一控制器落盘，不将输入草稿当作已保存成功的证明。
+
+Codex 工具调用支持 `title` 参数时，每次填写简短中文动作描述，例如“收集木板”或“查看任务进度”，让客户端在调用过程中展示相应标题。工具不支持该参数时不额外注入或修改工具输入。
+
+工作 Agent 执行游戏动作时，同时为持久化轨迹提供简短中文标题：`step` 的 `action.title`、独立动作 CLI 的 `--title` 或 `Controller.action(..., title="收集木板")`。标题描述本次意图，不预先声称成功；控制器在输入前保存到动作及事件记录，供本地任务监看页实时展示。客户端工具的 `title` 不会自动写入游戏轨迹。历史缺失标题保持未记录，不推测补写。
 
 ## 游戏任务
 
+- 目标明确且已授权后，在当前预算内连续执行到目标完成或满足明确停止条件。看图决策、阶段性汇报、checkpoint、完成子任务不是停止条件；有相关可行下一步就继续调用工具，不等待用户催促或询问是否继续。只简短报告关键进展、策略变化和阻碍，不持续叙述思考过程。用户中途询问状态时简短回答后继续，除非明确要求停止或替换目标。
+- 无目标或追踪丢失时，先按游戏知识索引加载任务面板、任务详情和恢复指引规则，基于画面恢复推进；未知页面先观察，连续失败先重新规划，未决动作先核实。不能把指引丢失、普通未知页面或一次失败直接当作停止条件，也不能凭空假定游戏存在某个入口。
+- 允许结束的条件：原目标有证据完成、用户明确停止、预算到期，或经观察与必要恢复/重规划仍受阻且无相关可执行任务。受阻结束前 checkpoint 保存具体原因、证据、已尝试路径与下一次继续条件；`run` 监督下按 `docs/gamectl.md` 提交结构化阻碍并由监督器结束会话，不自行 end/stop。
 - 首先读取对应 `games/<game_id>/manifest.json`、`knowledge/INDEX.md`、`skills/INDEX.md` 和当前检查点。游戏专属技能目录不会自动发现，必须显式读取。
 - 所有手机操作调用 `tools/gamectl/gamectl.py`，或导入 `Controller`；禁止在游戏任务中另写 ADB 输入通道。
 - 每轮显式绑定设备、包名与会话。设备独占锁位于 `/tmp/gamectl-<uid>`；真实任务不能更换 runtime-dir 绕过互斥。
 - Observe → Understand → Plan → Execute → Verify → Record。返回截图路径后，必须用 `view_image` 或当前入口的本地图像工具实际读图，再调用 `observation annotate`。
+- 普通操作优先使用 `step` 合并上一图标注核实、下一单个输入、500ms 等待与截图；使用 `tools/gamectl/client.mjs` 在同一次本地图像工具调用中显示截图。内联图已实际显示时不重复 view_image；已有清晰动作后截图时不重复 observe。仅动画未结束、页面变化或恢复时刷新；超过500ms的等待须有实际画面依据。调用格式见 `docs/gamectl.md`。
 - 输入与游戏成功分开记录。存在 pending / unresolved 动作时先核实，不重复消耗。坐标使用原始截图像素，旋转或页面变化后重新观察。
-- 截图只保存压缩 JPEG，默认短边上限 768、质量 90，不放大小图。width/height 保留原始设备尺寸，screenshot_width/screenshot_height 为实际图像尺寸；使用压缩图坐标时 tap/long-press/swipe 加 --coordinate-space screenshot 自动换算，默认输入仍为原始坐标。
+- 截图只保存 JPEG，质量 90。原图短边低于 760 像素时保留原始尺寸（如 640×380）；短边达到或超过 760 时默认等比缩至短边上限 360（16:9 横屏为 640×360），不放大。width/height 保留原始设备尺寸，screenshot_width/screenshot_height 为实际图像尺寸。tap/long-press/swipe/pinch 必须显式指定坐标空间：看图动作直接提交最近图片的像素坐标并用 --coordinate-space screenshot，由控制器处理换算，不自行乘比例；原始设备坐标用 native。step 的 action 同样必须传 coordinate_space，禁止漏传。动作记录保留 input_coordinate_space、input_parameters 和换算后的 parameters。
 - 模型常识只能提出假设；不主动查外部游戏攻略。界面、规则和策略必须来自游戏画面、游戏内文字或已保存的自学证据。
 - 关键步骤即时 checkpoint。默认 30 分钟，单一条件累计等待 60 秒，同条件同操作连续失败 3 次必须重新观察并记录策略调整；CLI 进程重启不重置限额。
 - 资源不足、长计时等待单独报告，不计作无效操作。有相关可行任务则转向，否则保存并结束，等待用户继续。

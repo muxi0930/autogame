@@ -39,7 +39,7 @@ def main():
                "scope": "真实设备连续截图与元数据采集；不代表连续输入或游戏任务成功"}
     path = controller.sessions.trace_dir(state) / "device-observations.json"
     write_json(path, summary)
-    print(json.dumps({"event": "result", "path": str(path), **summary}, ensure_ascii=False), flush=True)
+    print(json.dumps({"event": "result", "path": controller.sessions.reference(path), **summary}, ensure_ascii=False), flush=True)
     return 1 if error else 0
 
 

@@ -1,0 +1,61 @@
+{
+  "report_id": "regression-0bfd1f2312eb4702",
+  "game_id": "dream-magic-house",
+  "at": "2026-11-06T04:17:16.947337+00:00",
+  "kind": "offline_evidence_consistency",
+  "gameplay_verified": false,
+  "entries": [
+    {
+      "id": "global-story-skip-rules",
+      "revision": 2,
+      "issues": [],
+      "counterexamples": [],
+      "result": "consistent"
+    },
+    {
+      "id": "global-task-guidance-rules",
+      "revision": 1,
+      "issues": [
+        "missing_direct_support"
+      ],
+      "counterexamples": [],
+      "result": "needs_review"
+    },
+    {
+      "id": "tutorial-carrot-continuous-planting",
+      "revision": 1,
+      "issues": [],
+      "counterexamples": [],
+      "result": "consistent"
+    },
+    {
+      "id": "tutorial-giant-ice-stages",
+      "revision": 1,
+      "issues": [],
+      "counterexamples": [],
+      "result": "consistent"
+    },
+    {
+      "id": "tutorial-living-room-debris",
+      "revision": 1,
+      "issues": [],
+      "counterexamples": [],
+      "result": "consistent"
+    },
+    {
+      "id": "tutorial-pool-treasure-fill",
+      "revision": 1,
+      "issues": [],
+      "counterexamples": [],
+      "result": "consistent"
+    },
+    {
+      "id": "tutorial-task-claim-chaining",
+      "revision": 1,
+      "issues": [],
+      "counterexamples": [],
+      "result": "consistent"
+    }
+  ],
+  "needs_review": 1
+}

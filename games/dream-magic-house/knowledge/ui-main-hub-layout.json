@@ -1,0 +1,15 @@
+{
+  "id": "ui-main-hub-layout",
+  "statement": "主界面（家園室内）布局：顶部资源栏为体力2075/金币913596/宝石19794及加号；左上角为玩家头像与等级15；左侧为两列带倒计时的活动图标（幽灵、气球、绿色问号、拼图书、果实等）；底栏从左到右为商店、每日任務、社交、公會、圖鑑、家具布置、背包、地图；右上角播放按钮展开信件/设置/云存档快捷菜单。",
+  "status": "hypothesis",
+  "applicable_conditions": {
+    "screen": "home-interior"
+  },
+  "experiments": [],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 0,
+  "evidence": [],
+  "updated_at": "2026-11-06T04:37:10.144564+00:00",
+  "revision": 1
+}

@@ -1,0 +1,33 @@
+{
+  "id": "ui-adventure-map-entry",
+  "statement": "世界地图越獄風雲区域点击鬼怪監獄节点底座（截图像素约190,145）即进入鬼怪監獄冒险地图：世界地图页消失，加载为电影片场庭院场景（狼人演员、摄像机、紫色幕布、蓝色水晶），HUD保留。点击节点上方鬼怪本体（约190,118）未触发进入，需点到底座/平台区域。",
+  "status": "confirmed",
+  "applicable_conditions": {
+    "scene": "world-map",
+    "region": "越獄風雲",
+    "node": "鬼怪監獄",
+    "action": "tap-node-base",
+    "game_version": "2.89.0"
+  },
+  "experiments": [
+    "experiment-bd0c8791bfa244d4",
+    "experiment-1a85000da1734070"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 2,
+  "evidence": [
+    "games/dream-magic-house/traces/session-83e288531a4b4584/observation-9c1bc55504bd495d.json",
+    "games/dream-magic-house/traces/session-83e288531a4b4584/action-8523c984512d4dc0.json",
+    "games/dream-magic-house/traces/session-83e288531a4b4584/observation-57a915d9e5144202.json",
+    "games/dream-magic-house/traces/session-83e288531a4b4584/observation-9c1bc55504bd495d.jpg",
+    "games/dream-magic-house/traces/session-83e288531a4b4584/observation-57a915d9e5144202.jpg",
+    "games/dream-magic-house/traces/session-83e288531a4b4584/observation-c3fdf53cfe6b4a66.json",
+    "games/dream-magic-house/traces/session-83e288531a4b4584/action-5ace40b11d5f414e.json",
+    "games/dream-magic-house/traces/session-83e288531a4b4584/observation-aaec6f5d79ae4f92.json",
+    "games/dream-magic-house/traces/session-83e288531a4b4584/observation-c3fdf53cfe6b4a66.jpg",
+    "games/dream-magic-house/traces/session-83e288531a4b4584/observation-aaec6f5d79ae4f92.jpg"
+  ],
+  "updated_at": "2026-11-06T05:04:34.313043+00:00",
+  "revision": 1
+}

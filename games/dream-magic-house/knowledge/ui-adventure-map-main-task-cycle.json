@@ -1,0 +1,32 @@
+{
+  "id": "ui-adventure-map-main-task-cycle",
+  "statement": "鬼怪監獄主线任务按“目标行→蓝色气泡→剧情→领取”推进：打开主线进度页后点中央任务按钮进入详情（含 taskId 与多个 objId 目标）；点目标行本体可关闭详情并在地图目标处显示带数字的蓝色气泡；点气泡后角色走到目标并触发剧情；右上跳過需逐段连点，剧情结束后进度页出现領取按钮，领取后金币/星星到账且进度+1%。点图片/地面只会移动角色，不带气泡或黄色箭头标记的对象不推进任务；放大镜按规则用于goto到子任务目标附近。",
+  "status": "probable",
+  "applicable_conditions": {
+    "game_version": "2.89.0",
+    "scene": "adventure-map",
+    "map": "鬼怪監獄",
+    "task": "鉗鐐入獄"
+  },
+  "experiments": [
+    "experiment-eedabba315c84899",
+    "experiment-948755da799545f5"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 2,
+  "evidence": [
+    "games/dream-magic-house/traces/session-1fc20515de58455a/observation-2479e7b693404dcb.json",
+    "games/dream-magic-house/traces/session-1fc20515de58455a/action-652249cbc9504c5b.json",
+    "games/dream-magic-house/traces/session-1fc20515de58455a/observation-c859e55cec204e6c.json",
+    "games/dream-magic-house/traces/session-1fc20515de58455a/observation-2479e7b693404dcb.jpg",
+    "games/dream-magic-house/traces/session-1fc20515de58455a/observation-c859e55cec204e6c.jpg",
+    "games/dream-magic-house/traces/session-1fc20515de58455a/observation-f763900980f94e66.json",
+    "games/dream-magic-house/traces/session-1fc20515de58455a/action-65e7e7a6aef64db7.json",
+    "games/dream-magic-house/traces/session-1fc20515de58455a/observation-80208d9a7327433d.json",
+    "games/dream-magic-house/traces/session-1fc20515de58455a/observation-f763900980f94e66.jpg",
+    "games/dream-magic-house/traces/session-1fc20515de58455a/observation-80208d9a7327433d.jpg"
+  ],
+  "updated_at": "2026-11-06T05:21:22.510977+00:00",
+  "revision": 1
+}

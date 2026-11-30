@@ -1,0 +1,24 @@
+{
+  "id": "tutorial-task-claim-chaining",
+  "statement": "在任务面板点击完成卡片的領取按钮后，奖励以药水/星星图标飘出，面板随后显示下一项任务卡（本次安迪的驚喜→胡蘿蔔汁）；需再点击卡片才展开任务详情。",
+  "status": "probable",
+  "applicable_conditions": {
+    "scene": "任务面板领奖后推进",
+    "game_version": "2.89.0"
+  },
+  "experiments": [
+    "experiment-7e1788b5408b4d09"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 1,
+  "evidence": [
+    "games/dream-magic-house/traces/session-dc61a57b6b2c4273/observation-9d6c49a027874774.json",
+    "games/dream-magic-house/traces/session-dc61a57b6b2c4273/action-2900629af352418f.json",
+    "games/dream-magic-house/traces/session-dc61a57b6b2c4273/observation-884f2dedecd24c05.json",
+    "games/dream-magic-house/traces/session-dc61a57b6b2c4273/observation-9d6c49a027874774.jpg",
+    "games/dream-magic-house/traces/session-dc61a57b6b2c4273/observation-884f2dedecd24c05.jpg"
+  ],
+  "updated_at": "2026-11-06T04:16:25.636662+00:00",
+  "revision": 1
+}

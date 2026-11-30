@@ -1,0 +1,102 @@
+[
+  {
+    "name": "1:真实数据和初始步骤",
+    "passed": true
+  },
+  {
+    "name": "1:失败筛选和步骤选择",
+    "passed": true
+  },
+  {
+    "name": "1:输入前后截图及图片放大",
+    "passed": true
+  },
+  {
+    "name": "1:原始记录可核对",
+    "passed": true
+  },
+  {
+    "name": "1:空搜索与恢复",
+    "passed": true
+  },
+  {
+    "name": "1:切换会话",
+    "passed": true
+  },
+  {
+    "name": "1:键盘与移动端",
+    "passed": true
+  },
+  {
+    "name": "1:控制台无错误",
+    "passed": true
+  },
+  {
+    "name": "3:真实数据和初始步骤",
+    "passed": true
+  },
+  {
+    "name": "3:失败筛选和步骤选择",
+    "passed": true
+  },
+  {
+    "name": "3:输入前后截图及图片放大",
+    "passed": true
+  },
+  {
+    "name": "3:原始记录可核对",
+    "passed": true
+  },
+  {
+    "name": "3:空搜索与恢复",
+    "passed": true
+  },
+  {
+    "name": "3:切换会话",
+    "passed": true
+  },
+  {
+    "name": "3:键盘与移动端",
+    "passed": true
+  },
+  {
+    "name": "3:控制台无错误",
+    "passed": true
+  },
+  {
+    "name": "2:真实数据和初始步骤",
+    "passed": true
+  },
+  {
+    "name": "2:失败筛选和步骤选择",
+    "passed": true
+  },
+  {
+    "name": "2:输入前后截图及图片放大",
+    "passed": true
+  },
+  {
+    "name": "2:原始记录可核对",
+    "passed": true
+  },
+  {
+    "name": "2:空搜索与恢复",
+    "passed": true
+  },
+  {
+    "name": "2:切换会话",
+    "passed": true
+  },
+  {
+    "name": "2:键盘与移动端",
+    "passed": true
+  },
+  {
+    "name": "2:控制台无错误",
+    "passed": true
+  },
+  {
+    "name": "1:筛选内导航边界与空结果说明",
+    "passed": true
+  }
+]

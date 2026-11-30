@@ -1,0 +1,90 @@
+[
+  {
+    "name": "空目录明确显示无会话",
+    "passed": true
+  },
+  {
+    "name": "自动发现新会话，零动作仍可浏览文件",
+    "passed": true
+  },
+  {
+    "name": "新步骤和中文标题实时显示",
+    "passed": true
+  },
+  {
+    "name": "核实结果异步更新，输入与游戏结果分开",
+    "passed": true
+  },
+  {
+    "name": "跟随最新步骤",
+    "passed": true
+  },
+  {
+    "name": "手动回看、筛选、标签页与焦点不被刷新抢走",
+    "passed": true
+  },
+  {
+    "name": "空搜索保留详情并标明不在筛选内",
+    "passed": true
+  },
+  {
+    "name": "一键恢复跟随",
+    "passed": true
+  },
+  {
+    "name": "全部文件与 Agent 日志以文本安全展示",
+    "passed": true
+  },
+  {
+    "name": "打开的日志随落盘内容更新",
+    "passed": true
+  },
+  {
+    "name": "断线提示明确且保留最后内容",
+    "passed": true
+  },
+  {
+    "name": "连接恢复后自动继续",
+    "passed": true
+  },
+  {
+    "name": "跟随跨会话自动切换",
+    "passed": true
+  },
+  {
+    "name": "超过 60 秒无记录不伪报持续执行",
+    "passed": true
+  },
+  {
+    "name": "到期 active 记录显示截止状态",
+    "passed": true
+  },
+  {
+    "name": "会话结束实时显示",
+    "passed": true
+  },
+  {
+    "name": "手机会话和步骤切换，键盘标签导航",
+    "passed": true
+  },
+  {
+    "name": "动态交互无页面异常",
+    "passed": true
+  },
+  {
+    "name": "真实会话全部步骤可见，链接定位第 96 步",
+    "passed": true
+  },
+  {
+    "name": "真实前后截图、放大与 Esc 关闭",
+    "passed": true
+  },
+  {
+    "name": "真实失败筛选与原始 JSON",
+    "passed": true
+  },
+  {
+    "name": "真实跨会话核实截图指向正确证据",
+    "passed": true
+  }
+]

@@ -196,7 +196,7 @@ Codex 是系统唯一的主要决策入口。
 - 记录操作轨迹。
 - 验证操作结果。
 
-共享控制模块负责输入执行、设备独占、超时和日志；CLI 输出 JSON 结果与截图绝对路径，Codex 加载实际图片。游戏语义是否达成由 Codex 结合实际观测或已验证的专属检查判断。
+共享控制模块负责输入执行、设备独占、超时和日志；CLI 输出 JSON 结果与截图相对项目根目录的路径，Codex 加载实际图片。游戏语义是否达成由 Codex 结合实际观测或已验证的专属检查判断。
 
 ### E. 感知与评估层
 
@@ -751,11 +751,11 @@ Codex 可通过终端执行 Skill 附带的 CLI 脚本，Skill 负责说明入�
 
 以下是待实施的命令约定，`gamectl` 为入口简称，并非当前已安装的命令。Phase 1 实现设备、基础输入、截图、最小会话控制和日志；状态解释与知识支持在最小闭环补齐，辅助感知按需增加。未实现的子命令不得在 Skill 中描述为可用能力。
 
-在本项目环境中，调用 Python 前加载指定虚拟环境，并使用带引号的绝对路径。例如，以下展示未来实施后的调用形式，本次规划修订未执行该命令：
+在本项目环境中，调用 Python 前加载指定虚拟环境，并使用带引号的相对项目根目录路径。例如，以下展示未来实施后的调用形式，本次规划修订未执行该命令：
 
 ```sh
-source "/Users/zhui/Work/p/Codex-workspace/py3venv/bin/activate"
-python3 "/Users/zhui/Work/p/autogame/tools/gamectl/gamectl.py" --session "session-001" tap --x 520 --y 860 --observe
+source ".venv/bin/activate"
+python3 "tools/gamectl/gamectl.py" --session "session-001" tap --x 520 --y 860 --observe
 ```
 
 ### 设备与应用
@@ -792,7 +792,7 @@ gamectl --session SESSION state show
 gamectl --session SESSION trace tail --limit N
 ```
 
-`observe` 统一采集截图并返回绝对路径、时间与坐标元数据。`--ocr` 和 `--ui-tree` 仅在对应能力实现后提供；不同时间采集的来源各自记录时间。图像识别关联其实际使用的截图，不虚构同帧关系。
+`observe` 统一采集截图并返回相对项目根目录的路径、时间与坐标元数据。`--ocr` 和 `--ui-tree` 仅在对应能力实现后提供；不同时间采集的来源各自记录时间。图像识别关联其实际使用的截图，不虚构同帧关系。
 
 Codex 根据实际画面产生语义解释，经 `observation annotate` 提交带证据引用的结果。`state show` 返回最近保存的状态估计及观测时间，允许未知值，不暗示直接读取游戏内部状态，也不隐式启动另一套模型决策。
 
@@ -828,7 +828,7 @@ gamectl --session SESSION session stop
     "y": 860
   },
   "observation_id": "observation-002",
-  "screenshot_path": "/Users/zhui/Work/p/autogame/games/game-001/traces/session-001/observation-002.png",
+  "screenshot_path": "games/game-001/traces/session-001/observation-002.png",
   "verification_status": "unverified",
   "started_at": "2026-11-05T10:00:00Z",
   "finished_at": "2026-11-05T10:00:01Z",
@@ -844,7 +844,7 @@ gamectl --session SESSION session stop
 
 退出码为零或 `action_status` 为成功不代表游戏目标完成。动作已经执行、但后续截图失败时，应返回命令错误并保留动作已执行的事实，不能因为整体命令失败而自动重放消耗性操作。
 
-`screenshot_path` 必须为本地真实文件的绝对路径。Codex 随后使用本地图像读取工具（如 `view_image`）将实际图片载入上下文；打印路径、把路径写进 JSON 或只读取图片文件名都不等于已经看到画面。[官方本地图像与终端工具说明](https://developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide)
+`screenshot_path` 必须为本地真实文件相对项目根目录的路径；读取工具需要绝对路径时按当前项目位置动态解析。Codex 随后使用本地图像读取工具（如 `view_image`）将实际图片载入上下文；打印路径、把路径写进 JSON 或只读取图片文件名都不等于已经看到画面。[官方本地图像与终端工具说明](https://developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide)
 
 每次观测保存采集时间、设备、应用、原始尺寸、方向与必要的坐标转换；动作关联执行前及执行后的观测。页面或方向变化后先重新观察，再使用相应坐标。
 
@@ -1216,7 +1216,7 @@ M1 只取 Phase 2、3、4、5 中支撑所选任务的最小能力，可以先�
 工作内容：
 
 1. 截图标准化，保存原图尺寸、方向及必要的坐标转换关系。
-2. 验证脚本返回的截图绝对路径可通过本地图像读取工具加载，Codex 能实际看到图像。
+2. 验证脚本返回的截图相对项目根目录的路径可通过本地图像读取工具加载，Codex 能实际看到图像。
 3. 由 Codex 根据截图和游戏内文字识别当前页面及与目标相关的交互区域。
 4. 输出关联原始证据、观测时间和未知字段的游戏状态估计。
 5. 对已经出现的文字识别瓶颈按需接入 OCR。

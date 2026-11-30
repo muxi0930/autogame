@@ -55,7 +55,7 @@ class SkillLifecycle:
                 target.parent.mkdir(parents=True, exist_ok=True)
                 target.write_text(content, encoding="utf-8")
             write_json(path / "candidate.json", record)
-            return {"candidate_path": str(path / "candidate.json"), "candidate": record}
+            return {"candidate_path": self.sessions.reference(path / "candidate.json"), "candidate": record}
 
     def validate(self, sid, candidate_id, data):
         with self.sessions.locked(sid, active=False) as state:
@@ -81,7 +81,7 @@ class SkillLifecycle:
                     raise GamectlError("INVALID_EVIDENCE", "案例必须包含动作实际核实所用的观测")
                 if action["started_at"] < candidate["created_at"]:
                     raise GamectlError("STALE_EVIDENCE", "候选创建前的动作不能证明候选回归通过")
-                evidence.append(str(path))
+                evidence.append(self.sessions.reference(path))
             record = {**data, "validation_id": new_id("validation"), "candidate_id": candidate_id,
                       "session_id": sid, "at": now(), "evidence": evidence, "action_ids": actions}
             append_json(directory / "validations.jsonl", record)
@@ -132,4 +132,4 @@ class SkillLifecycle:
             content = index.read_text(encoding="utf-8") if index.exists() else "# 游戏专属技能索引\n"
             if "[已启用技能](MANAGED.md)" not in content:
                 index.write_text(content + "\n[已启用技能](MANAGED.md)（版本与当前条件需逐次核实）。\n", encoding="utf-8")
-            return {"candidate_id": candidate_id, "status": "active", "entrypoint": str(path / "files" / candidate["entrypoint"])}
+            return {"candidate_id": candidate_id, "status": "active", "entrypoint": self.sessions.reference(path / "files" / candidate["entrypoint"])}

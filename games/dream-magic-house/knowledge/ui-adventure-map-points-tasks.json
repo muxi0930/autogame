@@ -1,0 +1,32 @@
+{
+  "id": "ui-adventure-map-points-tasks",
+  "statement": "鬼怪監獄冒险地图底部左侧黄星卡片（截图约30,322）打开積分任務面板：顶部有積分任務/積分獎勵两个标签、?帮助与X；積分任務页左侧为大獎预览，中部任务列表（換上囚服0/1奖励20、修復藍色鬼怪相框0/20奖励24、修復紅色鬼怪相框0/12奖励16、點亮壁燈0/19奖励30，均带新!与放大镜），右侧驚喜寶箱100~400与0/5进度；積分獎勵页为10/30/50/100/200等积分档位的横向奖励轨道。点击任务行放大镜会关闭面板回到冒险地图。",
+  "status": "confirmed",
+  "applicable_conditions": {
+    "game_version": "2.89.0",
+    "scene": "adventure-map",
+    "map": "鬼怪監獄",
+    "action": "tap-points-card"
+  },
+  "experiments": [
+    "experiment-40323e979e0b447f",
+    "experiment-f6098ae6fdb44187"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 2,
+  "evidence": [
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/observation-78a527d0b8fc411f.json",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/action-7ac61762d6ae4396.json",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/observation-a3786f4ba3904b2a.json",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/observation-78a527d0b8fc411f.jpg",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/observation-a3786f4ba3904b2a.jpg",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/observation-db1d205d97d040d5.json",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/action-1c2278f9a01b4dbd.json",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/observation-89213d10e93c4662.json",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/observation-db1d205d97d040d5.jpg",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/observation-89213d10e93c4662.jpg"
+  ],
+  "updated_at": "2026-11-06T05:12:22.615483+00:00",
+  "revision": 1
+}

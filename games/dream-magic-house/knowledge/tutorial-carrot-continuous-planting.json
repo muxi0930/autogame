@@ -1,0 +1,25 @@
+{
+  "id": "tutorial-carrot-continuous-planting",
+  "statement": "新手菜园种植界面，按住胡萝卜图标一次拖过多个空地，可连续播种；本次覆盖两地，金币从848降至842。",
+  "status": "probable",
+  "applicable_conditions": {
+    "scene": "新手菜园播种引导",
+    "crop": "胡萝卜",
+    "gesture": "同一次连续滑动"
+  },
+  "experiments": [
+    "experiment-d78491097c734ce5"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 1,
+  "evidence": [
+    "games/dream-magic-house/traces/session-1fedbb30c9924685/observation-81937cd04ca545a2.json",
+    "games/dream-magic-house/traces/session-1fedbb30c9924685/action-6a1ff3fc1cf54a79.json",
+    "games/dream-magic-house/traces/session-1fedbb30c9924685/observation-f263ca133c814786.json",
+    "games/dream-magic-house/traces/session-1fedbb30c9924685/observation-81937cd04ca545a2.jpg",
+    "games/dream-magic-house/traces/session-1fedbb30c9924685/observation-f263ca133c814786.jpg"
+  ],
+  "updated_at": "2026-11-05T14:12:51.774449+00:00",
+  "revision": 1
+}

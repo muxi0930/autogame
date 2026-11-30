@@ -1,0 +1,35 @@
+[
+  {
+    "width": 1440,
+    "errors": [],
+    "measure": {
+      "viewport": 1440,
+      "width": 1440,
+      "detail": 1307
+    },
+    "titleLength": 58,
+    "passed": true
+  },
+  {
+    "width": 375,
+    "errors": [],
+    "measure": {
+      "viewport": 375,
+      "width": 375,
+      "detail": 260
+    },
+    "titleLength": 58,
+    "passed": true
+  },
+  {
+    "width": 812,
+    "errors": [],
+    "measure": {
+      "viewport": 812,
+      "width": 812,
+      "detail": 687
+    },
+    "titleLength": 58,
+    "passed": true
+  }
+]

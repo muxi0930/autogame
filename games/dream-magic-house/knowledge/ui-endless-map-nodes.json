@@ -1,0 +1,30 @@
+{
+  "id": "ui-endless-map-nodes",
+  "statement": "越獄風雲为无尽地图活动：世界地图页点击底部区域栏会切换中央地图并显示活动节点（鬼怪監獄可进入、永冬旅館与滾冬小鎮带锁），节点带“新”标记；其他区域如冒险故事/魔法婚友社以单个活动节点呈现。",
+  "status": "confirmed",
+  "applicable_conditions": {
+    "scene": "world-map",
+    "action": "tap-region-bar"
+  },
+  "experiments": [
+    "experiment-a83f392b29644024",
+    "experiment-13dd437257fe4c62"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 2,
+  "evidence": [
+    "games/dream-magic-house/traces/session-8661653c27a64abc/observation-129e83ea30df42a7.json",
+    "games/dream-magic-house/traces/session-8661653c27a64abc/action-eaf530d0105843d3.json",
+    "games/dream-magic-house/traces/session-8661653c27a64abc/observation-8319325b1ed14373.json",
+    "games/dream-magic-house/traces/session-8661653c27a64abc/observation-129e83ea30df42a7.jpg",
+    "games/dream-magic-house/traces/session-8661653c27a64abc/observation-8319325b1ed14373.jpg",
+    "games/dream-magic-house/traces/session-b96d0cf1337e4e06/observation-ddba2f9709d44f6b.json",
+    "games/dream-magic-house/traces/session-b96d0cf1337e4e06/action-749f3720a0084370.json",
+    "games/dream-magic-house/traces/session-b96d0cf1337e4e06/observation-44f19bb5c7234191.json",
+    "games/dream-magic-house/traces/session-b96d0cf1337e4e06/observation-ddba2f9709d44f6b.jpg",
+    "games/dream-magic-house/traces/session-b96d0cf1337e4e06/observation-44f19bb5c7234191.jpg"
+  ],
+  "updated_at": "2026-11-06T04:39:13.823019+00:00",
+  "revision": 2
+}

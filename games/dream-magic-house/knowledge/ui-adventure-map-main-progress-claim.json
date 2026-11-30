@@ -1,0 +1,26 @@
+{
+  "id": "ui-adventure-map-main-progress-claim",
+  "statement": "完成主线任务入獄第一步后，进度页出现绿色領取按钮；点击后奖励到账、头像出现金色奖章，主线进度由1%变为2%。每个主线任务完成后都需要单独点击領取才会增加1%进度。",
+  "status": "probable",
+  "applicable_conditions": {
+    "game_version": "2.89.0",
+    "scene": "adventure-map",
+    "map": "鬼怪監獄",
+    "task": "入獄第一步"
+  },
+  "experiments": [
+    "experiment-1b46359b75bd4186"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 1,
+  "evidence": [
+    "games/dream-magic-house/traces/session-ec1b1ac691824989/observation-06833c4b5e1346bb.json",
+    "games/dream-magic-house/traces/session-ec1b1ac691824989/action-81a3629751224ffc.json",
+    "games/dream-magic-house/traces/session-ec1b1ac691824989/observation-b4c86515e0104423.json",
+    "games/dream-magic-house/traces/session-ec1b1ac691824989/observation-06833c4b5e1346bb.jpg",
+    "games/dream-magic-house/traces/session-ec1b1ac691824989/observation-b4c86515e0104423.jpg"
+  ],
+  "updated_at": "2026-11-06T05:56:31.409673+00:00",
+  "revision": 1
+}

@@ -1,0 +1,32 @@
+{
+  "id": "ui-world-map-home-return",
+  "statement": "世界地图（区域选择）页底部区域栏最左侧的树屋图标是家園入口（展开态截图约50,290，折叠态约40,300）；点击后返回家园主界面，首次进入可能先显示资源更新加载画面。本次第一次点击发生在区域栏展开动画期间未生效，待展开后点击成功，建议等图标稳定后再点。",
+  "status": "confirmed",
+  "applicable_conditions": {
+    "scene": "world-map",
+    "region_bar_state": "expanded",
+    "action": "tap-home-icon",
+    "game_version": "2.89.0"
+  },
+  "experiments": [
+    "experiment-57d84fdc5c5f4cd5",
+    "experiment-35011f6216c14514"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 2,
+  "evidence": [
+    "games/dream-magic-house/traces/session-83e288531a4b4584/observation-2edaa6d744e349cd.json",
+    "games/dream-magic-house/traces/session-83e288531a4b4584/action-ef211a7a05b240fe.json",
+    "games/dream-magic-house/traces/session-83e288531a4b4584/observation-cf454ef52c38464c.json",
+    "games/dream-magic-house/traces/session-83e288531a4b4584/observation-2edaa6d744e349cd.jpg",
+    "games/dream-magic-house/traces/session-83e288531a4b4584/observation-cf454ef52c38464c.jpg",
+    "games/dream-magic-house/traces/session-83e288531a4b4584/observation-478630091a524097.json",
+    "games/dream-magic-house/traces/session-83e288531a4b4584/action-aad65f808413457b.json",
+    "games/dream-magic-house/traces/session-83e288531a4b4584/observation-ff316e9e77ee4e23.json",
+    "games/dream-magic-house/traces/session-83e288531a4b4584/observation-478630091a524097.jpg",
+    "games/dream-magic-house/traces/session-83e288531a4b4584/observation-ff316e9e77ee4e23.jpg"
+  ],
+  "updated_at": "2026-11-06T05:06:03.145518+00:00",
+  "revision": 1
+}

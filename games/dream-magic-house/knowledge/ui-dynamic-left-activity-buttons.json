@@ -1,0 +1,15 @@
+{
+  "id": "ui-dynamic-left-activity-buttons",
+  "statement": "主页面左侧按钮群按后台活动配置动态显示：推进器、排行榜等活动仅在对应活动存在时才出现，活动结束后隐藏；本轮左列可见幽灵、气球、绿色问号、拼图书、果实、蓝色幽灵等活动图标，未出现推进器图标（用户说明）。",
+  "status": "hypothesis",
+  "applicable_conditions": {
+    "screen": "main-hub"
+  },
+  "experiments": [],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 0,
+  "evidence": [],
+  "updated_at": "2026-11-06T04:45:22.503299+00:00",
+  "revision": 1
+}

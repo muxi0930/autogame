@@ -15,7 +15,7 @@ class SkillLifecycleTests(Harness):
 
     def validation(self, cid, case, result="pass"):
         self.observe()
-        action = self.controller.action(self.sid, "tap", {"x": 1, "y": 1}, observe=True)
+        action = self.controller.action(self.sid, "tap", {"x": 1, "y": 1}, observe=True, coordinate_space="native")
         self.annotate(action, action=action)
         return SkillLifecycle(self.sessions).validate(self.sid, cid, {
             "case": case, "result": result, "reason": "fixture evidence", "applicable_conditions": {"scene": "fixture"},

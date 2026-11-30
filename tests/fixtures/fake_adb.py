@@ -46,5 +46,18 @@ elif args[:2] == ["exec-out", "screencap"]:
 elif args[:2] == ["shell", "input"]:
     if (base / "slow-input").exists():
         time.sleep(5)
+elif args[:1] == ["push"] and (base / "push-fails").exists():
+    print("push failed", file=sys.stderr)
+    sys.exit(1)
+elif len(args) > 5 and args[1].startswith("CLASSPATH=") and args[2] == "app_process":
+    if args[5] == "pinch":
+        if (base / "slow-input").exists():
+            time.sleep(5)
+        if (base / "pinch-fails").exists():
+            print("injection failed", file=sys.stderr)
+            sys.exit(1)
+        print("PINCH_OK")
+    elif args[5] == "cancel":
+        print("PINCH_RELEASED")
 elif args[:3] == ["shell", "cmd", "package"]:
     print("fake.game/.Main")

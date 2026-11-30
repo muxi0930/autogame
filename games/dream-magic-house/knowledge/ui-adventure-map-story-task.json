@@ -1,0 +1,32 @@
+{
+  "id": "ui-adventure-map-story-task",
+  "statement": "鬼怪監獄冒险地图左侧栏倒计时书本图标（截图约30,250）打开鉗鐐入獄主线/故事进度页：角色立绘、中央囚服按钮、底部0%进度与25%/50%/75%/100%奖励；点击中央囚服按钮打开任务详情：标题鉗鐐入獄(taskId:122800)，奖励20金币+10星星，目标換上囚服(objId:10027551)0/1并带放大镜；详情右上返回箭头回到进度页，点击覆盖层外侧场景关闭并回到冒险地图。",
+  "status": "confirmed",
+  "applicable_conditions": {
+    "game_version": "2.89.0",
+    "scene": "adventure-map",
+    "map": "鬼怪監獄",
+    "action": "tap-story-book"
+  },
+  "experiments": [
+    "experiment-525cc022f38f4f7e",
+    "experiment-6c10c0fa44884939"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 2,
+  "evidence": [
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/observation-9fc19d981a574cb1.json",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/action-9b02b571afc84605.json",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/observation-b2ca5f4ff3984682.json",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/observation-9fc19d981a574cb1.jpg",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/observation-b2ca5f4ff3984682.jpg",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/observation-be9da938ac3446de.json",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/action-90b079025dd14d99.json",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/observation-d9b4e9a9de6f4639.json",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/observation-be9da938ac3446de.jpg",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/observation-d9b4e9a9de6f4639.jpg"
+  ],
+  "updated_at": "2026-11-06T05:12:22.705359+00:00",
+  "revision": 1
+}

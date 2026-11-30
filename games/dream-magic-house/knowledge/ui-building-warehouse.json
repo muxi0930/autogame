@@ -1,0 +1,24 @@
+{
+  "id": "ui-building-warehouse",
+  "statement": "主界面最左下角图标（截图像素约40,315）是建築倉庫；打开后为建造分类列表，顶部5个分类标签，卡片显示園藝工坊0/1(5000金币)、裝飾牆加工廠(等级16)、地磚製作台(等级17)、護身符製作台(等级19)、白石2/2(8000)等，未达等级显示锁。",
+  "status": "probable",
+  "applicable_conditions": {
+    "screen": "main-hub",
+    "action": "tap-bottom-building-warehouse"
+  },
+  "experiments": [
+    "experiment-d0842fd76b314396"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 1,
+  "evidence": [
+    "games/dream-magic-house/traces/session-b96d0cf1337e4e06/observation-5c7e75df20cc47b0.json",
+    "games/dream-magic-house/traces/session-b96d0cf1337e4e06/action-59861663b34e48af.json",
+    "games/dream-magic-house/traces/session-b96d0cf1337e4e06/observation-f1147dcb9f23460b.json",
+    "games/dream-magic-house/traces/session-b96d0cf1337e4e06/observation-5c7e75df20cc47b0.jpg",
+    "games/dream-magic-house/traces/session-b96d0cf1337e4e06/observation-f1147dcb9f23460b.jpg"
+  ],
+  "updated_at": "2026-11-06T04:44:51.871333+00:00",
+  "revision": 1
+}

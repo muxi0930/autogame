@@ -1,0 +1,15 @@
+{
+  "id": "ui-world-map-interaction",
+  "statement": "地图选择界面（底部区域栏）双指缩放在本机未产生视图变化；单指拖动也未改变视图。该界面主要用于选择活动地图，不支持地图界面那种缩放。地图界面的缩放见 ui-map-pinch-zoom。",
+  "status": "hypothesis",
+  "applicable_conditions": {
+    "screen": "world-map"
+  },
+  "experiments": [],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 0,
+  "evidence": [],
+  "updated_at": "2026-11-06T04:58:03.094492+00:00",
+  "revision": 3
+}

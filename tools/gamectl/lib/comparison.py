@@ -63,4 +63,4 @@ def compare_sessions(sessions, sid, data):
               "limitations": "起始条件由已看图记录声明；单对描述性比较不能证明稳定收益，控制会话不证明全新 Codex 聊天隔离"}
     path = sessions.root / "games" / state["game_id"] / "evaluations" / f"{report['comparison_id']}.json"
     write_json(path, report)
-    return {"report_path": str(path), "report": report}
+    return {"report_path": sessions.reference(path), "report": report}

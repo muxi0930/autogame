@@ -1,3 +1,50 @@
 # 游戏知识索引
 
+- [general-adventure-task-playbook](general-adventure-task-playbook.json) — hypothesis：冒险地图通用任务经验（跨地图适用性待验证）：先阅读任务详情并明确子目标、进度及完成条件；指引丢失时从任务详情重新定位，等待镜头稳定并按实际画面确认目标和角色位置。指引附近若有阻挡，可有界检查相关障碍，确认代价与结果后再重新定位，勿将附近所有物件视为必需。部分交互需先选择对象再操作气泡；区分输入成功与游戏结果，角色移动或动画未结束时先观察，不重复消耗，结合资源变化及任务计数核实。采集与制作前检查所需材料及设施，外观相近的物件是否计入任务须以计数验证；当前目标不明时检查相关可行任务或前置条件。子目标完成后检查是否需要领取，领取后再核对奖励、任务状态与总进度。限时活动结束时保存画面、进度和未决动作；再次恢复时先观察并核实未决动作，避免重复输入。
+- [global-refining-continuous-input](global-refining-continuous-input.json) — hypothesis：用户说明的全局规则：精炼台需要持续投入材料以增加精炼进度；进度未满时，单纯等待时间不会完成精炼。应依据画面持续投入所需材料，观察进度与产出并核对任务计数。
+- [global-story-skip-rules](global-story-skip-rules.json) — hypothesis：游戏全局操作规则（用户指定）：所有剧情演出时，若用户或当前任务无特殊要求，一律使用右上角的跳过按钮跳过剧情；只有用户或当前任务明确要求观看、阅读或核实剧情内容时例外。跳过后重新观察并核实结果，不把跳过输入成功等同于任务完成。
+- [global-task-guidance-rules](global-task-guidance-rules.json) — probable：新手引导通用规则：若场景中没有指引或指引丢失，先打开任务面板重新锁定任务位置；进入任务详细面板后，点击子任务行末的放大镜可获得goto指引，goto会把镜头/角色带到该子任务目标对象附近。到达后根据目标对象和画面判断实际行为，可能是消除block、升级建筑、交互NPC或其他任务动作；完成后重新观察并核对任务进度。
+- [map-dwarf-tree-city-main-tasks](map-dwarf-tree-city-main-tasks.json) — hypothesis：矮人树都主线：左侧带倒计时的书本（完成时带绿色勾徽章）为进度入口，点徽章可打开主线进度页；点中央卡片进入任务详情。力氣展示(taskId:140361)子目标为採集鑽石礦、打開鐵箱(0/3)、敲碎巨石(0/1)；全部完成后进度页出现綠色領取，领取一次主线进度+2%（本次28%→30%）。敲碎巨石：任务详情点目标行会关闭详情并把镜头带到大片白色巨石堆（两处火盆旁），点击巨石出现带数字气泡，点击气泡后触发剧情（云雾/洞穴），右上跳過逐段跳过，随后弹出下一任务斷根重生(taskId:140363)详情。斷根重生含採集治癒晶石0/2、收集生命之泉0/3、施展治癒魔法0/1；洞穴场景内点击青色晶簇（能量14/16）与蓝色晶石不增加该任务计数，采集计数机制待确认。部分收集气泡点击后只出现[測試模式][goto v2][item]镜头跳转文本。
+- [tutorial-carrot-continuous-planting](tutorial-carrot-continuous-planting.json) — probable：新手菜园种植界面，按住胡萝卜图标一次拖过多个空地，可连续播种；本次覆盖两地，金币从848降至842。
+- [tutorial-giant-ice-stages](tutorial-giant-ice-stages.json) — probable：新手找到神秘人路径的三格巨型冰块需分阶段消除；首阶段按钮32能量，点击后体力76降至44、冰块缩为两格，下一阶段显示24。不能把一次点击当成整块冰已清除。后续本次观察费用依次24、16并最终触发神秘人剧情；仅单个对象经历，不推广所有冰块。
 - [tutorial-living-room-debris](tutorial-living-room-debris.json) — probable：新手客厅大扫除中，选择杂物后点击显示的12能量按钮，可清除该处杂物。
+- [tutorial-pool-treasure-fill](tutorial-pool-treasure-fill.json) — probable：金燦燦的寶藏任务中连续点击泳池内的金币堆/宝箱可收集宝藏，进度0/6→6/6（金币2615→4015、体力99995→99969）；6/6并跳过剧情后泳池自动注满蓝色水并出现完成字幕，即泳池修复完成。
+- [tutorial-task-claim-chaining](tutorial-task-claim-chaining.json) — probable：在任务面板点击完成卡片的領取按钮后，奖励以药水/星星图标飘出，面板随后显示下一项任务卡（本次安迪的驚喜→胡蘿蔔汁）；需再点击卡片才展开任务详情。
+- [ui-activity-promo-popup-queue](ui-activity-promo-popup-queue.json) — probable：启动或回主界面时会连续出现多则活动推广弹窗；每则含标题、插画、一句说明、立即前往按钮与剩余时间，右上X关闭当前弹窗后展示下一则活动。
+- [ui-activity-wizard-league](ui-activity-wizard-league.json) — probable：主界面左侧绿色问号活动图标（截图像素约157,138）打开巫師聯賽活动页；页面左侧标签为聯賽/全球/補給，顶部显示剩余时间，中部为插画，底部显示积分进度0/5、挑战按钮与取得5積分解鎖排行榜说明，右侧有每日獎勵。
+- [ui-adventure-map-camera-photo](ui-adventure-map-camera-photo.json) — probable：鬼怪監獄片场摄影机的实体热区在截图约322,192；点击其上方或黄色箭头的屏幕位置只会移动角色，箭头本身有动画，截图帧可能停留在偏离目标的时刻，不能以箭头尖端作为点击坐标。点击摄影机本体会出现胶片气泡（显示当前 x/4），点击气泡推进收集/拍照；收集到4/4后再点气泡会触发入獄照拍摄（角色手持编号牌），随后进入剧情。
+- [ui-adventure-map-character-reset](ui-adventure-map-character-reset.json) — probable：鬼怪監獄冒险地图中角色被炮筒发射到其他平台后，镜头goto只移动镜头不移动角色；执行 app stop 后重新 app launch，游戏会加载回冒险地图并把角色复位到片场默认位置，任务进度保留。
+- [ui-adventure-map-chest-open](ui-adventure-map-chest-open.json) — probable：鬼怪監獄「收获宝箱」(taskId:122885) 按两段子目标完成：①点任务详情「寻找宝箱钥匙」子任务行后详情关闭，镜头移到储藏区并出现指向地面紫金色钥匙的黄色箭头，直接点钥匙物件即收集钥匙1/1（底部弹出任务进度气泡）；②点气泡中带放大镜的宝箱图标，镜头移到宝箱区；持钥匙点宝箱出现带钥匙图标的蓝色气泡（数字1），点气泡即打开宝箱并完成目标，全程不消耗体力；回主线进度页点綠色領取，进度4%→5%，奖励20金币+10星。
+- [ui-adventure-map-collect-treat-cycle](ui-adventure-map-collect-treat-cycle.json) — probable：大塊頭室友流程：点子任务行goto到目标区→点绷带出现蓝色气泡→点气泡两次收集（本轮4/4）；治疗新室友同样goto→点躺地室友本体→出现绷带数量气泡4→点气泡触发治疗剧情→右上跳過逐段跳过→进度页出現領取，点击后进度2%→3%。美味花糖採集紅花：goto在多个区域间循环，点击花盆气泡后花盆消失但计数仍0/2，红花来源待确认。
+- [ui-adventure-map-daily-tasks](ui-adventure-map-daily-tasks.json) — probable：鬼怪監獄冒险地图底部左侧纸笔图标（截图约97,322）打开每日任務面板：副标题完成任務獲得積分并显示今日剩余时间；三张任务卡（種植任意作物8個0/8、消除任意障礙物10個7/10、消耗200點能量103/200）各带前往按钮；底部为30/100/300/1000积分档位的奖励轨道，并标注獎勵更新時間3天；X位于截图约614,24。
+- [ui-adventure-map-entry](ui-adventure-map-entry.json) — confirmed：世界地图越獄風雲区域点击鬼怪監獄节点底座（截图像素约190,145）即进入鬼怪監獄冒险地图：世界地图页消失，加载为电影片场庭院场景（狼人演员、摄像机、紫色幕布、蓝色水晶），HUD保留。点击节点上方鬼怪本体（约190,118）未触发进入，需点到底座/平台区域。
+- [ui-adventure-map-exit](ui-adventure-map-exit.json) — probable：鬼怪監獄冒险地图内右下角紫色地图图标（截图约595,325）可返回世界地图页；BACK 键不会返回地图选择界面，而是弹出離開遊戲确认框（確定要退出遊戲麼？），可点右上X取消。
+- [ui-adventure-map-garden-bloom-harvest](ui-adventure-map-garden-bloom-harvest.json) — probable：鬼怪監獄「赠礼求情」(taskId:122804) 采集机制：点任务详情子任务行的放大镜后，橙色虚线引出灰尘/泥土处的水滴气泡（原价25、折后18），点该气泡消耗体力，一旁花圃随即长出向日葵与水果堆；再点向日葵（气泡10）或水果堆（气泡15）出现蓝色采集气泡，点气泡后角色自动前往并扣体力，任务详情计数+1（每处只给1个）。本轮采集鲜花1/4、鲜果2/4后花圃被采空，其余花/果来源未找到；制作果篮0/1未开始。
+- [ui-adventure-map-goto-dashed-landmark](ui-adventure-map-goto-dashed-landmark.json) — hypothesis：部分goto引导会显示黄色虚线+地标。此时不要点击虚线或箭头本身，要根据画面点击虚线指向的建筑物（门、窗等）；点击建筑后与其弹出的气泡交互以继续任务。
+- [ui-adventure-map-hud-entries](ui-adventure-map-hud-entries.json) — probable：鬼怪監獄冒险地图底部HUD：左侧三个入口依次为黄星卡片=積分任務、纸笔=每日任務、蓝色徽章=公會（截图约30/97/160,322）；右侧红书=佳節風物錄收藏（约450,325）；其余为蜂蜜、背包与地图入口。左列另有活动/故事图标，其中带倒计时的书本图标为主线与故事推进入口。
+- [ui-adventure-map-main-progress-claim](ui-adventure-map-main-progress-claim.json) — probable：完成主线任务入獄第一步后，进度页出现绿色領取按钮；点击后奖励到账、头像出现金色奖章，主线进度由1%变为2%。每个主线任务完成后都需要单独点击領取才会增加1%进度。
+- [ui-adventure-map-main-task-cycle](ui-adventure-map-main-task-cycle.json) — probable：鬼怪監獄主线任务按“目标行→蓝色气泡→剧情→领取”推进：打开主线进度页后点中央任务按钮进入详情（含 taskId 与多个 objId 目标）；点目标行本体可关闭详情并在地图目标处显示带数字的蓝色气泡；点气泡后角色走到目标并触发剧情；右上跳過需逐段连点，剧情结束后进度页出现領取按钮，领取后金币/星星到账且进度+1%。点图片/地面只会移动角色，不带气泡或黄色箭头标记的对象不推进任务；放大镜按规则用于goto到子任务目标附近。
+- [ui-adventure-map-points-tasks](ui-adventure-map-points-tasks.json) — confirmed：鬼怪監獄冒险地图底部左侧黄星卡片（截图约30,322）打开積分任務面板：顶部有積分任務/積分獎勵两个标签、?帮助与X；積分任務页左侧为大獎预览，中部任务列表（換上囚服0/1奖励20、修復藍色鬼怪相框0/20奖励24、修復紅色鬼怪相框0/12奖励16、點亮壁燈0/19奖励30，均带新!与放大镜），右侧驚喜寶箱100~400与0/5进度；積分獎勵页为10/30/50/100/200等积分档位的横向奖励轨道。点击任务行放大镜会关闭面板回到冒险地图。
+- [ui-adventure-map-relax-area](ui-adventure-map-relax-area.json) — probable：放鬆時間(taskId:122803)：点子任务行goto后会显示橙色虚线与白色光点，光点引导到铁门；点击铁门出现蓝色气泡26，点击气泡后任务完成；进度页出现領取，点击后进度3%→4%。地图可通过左右拖动平移，用来查看被墙挡住的房间。
+- [ui-adventure-map-story-task](ui-adventure-map-story-task.json) — confirmed：鬼怪監獄冒险地图左侧栏倒计时书本图标（截图约30,250）打开鉗鐐入獄主线/故事进度页：角色立绘、中央囚服按钮、底部0%进度与25%/50%/75%/100%奖励；点击中央囚服按钮打开任务详情：标题鉗鐐入獄(taskId:122800)，奖励20金币+10星星，目标換上囚服(objId:10027551)0/1并带放大镜；详情右上返回箭头回到进度页，点击覆盖层外侧场景关闭并回到冒险地图。
+- [ui-adventure-map-task-behavior-types](ui-adventure-map-task-behavior-types.json) — hypothesis：按行为区分：①点击任务详情中的子任务行=自动goto，关闭详情并把镜头带到目标区域（收集膠卷→炮筒区，拍照→片场摄影机），但不移动角色；②在目标附近点地面会召出蓝色气泡（数字=能量消耗），点气泡让角色就位并扣除对应能量；③炮筒是发射交互，角色就位后点炮筒会把角色发射到新平台（宝箱/火把/雕像区），属于跨区移动；④点击地面/普通物件只移动角色，不推进任务；⑤剧情演出用右上跳過逐段推进，结束后回进度页领取，进度+1%。入獄第一步仍需在角色与目标同区时完成收集与拍照。
+- [ui-adventure-map-task-order](ui-adventure-map-task-order.json) — probable：冒险地图任务进度页的任务面板按横向排列，可左右滑动；向右滑动任务列表会显示更靠左/更早的任务（本轮从美味花糖滑到放鬆時間）。完成顺序应优先从左到右：若目标任务不是最左，先把列表滑到最左端，优先完成最左侧任务，再依次向右推进。
+- [ui-backpack-categories](ui-backpack-categories.json) — probable：背包顶部有5个分类标签（叶子/蜜罐/星光/箱子/日历），点击标签切换物品组；星光页为加速/道具（药袋、星星、药水、钥匙、锤、斧等），箱子页为宝石/收藏类（钻石、水晶球、贝壳、化石等）。
+- [ui-backpack-panel](ui-backpack-panel.json) — probable：点击底栏橙色背包图标（截图像素约548,330）打开背包；顶部5个分类标签页，内容为5列材料格，每格显示图标与持有数量，右上X关闭。
+- [ui-building-warehouse](ui-building-warehouse.json) — probable：主界面最左下角图标（截图像素约40,315）是建築倉庫；打开后为建造分类列表，顶部5个分类标签，卡片显示園藝工坊0/1(5000金币)、裝飾牆加工廠(等级16)、地磚製作台(等级17)、護身符製作台(等级19)、白石2/2(8000)等，未达等级显示锁。
+- [ui-component-open-questions](ui-component-open-questions.json) — hypothesis：仍待补充：推进器小活动、排行榜等左侧动态按钮仅在对应后台活动开启时出现，本轮未在左侧按钮群直接定位其独立图标；排行榜仅观察到启动弹窗与巫師聯賽内的積分排行榜页。常规任务板与建築倉庫已按用户指认确认。
+- [ui-daily-tasks-panel](ui-daily-tasks-panel.json) — probable：点击主界面底栏白色柜子图标（截图像素约95,330）打开每日任務；面板显示今日剩余时间、3项任务进度（种植/消除障碍/消耗能量）、积分与30/100/300/1000奖励轨道，右上X关闭。
+- [ui-dynamic-left-activity-buttons](ui-dynamic-left-activity-buttons.json) — hypothesis：主页面左侧按钮群按后台活动配置动态显示：推进器、排行榜等活动仅在对应活动存在时才出现，活动结束后隐藏；本轮左列可见幽灵、气球、绿色问号、拼图书、果实、蓝色幽灵等活动图标，未出现推进器图标（用户说明）。
+- [ui-endless-map-nodes](ui-endless-map-nodes.json) — confirmed：越獄風雲为无尽地图活动：世界地图页点击底部区域栏会切换中央地图并显示活动节点（鬼怪監獄可进入、永冬旅館与滾冬小鎮带锁），节点带“新”标记；其他区域如冒险故事/魔法婚友社以单个活动节点呈现。
+- [ui-garden-pinch](ui-garden-pinch.json) — probable：家园菜园场景中，水平双指张开可放大、合拢可缩小游戏视野；固定HUD不随地图缩放。当前控制器pinch已分别实测一次放大和一次缩小，各方向仍按单次验证处理。
+- [ui-guild-panel](ui-guild-panel.json) — probable：点击底栏蓝色旗帜图标（截图像素约225,330）打开公會面板；含加入/創建两个标签、公會ID搜索与搜尋/快速加入、公会列表（人数x/30、查看詳情），关闭X在画面右上角约(594,24)。
+- [ui-main-hub-layout](ui-main-hub-layout.json) — hypothesis：主界面（家園室内）布局：顶部资源栏为体力2075/金币913596/宝石19794及加号；左上角为玩家头像与等级15；左侧为两列带倒计时的活动图标（幽灵、气球、绿色问号、拼图书、果实等）；底栏从左到右为商店、每日任務、社交、公會、圖鑑、家具布置、背包、地图；右上角播放按钮展开信件/设置/云存档快捷菜单。
+- [ui-map-pinch-zoom](ui-map-pinch-zoom.json) — confirmed：实际地图界面（带游戏HUD的花园/场景地图）支持双指缩放：双指张开（截图指距100→240）放大地图，双指合拢（240→100）缩小地图，缩放围绕手势中心；地图选择界面（底部区域栏）不响应同样的双指缩放。控制器 pinch 需使用 screenshot 坐标空间，中心与指距会自动换算为设备坐标。
+- [ui-player-profile-panel](ui-player-profile-panel.json) — probable：点击主界面左上头像右下区域（截图像素约52,48）可打开個人信息面板；面板显示头像/等级15、昵称、经验条、公会状态（尚未加入公會）、點讚數10、粉絲數5和主線進度四季森林。
+- [ui-ranking-pages](ui-ranking-pages.json) — hypothesis：排行榜相关界面：启动弹窗为1/2/3领奖台插画、活动说明、立即前往与倒计时；巫師聯賽内可进入積分排行榜页，含排名/獎勵标签、票券数量、0/5积分进度与挑战按钮。独立的全服排行榜按钮未在当前左侧按钮群出现。
+- [ui-regular-task-board](ui-regular-task-board.json) — probable：主界面左下角、最左下角建筑仓库图标上方的剪贴板图标（截图像素约37,249）是常规任务板；点击后打开当前主线任务页（本轮为浮雕謎題），页内再点木牌上的卡片按钮进入任务详情。冒险地图中的主线任务入口与此一致（用户说明）。
+- [ui-task-detail-panel](ui-task-detail-panel.json) — probable：任务详情面板：标题“浮雕謎題(taskId:124301)”，左侧奖励200金币+20星星，右侧目标“解開浮雕上的謎 0/1”和放大镜goto按钮；BACK先回任务故事页，再回主界面。
+- [ui-world-map-event-areas](ui-world-map-event-areas.json) — probable：世界地图页底部区域栏的每个圆形入口对应一个活动地图（家園、越獄風雲、冒险故事、魔法婚友社等），带剩余时间；点击圆形入口切换中央地图与标题。
+- [ui-world-map-home-return](ui-world-map-home-return.json) — confirmed：世界地图（区域选择）页底部区域栏最左侧的树屋图标是家園入口（展开态截图约50,290，折叠态约40,300）；点击后返回家园主界面，首次进入可能先显示资源更新加载画面。本次第一次点击发生在区域栏展开动画期间未生效，待展开后点击成功，建议等图标稳定后再点。
+- [ui-world-map-interaction](ui-world-map-interaction.json) — hypothesis：地图选择界面（底部区域栏）双指缩放在本机未产生视图变化；单指拖动也未改变视图。该界面主要用于选择活动地图，不支持地图界面那种缩放。地图界面的缩放见 ui-map-pinch-zoom。
+- [ui-world-map-page](ui-world-map-page.json) — probable：点击底栏右下地图图标（截图像素约584,331）打开世界地图页；顶部横幅为当前区域名（如越獄風雲），中部为地图节点，底部横向栏含家園和多个带倒计时的活动区域入口。

@@ -1,0 +1,35 @@
+{
+  "id": "ui-adventure-map-chest-open",
+  "statement": "鬼怪監獄「收获宝箱」(taskId:122885) 按两段子目标完成：①点任务详情「寻找宝箱钥匙」子任务行后详情关闭，镜头移到储藏区并出现指向地面紫金色钥匙的黄色箭头，直接点钥匙物件即收集钥匙1/1（底部弹出任务进度气泡）；②点气泡中带放大镜的宝箱图标，镜头移到宝箱区；持钥匙点宝箱出现带钥匙图标的蓝色气泡（数字1），点气泡即打开宝箱并完成目标，全程不消耗体力；回主线进度页点綠色領取，进度4%→5%，奖励20金币+10星。",
+  "status": "probable",
+  "applicable_conditions": {
+    "game_version": "2.89.0",
+    "map": "鬼怪監獄",
+    "task_id": "122885"
+  },
+  "experiments": [
+    "experiment-9d6af3f48d824d32",
+    "experiment-b7c38e82ee2d47f6",
+    "experiment-3965fed1aee149f3"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 3,
+  "evidence": [
+    "games/dream-magic-house/traces/session-c4f53d941fa5441c/observation-9a77c430d855431f.json",
+    "games/dream-magic-house/traces/session-c4f53d941fa5441c/action-c16c6bba16ee42dc.json",
+    "games/dream-magic-house/traces/session-c4f53d941fa5441c/observation-300266455bb94df2.json",
+    "games/dream-magic-house/traces/session-c4f53d941fa5441c/observation-9a77c430d855431f.jpg",
+    "games/dream-magic-house/traces/session-c4f53d941fa5441c/observation-300266455bb94df2.jpg",
+    "games/dream-magic-house/traces/session-c4f53d941fa5441c/observation-841f58b6490a4494.json",
+    "games/dream-magic-house/traces/session-c4f53d941fa5441c/action-229dd1d9161b4a06.json",
+    "games/dream-magic-house/traces/session-c4f53d941fa5441c/observation-fa6acf3541d544fc.json",
+    "games/dream-magic-house/traces/session-c4f53d941fa5441c/observation-841f58b6490a4494.jpg",
+    "games/dream-magic-house/traces/session-c4f53d941fa5441c/observation-fa6acf3541d544fc.jpg",
+    "games/dream-magic-house/traces/session-c4f53d941fa5441c/action-41b269a766864d14.json",
+    "games/dream-magic-house/traces/session-c4f53d941fa5441c/observation-c7dbfb1c40724018.json",
+    "games/dream-magic-house/traces/session-c4f53d941fa5441c/observation-c7dbfb1c40724018.jpg"
+  ],
+  "updated_at": "2026-11-06T06:40:46.513790+00:00",
+  "revision": 1
+}

@@ -1,0 +1,24 @@
+{
+  "id": "ui-player-profile-panel",
+  "statement": "点击主界面左上头像右下区域（截图像素约52,48）可打开個人信息面板；面板显示头像/等级15、昵称、经验条、公会状态（尚未加入公會）、點讚數10、粉絲數5和主線進度四季森林。",
+  "status": "probable",
+  "applicable_conditions": {
+    "scene": "main-hub",
+    "action": "tap-avatar"
+  },
+  "experiments": [
+    "experiment-70afab73b6984a8f"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 1,
+  "evidence": [
+    "games/dream-magic-house/traces/session-8661653c27a64abc/observation-78fd7c6ab10b4635.json",
+    "games/dream-magic-house/traces/session-8661653c27a64abc/action-e048f911b0a441aa.json",
+    "games/dream-magic-house/traces/session-8661653c27a64abc/observation-14d390f780314b51.json",
+    "games/dream-magic-house/traces/session-8661653c27a64abc/observation-78fd7c6ab10b4635.jpg",
+    "games/dream-magic-house/traces/session-8661653c27a64abc/observation-14d390f780314b51.jpg"
+  ],
+  "updated_at": "2026-11-06T04:36:37.449889+00:00",
+  "revision": 1
+}

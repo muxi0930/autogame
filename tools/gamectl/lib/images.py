@@ -6,12 +6,13 @@ from PIL import Image
 from .common import GamectlError
 
 
-def compress_screenshot(data, short_edge=768):
+def compress_screenshot(data, short_edge=360):
     try:
         with Image.open(BytesIO(data)) as source:
             image = source.convert("RGB")
             width, height = image.size
-            scale = min(1, short_edge / min(width, height))
+            source_short_edge = min(width, height)
+            scale = 1 if source_short_edge < 760 else min(1, short_edge / source_short_edge)
             size = (max(1, round(width * scale)), max(1, round(height * scale)))
             if size != image.size:
                 image = image.resize(size, Image.Resampling.LANCZOS)

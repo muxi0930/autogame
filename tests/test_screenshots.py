@@ -1,9 +1,8 @@
-from io import BytesIO
 import json
 
 from PIL import Image
 
-from tools.gamectl.lib.common import GamectlError
+from tools.gamectl.lib.common import GamectlError, read_json
 from tools.gamectl.lib.images import compress_screenshot
 from tests.support import Harness
 
@@ -22,17 +21,50 @@ class ScreenshotTests(Harness):
         directory = self.sessions.trace_dir(self.state)
         self.assertFalse(list(directory.glob("*.png")))
         self.assertEqual((obs["width"], obs["height"]), (1080, 1920))
-        self.assertEqual((obs["screenshot_width"], obs["screenshot_height"]), (768, 1365))
-        with Image.open(obs["screenshot_path"]) as image:
-            self.assertEqual((image.format, image.size), ("JPEG", (768, 1365)))
-        self.assertEqual(obs["screenshot_to_native"]["scale_y"], 1920 / 1365)
+        self.assertEqual((obs["screenshot_width"], obs["screenshot_height"]), (360, 640))
+        with Image.open(self.root / obs["screenshot_path"]) as image:
+            self.assertEqual((image.format, image.size), ("JPEG", (360, 640)))
+        self.assertEqual(obs["screenshot_to_native"]["scale_y"], 3)
 
     def test_landscape_and_small_images_preserve_aspect_without_upscaling(self):
-        for original, expected in [((1920, 1080), (1365, 768)), ((16, 32), (16, 32))]:
+        for original, expected in [((1920, 1080), (640, 360)), ((16, 32), (16, 32))]:
             with self.subTest(size=original):
                 self.screenshot(original)
                 _, width, height = compress_screenshot((self.root / "screenshot.png").read_bytes())
                 self.assertEqual((width, height), expected)
+
+    def test_only_images_at_or_above_760_short_edge_are_resized(self):
+        for original, expected in [((640, 380), (640, 380)), ((380, 640), (380, 640)),
+                                   ((1280, 720), (1280, 720)), ((1200, 759), (1200, 759)),
+                                   ((1200, 760), (568, 360)), ((760, 1200), (360, 568))]:
+            with self.subTest(size=original):
+                self.screenshot(original)
+                _, width, height = compress_screenshot((self.root / "screenshot.png").read_bytes())
+                self.assertEqual((width, height), expected)
+
+    def test_low_resolution_step_coordinates_are_native_one_to_one(self):
+        self.screenshot((640, 380))
+        observation = self.observe()
+        self.assertEqual((observation["width"], observation["height"]), (640, 380))
+        self.assertEqual((observation["screenshot_width"], observation["screenshot_height"]), (640, 380))
+        self.assertEqual(observation["screenshot_to_native"], {"scale_x": 1, "scale_y": 1})
+        with Image.open(self.root / observation["screenshot_path"]) as image:
+            self.assertEqual((image.format, image.size), ("JPEG", (640, 380)))
+        actions = [
+            ("tap", {"x": 639, "y": 379}),
+            ("long_press", {"x": 638, "y": 378, "duration_ms": 100}),
+            ("swipe", {"from_x": 0, "from_y": 0, "to_x": 639, "to_y": 379, "duration_ms": 100}),
+            ("pinch", {"center_x": 320, "center_y": 190, "start_distance": 100,
+                       "end_distance": 200, "duration_ms": 100})]
+        for kind, parameters in actions:
+            with self.subTest(kind=kind):
+                result = self.controller.step(self.sid, {"action": {
+                    "kind": kind, "parameters": parameters, "coordinate_space": "screenshot"}, "wait_ms": 1})
+                self.assertEqual(result["action_status"], "succeeded")
+                action = read_json(self.sessions.trace_dir(self.state) / f"{result['action_id']}.json")
+                self.assertEqual(action["input_parameters"], parameters)
+                self.assertEqual(action["parameters"], parameters)
+                self.annotate(result, action=action)
 
     def test_cli_uses_compressed_coordinates_and_configured_short_edge(self):
         self.screenshot((1080, 1920))
@@ -49,10 +81,10 @@ class ScreenshotTests(Harness):
         self.screenshot((1080, 1920))
         self.observe()
         actions = [
-            ("swipe", {"from_x": 0, "from_y": 0, "to_x": 767, "to_y": 1364, "duration_ms": 100},
-             ["shell", "input", "swipe", "0", "0", "1079", "1919", "100"]),
-            ("long_press", {"x": 384, "y": 455, "duration_ms": 100},
-             ["shell", "input", "swipe", "540", "640", "540", "640", "100"]),
+            ("swipe", {"from_x": 0, "from_y": 0, "to_x": 359, "to_y": 639, "duration_ms": 100},
+             ["shell", "input", "swipe", "0", "0", "1077", "1917", "100"]),
+            ("long_press", {"x": 180, "y": 213, "duration_ms": 100},
+             ["shell", "input", "swipe", "540", "639", "540", "639", "100"]),
         ]
         for kind, parameters, expected in actions:
             with self.subTest(kind=kind):
@@ -60,14 +92,14 @@ class ScreenshotTests(Harness):
                 self.assertEqual(self.input_calls()[-1], expected)
                 self.annotate(action, action=action)
 
-    def test_native_default_and_compressed_bounds(self):
+    def test_native_coordinates_and_compressed_bounds(self):
         self.screenshot((1080, 1920))
         self.observe()
-        for x, y in [(768, 0), (0, 1365), (-1, 0)]:
+        for x, y in [(360, 0), (0, 640), (-1, 0)]:
             with self.assertRaisesRegex(GamectlError, "压缩截图范围"):
                 self.controller.action(self.sid, "tap", {"x": x, "y": y}, coordinate_space="screenshot")
         self.assertFalse(self.input_calls())
-        self.controller.action(self.sid, "tap", {"x": 1000, "y": 1800})
+        self.controller.action(self.sid, "tap", {"x": 1000, "y": 1800}, coordinate_space="native")
         self.assertEqual(self.input_calls()[-1], ["shell", "input", "tap", "1000", "1800"])
 
     def test_invalid_image_and_short_edge_reject_without_input(self):

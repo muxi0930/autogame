@@ -1,0 +1,25 @@
+{
+  "id": "ui-adventure-map-exit",
+  "statement": "鬼怪監獄冒险地图内右下角紫色地图图标（截图约595,325）可返回世界地图页；BACK 键不会返回地图选择界面，而是弹出離開遊戲确认框（確定要退出遊戲麼？），可点右上X取消。",
+  "status": "probable",
+  "applicable_conditions": {
+    "scene": "adventure-map",
+    "action": "tap-bottom-map-icon",
+    "game_version": "2.89.0"
+  },
+  "experiments": [
+    "experiment-eca3b19533c4447c"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 1,
+  "evidence": [
+    "games/dream-magic-house/traces/session-83e288531a4b4584/observation-aaec6f5d79ae4f92.json",
+    "games/dream-magic-house/traces/session-83e288531a4b4584/action-8ae0e2286800470e.json",
+    "games/dream-magic-house/traces/session-83e288531a4b4584/observation-50c2cab5a9974343.json",
+    "games/dream-magic-house/traces/session-83e288531a4b4584/observation-aaec6f5d79ae4f92.jpg",
+    "games/dream-magic-house/traces/session-83e288531a4b4584/observation-50c2cab5a9974343.jpg"
+  ],
+  "updated_at": "2026-11-06T05:06:03.247862+00:00",
+  "revision": 1
+}

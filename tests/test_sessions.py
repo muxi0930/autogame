@@ -44,7 +44,7 @@ class SessionTests(Harness):
 
     def test_expired_session_rejects_input_before_adb(self):
         self.expire()
-        code, result = self.cli("tap", "--x", "1", "--y", "1")
+        code, result = self.cli("tap", "--x", "1", "--y", "1", "--coordinate-space", "native")
         self.assertEqual(code, 1)
         self.assertEqual(result["error"]["code"], "DEADLINE")
         self.assertFalse((self.root / "adb-calls.jsonl").exists())
@@ -88,7 +88,7 @@ class SessionTests(Harness):
         limits = self.root / "limits.json"
         limits.write_text('{"segment_timeout_seconds":0.2}')
         code, result = self.cli("run", "--game", "test", "--device", "fake:1", "--goal", "deadline check",
-                                "--limits-file", str(limits), "--codex", str(agent))
+                                "--limits-file", limits.name, "--codex", str(agent))
         self.assertEqual(code, 1)
         self.assertEqual(result["command_status"], "error")
         self.assertEqual(result["error"]["code"], "DEADLINE")

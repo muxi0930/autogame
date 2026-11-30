@@ -1,0 +1,23 @@
+{
+  "id": "global-task-guidance-rules",
+  "statement": "新手引导通用规则：若场景中没有指引或指引丢失，先打开任务面板重新锁定任务位置；进入任务详细面板后，点击子任务行末的放大镜可获得goto指引，goto会把镜头/角色带到该子任务目标对象附近。到达后根据目标对象和画面判断实际行为，可能是消除block、升级建筑、交互NPC或其他任务动作；完成后重新观察并核对任务进度。",
+  "status": "probable",
+  "applicable_conditions": {
+    "game_id": "dream-magic-house",
+    "game_version": "2.89.0",
+    "scope": "任务面板与新手引导"
+  },
+  "experiments": [],
+  "evidence": [
+    "games/dream-magic-house/traces/session-ca639f83ebed47fe/observation-9d32a74591284cc5.jpg",
+    "games/dream-magic-house/traces/session-ca639f83ebed47fe/action-40a3e78ee8624622.json",
+    "games/dream-magic-house/traces/session-ca639f83ebed47fe/observation-f1e28bb257d64e4a.jpg",
+    "games/dream-magic-house/traces/session-ca639f83ebed47fe/observation-03031aec8c3d4595.jpg"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 1,
+  "updated_at": "2026-11-05T12:40:00+00:00",
+  "revision": 1,
+  "user_guidance": true
+}

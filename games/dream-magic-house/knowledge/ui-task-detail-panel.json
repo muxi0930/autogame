@@ -1,0 +1,24 @@
+{
+  "id": "ui-task-detail-panel",
+  "statement": "任务详情面板：标题“浮雕謎題(taskId:124301)”，左侧奖励200金币+20星星，右侧目标“解開浮雕上的謎 0/1”和放大镜goto按钮；BACK先回任务故事页，再回主界面。",
+  "status": "probable",
+  "applicable_conditions": {
+    "screen": "task-board",
+    "action": "tap-task-card"
+  },
+  "experiments": [
+    "experiment-35ec77ab81db407d"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 1,
+  "evidence": [
+    "games/dream-magic-house/traces/session-b96d0cf1337e4e06/observation-317c2cf3ac9f42d8.json",
+    "games/dream-magic-house/traces/session-b96d0cf1337e4e06/action-639cca2bccc345e8.json",
+    "games/dream-magic-house/traces/session-b96d0cf1337e4e06/observation-d4fb305bcd2a4260.json",
+    "games/dream-magic-house/traces/session-b96d0cf1337e4e06/observation-317c2cf3ac9f42d8.jpg",
+    "games/dream-magic-house/traces/session-b96d0cf1337e4e06/observation-d4fb305bcd2a4260.jpg"
+  ],
+  "updated_at": "2026-11-06T04:44:51.790341+00:00",
+  "revision": 1
+}

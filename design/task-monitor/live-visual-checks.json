@@ -1,0 +1,38 @@
+[
+  {
+    "width": 1440,
+    "errors": [],
+    "dimensions": {
+      "viewport": 1440,
+      "width": 1440,
+      "broken": []
+    },
+    "small": [],
+    "bodySmall": [],
+    "lowContrast": []
+  },
+  {
+    "width": 375,
+    "errors": [],
+    "dimensions": {
+      "viewport": 375,
+      "width": 375,
+      "broken": []
+    },
+    "small": [],
+    "bodySmall": [],
+    "lowContrast": []
+  },
+  {
+    "width": 812,
+    "errors": [],
+    "dimensions": {
+      "viewport": 812,
+      "width": 812,
+      "broken": []
+    },
+    "small": [],
+    "bodySmall": [],
+    "lowContrast": []
+  }
+]

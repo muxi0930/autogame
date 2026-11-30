@@ -1,0 +1,28 @@
+{
+  "id": "ui-map-pinch-zoom",
+  "statement": "实际地图界面（带游戏HUD的花园/场景地图）支持双指缩放：双指张开（截图指距100→240）放大地图，双指合拢（240→100）缩小地图，缩放围绕手势中心；地图选择界面（底部区域栏）不响应同样的双指缩放。控制器 pinch 需使用 screenshot 坐标空间，中心与指距会自动换算为设备坐标。",
+  "status": "confirmed",
+  "applicable_conditions": {
+    "screen": "game-map",
+    "action": "pinch"
+  },
+  "experiments": [
+    "experiment-4a9025d839ab42ac",
+    "experiment-66268213bfbd440f"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 2,
+  "evidence": [
+    "games/dream-magic-house/traces/session-115b4cd1f4284fab/observation-de6aa55dbd224fec.json",
+    "games/dream-magic-house/traces/session-115b4cd1f4284fab/action-3e9b47320af3495d.json",
+    "games/dream-magic-house/traces/session-115b4cd1f4284fab/observation-ecd7e25d5ab5496d.json",
+    "games/dream-magic-house/traces/session-115b4cd1f4284fab/observation-de6aa55dbd224fec.jpg",
+    "games/dream-magic-house/traces/session-115b4cd1f4284fab/observation-ecd7e25d5ab5496d.jpg",
+    "games/dream-magic-house/traces/session-115b4cd1f4284fab/action-c139784d1a464711.json",
+    "games/dream-magic-house/traces/session-115b4cd1f4284fab/observation-31062d29aeeb4031.json",
+    "games/dream-magic-house/traces/session-115b4cd1f4284fab/observation-31062d29aeeb4031.jpg"
+  ],
+  "updated_at": "2026-11-06T04:58:02.997812+00:00",
+  "revision": 1
+}

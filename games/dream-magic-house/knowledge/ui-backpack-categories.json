@@ -1,0 +1,24 @@
+{
+  "id": "ui-backpack-categories",
+  "statement": "背包顶部有5个分类标签（叶子/蜜罐/星光/箱子/日历），点击标签切换物品组；星光页为加速/道具（药袋、星星、药水、钥匙、锤、斧等），箱子页为宝石/收藏类（钻石、水晶球、贝壳、化石等）。",
+  "status": "probable",
+  "applicable_conditions": {
+    "scene": "backpack",
+    "action": "tap-category"
+  },
+  "experiments": [
+    "experiment-16adf2ed5c7a4247"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 1,
+  "evidence": [
+    "games/dream-magic-house/traces/session-b96d0cf1337e4e06/observation-c34964f2180b4e74.json",
+    "games/dream-magic-house/traces/session-b96d0cf1337e4e06/action-732e3f34dc844cf6.json",
+    "games/dream-magic-house/traces/session-b96d0cf1337e4e06/observation-e88a03f446e04fc1.json",
+    "games/dream-magic-house/traces/session-b96d0cf1337e4e06/observation-c34964f2180b4e74.jpg",
+    "games/dream-magic-house/traces/session-b96d0cf1337e4e06/observation-e88a03f446e04fc1.jpg"
+  ],
+  "updated_at": "2026-11-06T04:39:13.557998+00:00",
+  "revision": 1
+}

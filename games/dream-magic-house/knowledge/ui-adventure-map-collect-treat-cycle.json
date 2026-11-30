@@ -1,0 +1,32 @@
+{
+  "id": "ui-adventure-map-collect-treat-cycle",
+  "statement": "大塊頭室友流程：点子任务行goto到目标区→点绷带出现蓝色气泡→点气泡两次收集（本轮4/4）；治疗新室友同样goto→点躺地室友本体→出现绷带数量气泡4→点气泡触发治疗剧情→右上跳過逐段跳过→进度页出現領取，点击后进度2%→3%。美味花糖採集紅花：goto在多个区域间循环，点击花盆气泡后花盆消失但计数仍0/2，红花来源待确认。",
+  "status": "probable",
+  "applicable_conditions": {
+    "game_version": "2.89.0",
+    "scene": "adventure-map",
+    "map": "鬼怪監獄",
+    "task": "大塊頭室友"
+  },
+  "experiments": [
+    "experiment-357b7b345f4e47b3",
+    "experiment-85df355a51ed4f7c"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 2,
+  "evidence": [
+    "games/dream-magic-house/traces/session-6f6fcc57551a4873/observation-0912f1e4bc6d41dc.json",
+    "games/dream-magic-house/traces/session-6f6fcc57551a4873/action-0e0059cede33455b.json",
+    "games/dream-magic-house/traces/session-6f6fcc57551a4873/observation-6c4a4749e6ae4899.json",
+    "games/dream-magic-house/traces/session-6f6fcc57551a4873/observation-0912f1e4bc6d41dc.jpg",
+    "games/dream-magic-house/traces/session-6f6fcc57551a4873/observation-6c4a4749e6ae4899.jpg",
+    "games/dream-magic-house/traces/session-6f6fcc57551a4873/observation-3f64a1ac2ff24bd1.json",
+    "games/dream-magic-house/traces/session-6f6fcc57551a4873/action-6ec6ade348b84c91.json",
+    "games/dream-magic-house/traces/session-6f6fcc57551a4873/observation-5f7004ab31144bbb.json",
+    "games/dream-magic-house/traces/session-6f6fcc57551a4873/observation-3f64a1ac2ff24bd1.jpg",
+    "games/dream-magic-house/traces/session-6f6fcc57551a4873/observation-5f7004ab31144bbb.jpg"
+  ],
+  "updated_at": "2026-11-06T06:08:19.916452+00:00",
+  "revision": 1
+}

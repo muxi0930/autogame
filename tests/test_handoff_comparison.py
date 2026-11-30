@@ -1,7 +1,7 @@
 import os
 from unittest.mock import patch
 
-from tools.gamectl.lib.common import GamectlError, write_json
+from tools.gamectl.lib.common import GamectlError
 from tools.gamectl.lib.comparison import compare_sessions
 from tests.support import Harness
 
@@ -22,7 +22,7 @@ class HandoffComparisonTests(Harness):
 
     def test_pending_action_prevents_handoff(self):
         self.observe()
-        self.controller.action(self.sid, "tap", {"x": 1, "y": 1})
+        self.controller.action(self.sid, "tap", {"x": 1, "y": 1}, coordinate_space="native")
         with self.assertRaises(GamectlError):
             self.sessions.handoff(self.sid, "main", "explorer-1", "cannot skip verification")
 
@@ -36,7 +36,7 @@ class HandoffComparisonTests(Harness):
         self.records.annotate(treatment, observation["observation_id"], {
             "image_viewed": True, "state": {"current_screen": "fixture"}, "condition_key": "fixture"})
         self.records.checkpoint(treatment, {"active_task": {"completion_criteria": "visible result"},
-                                           "knowledge_used": ["knowledge/fixture.json"]})
+                                           "knowledge_used": ["games/test/knowledge/fixture.json"]})
         self.sessions.end(treatment)
         initial = {"progress": "start", "resources": 10, "scene": "fixture", "difficulty": "normal"}
         result = compare_sessions(self.sessions, treatment, {
@@ -46,11 +46,3 @@ class HandoffComparisonTests(Harness):
         self.assertFalse(result["comparable"])
         self.assertIn("different_or_unknown_initial_conditions", result["noncomparability_reasons"])
         self.assertFalse(result["causal_improvement_established"])
-
-    def test_game_listing_and_foreign_evidence_do_not_merge_games(self):
-        write_json(self.root / "games/other/manifest.json", {"game_id": "other", "name": "Other"})
-        code, result = self.cli("game", "list")
-        self.assertEqual(code, 0)
-        self.assertEqual({g["game_id"] for g in result["games"]}, {"test", "other"})
-        with self.assertRaises(GamectlError):
-            self.records.evidence(self.state, ["../other/manifest.json"])

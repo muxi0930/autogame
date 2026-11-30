@@ -1,0 +1,28 @@
+{
+  "id": "ui-garden-pinch",
+  "statement": "家园菜园场景中，水平双指张开可放大、合拢可缩小游戏视野；固定HUD不随地图缩放。当前控制器pinch已分别实测一次放大和一次缩小，各方向仍按单次验证处理。",
+  "status": "probable",
+  "applicable_conditions": {
+    "screen": "home-garden",
+    "gesture": "horizontal-two-pointer-pinch"
+  },
+  "experiments": [
+    "experiment-c6283554d1414203",
+    "experiment-bf1e3c455c9e411c"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 2,
+  "evidence": [
+    "games/dream-magic-house/traces/session-e3737bb56df64c60/observation-92f7d4afd4644d11.json",
+    "games/dream-magic-house/traces/session-e3737bb56df64c60/action-4da5c7e8ff474554.json",
+    "games/dream-magic-house/traces/session-e3737bb56df64c60/observation-78f5428bb93a4185.json",
+    "games/dream-magic-house/traces/session-e3737bb56df64c60/observation-92f7d4afd4644d11.jpg",
+    "games/dream-magic-house/traces/session-e3737bb56df64c60/observation-78f5428bb93a4185.jpg",
+    "games/dream-magic-house/traces/session-e3737bb56df64c60/action-67a0b6f63f644ea5.json",
+    "games/dream-magic-house/traces/session-e3737bb56df64c60/observation-a268e9e584fd41b5.json",
+    "games/dream-magic-house/traces/session-e3737bb56df64c60/observation-a268e9e584fd41b5.jpg"
+  ],
+  "updated_at": "2026-11-06T04:53:18.932146+00:00",
+  "revision": 1
+}

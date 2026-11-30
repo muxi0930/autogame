@@ -1,0 +1,4351 @@
+{
+  "capturedAt": "2026-11-30T08:38:05.017Z",
+  "gameId": "dream-magic-house",
+  "gameName": "梦幻魔法屋",
+  "projectName": "autogame",
+  "sourceRoot": "games/dream-magic-house/traces",
+  "sessionCount": 36,
+  "currentSessionId": "session-dcd90b4fc1aa4cae",
+  "sessions": [
+    {
+      "id": "session-dcd90b4fc1aa4cae",
+      "startedAt": "2026-11-30T08:23:10.003108+00:00",
+      "updatedAt": "2026-11-30T08:38:02.280037+00:00",
+      "deadlineAt": "2026-11-30T08:53:10.003108+00:00",
+      "status": "active",
+      "task": {
+        "description": "矮人树都主线达到30%",
+        "completion_criteria": "主线进度页显示至少30%",
+        "completed_steps": [
+          "树都大门和大扫除已完成，先前进度4%"
+        ],
+        "result": null,
+        "evidence": [
+          "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-3f12bdaa8ca74a23.jpg"
+        ]
+      },
+      "screen": null,
+      "device": "127.0.0.1:5555",
+      "pendingActionId": "action-f165ec46b67d47e9",
+      "blockedReason": null,
+      "counts": {
+        "actions": 104,
+        "verified": 97,
+        "failed": 6,
+        "pending": 1
+      },
+      "steps": [
+        {
+          "id": "action-ae1e4add585d4d3a",
+          "index": 93,
+          "title": null,
+          "kind": "tap",
+          "label": "点击",
+          "startedAt": "2026-11-30T08:36:01.144317+00:00",
+          "durationMs": 804.874,
+          "actionStatus": "succeeded",
+          "verificationStatus": "success",
+          "reason": "角色前往圆木",
+          "beforeScreen": "圆木气泡16",
+          "afterScreen": "角色前往圆木",
+          "beforeImage": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-f126596cbf664e9e.jpg",
+          "afterImage": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-5e0dfc92d08d4b52.jpg",
+          "parameters": {
+            "x": 320,
+            "y": 150
+          },
+          "coordinateSpace": "screenshot",
+          "raw": {
+            "session_id": "session-dcd90b4fc1aa4cae",
+            "action_id": "action-ae1e4add585d4d3a",
+            "action": "tap",
+            "parameters": {
+              "x": 320,
+              "y": 150
+            },
+            "before_observation_id": "observation-f126596cbf664e9e",
+            "observation_id": "observation-5e0dfc92d08d4b52",
+            "action_status": "succeeded",
+            "verification_status": "success",
+            "started_at": "2026-11-30T08:36:01.144317+00:00",
+            "failure_key": "[\"tap\", {\"x\": 320, \"y\": 150}, \"log\"]",
+            "error": null,
+            "input_coordinate_space": "screenshot",
+            "input_parameters": {
+              "x": 320,
+              "y": 150
+            },
+            "waited_ms": 500,
+            "condition": "log",
+            "cumulative_seconds": 1,
+            "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-5e0dfc92d08d4b52.jpg",
+            "captured_at": "2026-11-30T08:36:01.928536+00:00",
+            "device_id": "127.0.0.1:5555",
+            "package_name": "com.photonfox.g001",
+            "game_version": "2.89.0",
+            "width": 640,
+            "height": 380,
+            "rotation": 1,
+            "screenshot_width": 640,
+            "screenshot_height": 380,
+            "screenshot_format": "jpeg",
+            "screenshot_quality": 90,
+            "screenshot_to_native": {
+              "scale_x": 1,
+              "scale_y": 1
+            },
+            "orientation": "landscape",
+            "coordinates": {
+              "space": "native_screenshot_pixels",
+              "scale_x": 1,
+              "scale_y": 1,
+              "offset_x": 0,
+              "offset_y": 0,
+              "calibration": "unverified"
+            },
+            "ui_tree": null,
+            "auxiliary_error": null,
+            "command_status": "completed",
+            "finished_at": "2026-11-30T08:36:01.951002+00:00",
+            "duration_ms": 804.874,
+            "verification": {
+              "action_id": "action-ae1e4add585d4d3a",
+              "result": "success",
+              "reason": "角色前往圆木",
+              "observation_id": "observation-5e0dfc92d08d4b52",
+              "at": "2026-11-30T08:36:06.851402+00:00",
+              "evidence": [
+                "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-5e0dfc92d08d4b52.jpg"
+              ]
+            }
+          },
+          "annotation": {
+            "annotation_id": "annotation-1e834537fbe0413b",
+            "at": "2026-11-30T08:36:06.852369+00:00",
+            "observation_id": "observation-5e0dfc92d08d4b52",
+            "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-5e0dfc92d08d4b52.jpg",
+            "image_viewed": true,
+            "state": {
+              "current_screen": "角色前往圆木"
+            },
+            "condition_key": "log",
+            "verification": {
+              "action_id": "action-ae1e4add585d4d3a",
+              "result": "success",
+              "reason": "角色前往圆木"
+            }
+          },
+          "events": [
+            {
+              "event": "action_started",
+              "at": "2026-11-30T08:36:01.144340+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-ae1e4add585d4d3a",
+              "action": "tap",
+              "parameters": {
+                "x": 320,
+                "y": 150
+              },
+              "before_observation_id": "observation-f126596cbf664e9e",
+              "observation_id": null,
+              "action_status": "not_started",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T08:36:01.144317+00:00",
+              "failure_key": "[\"tap\", {\"x\": 320, \"y\": 150}, \"log\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 320,
+                "y": 150
+              }
+            },
+            {
+              "event": "input_completed",
+              "at": "2026-11-30T08:36:01.176248+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-ae1e4add585d4d3a",
+              "action_status": "succeeded"
+            },
+            {
+              "event": "action_finished",
+              "at": "2026-11-30T08:36:01.951232+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-ae1e4add585d4d3a",
+              "action": "tap",
+              "parameters": {
+                "x": 320,
+                "y": 150
+              },
+              "before_observation_id": "observation-f126596cbf664e9e",
+              "observation_id": "observation-5e0dfc92d08d4b52",
+              "action_status": "succeeded",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T08:36:01.144317+00:00",
+              "failure_key": "[\"tap\", {\"x\": 320, \"y\": 150}, \"log\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 320,
+                "y": 150
+              },
+              "waited_ms": 500,
+              "condition": "log",
+              "cumulative_seconds": 1,
+              "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-5e0dfc92d08d4b52.jpg",
+              "captured_at": "2026-11-30T08:36:01.928536+00:00",
+              "device_id": "127.0.0.1:5555",
+              "package_name": "com.photonfox.g001",
+              "game_version": "2.89.0",
+              "width": 640,
+              "height": 380,
+              "rotation": 1,
+              "screenshot_width": 640,
+              "screenshot_height": 380,
+              "screenshot_format": "jpeg",
+              "screenshot_quality": 90,
+              "screenshot_to_native": {
+                "scale_x": 1,
+                "scale_y": 1
+              },
+              "orientation": "landscape",
+              "coordinates": {
+                "space": "native_screenshot_pixels",
+                "scale_x": 1,
+                "scale_y": 1,
+                "offset_x": 0,
+                "offset_y": 0,
+                "calibration": "unverified"
+              },
+              "ui_tree": null,
+              "auxiliary_error": null,
+              "command_status": "completed",
+              "finished_at": "2026-11-30T08:36:01.951002+00:00",
+              "duration_ms": 804.874
+            },
+            {
+              "event": "verification",
+              "at": "2026-11-30T08:36:06.851402+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-ae1e4add585d4d3a",
+              "result": "success",
+              "reason": "角色前往圆木",
+              "observation_id": "observation-5e0dfc92d08d4b52",
+              "evidence": [
+                "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-5e0dfc92d08d4b52.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "action-57021df2d8614858",
+          "index": 94,
+          "title": null,
+          "kind": "tap",
+          "label": "点击",
+          "startedAt": "2026-11-30T08:36:12.541888+00:00",
+          "durationMs": 800.067,
+          "actionStatus": "succeeded",
+          "verificationStatus": "success",
+          "reason": "显示螺丝气泡",
+          "beforeScreen": "圆木消失，左侧螺丝",
+          "afterScreen": "螺丝气泡12",
+          "beforeImage": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-fe20525c31df4a8f.jpg",
+          "afterImage": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-a977a8dbd4c44867.jpg",
+          "parameters": {
+            "x": 173,
+            "y": 221
+          },
+          "coordinateSpace": "screenshot",
+          "raw": {
+            "session_id": "session-dcd90b4fc1aa4cae",
+            "action_id": "action-57021df2d8614858",
+            "action": "tap",
+            "parameters": {
+              "x": 173,
+              "y": 221
+            },
+            "before_observation_id": "observation-fe20525c31df4a8f",
+            "observation_id": "observation-a977a8dbd4c44867",
+            "action_status": "succeeded",
+            "verification_status": "success",
+            "started_at": "2026-11-30T08:36:12.541888+00:00",
+            "failure_key": "[\"tap\", {\"x\": 173, \"y\": 221}, \"screws\"]",
+            "error": null,
+            "input_coordinate_space": "screenshot",
+            "input_parameters": {
+              "x": 173,
+              "y": 221
+            },
+            "waited_ms": 500,
+            "condition": "screws",
+            "cumulative_seconds": 0.5,
+            "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-a977a8dbd4c44867.jpg",
+            "captured_at": "2026-11-30T08:36:13.324745+00:00",
+            "device_id": "127.0.0.1:5555",
+            "package_name": "com.photonfox.g001",
+            "game_version": "2.89.0",
+            "width": 640,
+            "height": 380,
+            "rotation": 1,
+            "screenshot_width": 640,
+            "screenshot_height": 380,
+            "screenshot_format": "jpeg",
+            "screenshot_quality": 90,
+            "screenshot_to_native": {
+              "scale_x": 1,
+              "scale_y": 1
+            },
+            "orientation": "landscape",
+            "coordinates": {
+              "space": "native_screenshot_pixels",
+              "scale_x": 1,
+              "scale_y": 1,
+              "offset_x": 0,
+              "offset_y": 0,
+              "calibration": "unverified"
+            },
+            "ui_tree": null,
+            "auxiliary_error": null,
+            "command_status": "completed",
+            "finished_at": "2026-11-30T08:36:13.343820+00:00",
+            "duration_ms": 800.067,
+            "verification": {
+              "action_id": "action-57021df2d8614858",
+              "result": "success",
+              "reason": "显示螺丝气泡",
+              "observation_id": "observation-a977a8dbd4c44867",
+              "at": "2026-11-30T08:36:18.692813+00:00",
+              "evidence": [
+                "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-a977a8dbd4c44867.jpg"
+              ]
+            }
+          },
+          "annotation": {
+            "annotation_id": "annotation-8e252cb3fade4b0a",
+            "at": "2026-11-30T08:36:18.693445+00:00",
+            "observation_id": "observation-a977a8dbd4c44867",
+            "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-a977a8dbd4c44867.jpg",
+            "image_viewed": true,
+            "state": {
+              "current_screen": "螺丝气泡12"
+            },
+            "condition_key": "screws",
+            "verification": {
+              "action_id": "action-57021df2d8614858",
+              "result": "success",
+              "reason": "显示螺丝气泡"
+            }
+          },
+          "events": [
+            {
+              "event": "action_started",
+              "at": "2026-11-30T08:36:12.541917+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-57021df2d8614858",
+              "action": "tap",
+              "parameters": {
+                "x": 173,
+                "y": 221
+              },
+              "before_observation_id": "observation-fe20525c31df4a8f",
+              "observation_id": null,
+              "action_status": "not_started",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T08:36:12.541888+00:00",
+              "failure_key": "[\"tap\", {\"x\": 173, \"y\": 221}, \"screws\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 173,
+                "y": 221
+              }
+            },
+            {
+              "event": "input_completed",
+              "at": "2026-11-30T08:36:12.572373+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-57021df2d8614858",
+              "action_status": "succeeded"
+            },
+            {
+              "event": "action_finished",
+              "at": "2026-11-30T08:36:13.344138+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-57021df2d8614858",
+              "action": "tap",
+              "parameters": {
+                "x": 173,
+                "y": 221
+              },
+              "before_observation_id": "observation-fe20525c31df4a8f",
+              "observation_id": "observation-a977a8dbd4c44867",
+              "action_status": "succeeded",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T08:36:12.541888+00:00",
+              "failure_key": "[\"tap\", {\"x\": 173, \"y\": 221}, \"screws\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 173,
+                "y": 221
+              },
+              "waited_ms": 500,
+              "condition": "screws",
+              "cumulative_seconds": 0.5,
+              "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-a977a8dbd4c44867.jpg",
+              "captured_at": "2026-11-30T08:36:13.324745+00:00",
+              "device_id": "127.0.0.1:5555",
+              "package_name": "com.photonfox.g001",
+              "game_version": "2.89.0",
+              "width": 640,
+              "height": 380,
+              "rotation": 1,
+              "screenshot_width": 640,
+              "screenshot_height": 380,
+              "screenshot_format": "jpeg",
+              "screenshot_quality": 90,
+              "screenshot_to_native": {
+                "scale_x": 1,
+                "scale_y": 1
+              },
+              "orientation": "landscape",
+              "coordinates": {
+                "space": "native_screenshot_pixels",
+                "scale_x": 1,
+                "scale_y": 1,
+                "offset_x": 0,
+                "offset_y": 0,
+                "calibration": "unverified"
+              },
+              "ui_tree": null,
+              "auxiliary_error": null,
+              "command_status": "completed",
+              "finished_at": "2026-11-30T08:36:13.343820+00:00",
+              "duration_ms": 800.067
+            },
+            {
+              "event": "verification",
+              "at": "2026-11-30T08:36:18.692813+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-57021df2d8614858",
+              "result": "success",
+              "reason": "显示螺丝气泡",
+              "observation_id": "observation-a977a8dbd4c44867",
+              "evidence": [
+                "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-a977a8dbd4c44867.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "action-82090c4b91ca4b32",
+          "index": 95,
+          "title": null,
+          "kind": "tap",
+          "label": "点击",
+          "startedAt": "2026-11-30T08:36:18.776130+00:00",
+          "durationMs": 826.875,
+          "actionStatus": "succeeded",
+          "verificationStatus": "success",
+          "reason": "角色向螺丝移动",
+          "beforeScreen": "螺丝气泡12",
+          "afterScreen": "螺丝采集中",
+          "beforeImage": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-a977a8dbd4c44867.jpg",
+          "afterImage": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-7c1fcade3f8e4888.jpg",
+          "parameters": {
+            "x": 176,
+            "y": 171
+          },
+          "coordinateSpace": "screenshot",
+          "raw": {
+            "session_id": "session-dcd90b4fc1aa4cae",
+            "action_id": "action-82090c4b91ca4b32",
+            "action": "tap",
+            "parameters": {
+              "x": 176,
+              "y": 171
+            },
+            "before_observation_id": "observation-a977a8dbd4c44867",
+            "observation_id": "observation-7c1fcade3f8e4888",
+            "action_status": "succeeded",
+            "verification_status": "success",
+            "started_at": "2026-11-30T08:36:18.776130+00:00",
+            "failure_key": "[\"tap\", {\"x\": 176, \"y\": 171}, \"screws\"]",
+            "error": null,
+            "input_coordinate_space": "screenshot",
+            "input_parameters": {
+              "x": 176,
+              "y": 171
+            },
+            "waited_ms": 500,
+            "condition": "screws",
+            "cumulative_seconds": 1,
+            "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-7c1fcade3f8e4888.jpg",
+            "captured_at": "2026-11-30T08:36:19.583607+00:00",
+            "device_id": "127.0.0.1:5555",
+            "package_name": "com.photonfox.g001",
+            "game_version": "2.89.0",
+            "width": 640,
+            "height": 380,
+            "rotation": 1,
+            "screenshot_width": 640,
+            "screenshot_height": 380,
+            "screenshot_format": "jpeg",
+            "screenshot_quality": 90,
+            "screenshot_to_native": {
+              "scale_x": 1,
+              "scale_y": 1
+            },
+            "orientation": "landscape",
+            "coordinates": {
+              "space": "native_screenshot_pixels",
+              "scale_x": 1,
+              "scale_y": 1,
+              "offset_x": 0,
+              "offset_y": 0,
+              "calibration": "unverified"
+            },
+            "ui_tree": null,
+            "auxiliary_error": null,
+            "command_status": "completed",
+            "finished_at": "2026-11-30T08:36:19.604548+00:00",
+            "duration_ms": 826.875,
+            "verification": {
+              "action_id": "action-82090c4b91ca4b32",
+              "result": "success",
+              "reason": "角色向螺丝移动",
+              "observation_id": "observation-7c1fcade3f8e4888",
+              "at": "2026-11-30T08:36:26.641464+00:00",
+              "evidence": [
+                "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-7c1fcade3f8e4888.jpg"
+              ]
+            }
+          },
+          "annotation": {
+            "annotation_id": "annotation-4567b51c7ef94075",
+            "at": "2026-11-30T08:36:26.642339+00:00",
+            "observation_id": "observation-7c1fcade3f8e4888",
+            "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-7c1fcade3f8e4888.jpg",
+            "image_viewed": true,
+            "state": {
+              "current_screen": "螺丝采集中"
+            },
+            "condition_key": "screws",
+            "verification": {
+              "action_id": "action-82090c4b91ca4b32",
+              "result": "success",
+              "reason": "角色向螺丝移动"
+            }
+          },
+          "events": [
+            {
+              "event": "action_started",
+              "at": "2026-11-30T08:36:18.776154+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-82090c4b91ca4b32",
+              "action": "tap",
+              "parameters": {
+                "x": 176,
+                "y": 171
+              },
+              "before_observation_id": "observation-a977a8dbd4c44867",
+              "observation_id": null,
+              "action_status": "not_started",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T08:36:18.776130+00:00",
+              "failure_key": "[\"tap\", {\"x\": 176, \"y\": 171}, \"screws\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 176,
+                "y": 171
+              }
+            },
+            {
+              "event": "input_completed",
+              "at": "2026-11-30T08:36:18.807826+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-82090c4b91ca4b32",
+              "action_status": "succeeded"
+            },
+            {
+              "event": "action_finished",
+              "at": "2026-11-30T08:36:19.604813+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-82090c4b91ca4b32",
+              "action": "tap",
+              "parameters": {
+                "x": 176,
+                "y": 171
+              },
+              "before_observation_id": "observation-a977a8dbd4c44867",
+              "observation_id": "observation-7c1fcade3f8e4888",
+              "action_status": "succeeded",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T08:36:18.776130+00:00",
+              "failure_key": "[\"tap\", {\"x\": 176, \"y\": 171}, \"screws\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 176,
+                "y": 171
+              },
+              "waited_ms": 500,
+              "condition": "screws",
+              "cumulative_seconds": 1,
+              "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-7c1fcade3f8e4888.jpg",
+              "captured_at": "2026-11-30T08:36:19.583607+00:00",
+              "device_id": "127.0.0.1:5555",
+              "package_name": "com.photonfox.g001",
+              "game_version": "2.89.0",
+              "width": 640,
+              "height": 380,
+              "rotation": 1,
+              "screenshot_width": 640,
+              "screenshot_height": 380,
+              "screenshot_format": "jpeg",
+              "screenshot_quality": 90,
+              "screenshot_to_native": {
+                "scale_x": 1,
+                "scale_y": 1
+              },
+              "orientation": "landscape",
+              "coordinates": {
+                "space": "native_screenshot_pixels",
+                "scale_x": 1,
+                "scale_y": 1,
+                "offset_x": 0,
+                "offset_y": 0,
+                "calibration": "unverified"
+              },
+              "ui_tree": null,
+              "auxiliary_error": null,
+              "command_status": "completed",
+              "finished_at": "2026-11-30T08:36:19.604548+00:00",
+              "duration_ms": 826.875
+            },
+            {
+              "event": "verification",
+              "at": "2026-11-30T08:36:26.641464+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-82090c4b91ca4b32",
+              "result": "success",
+              "reason": "角色向螺丝移动",
+              "observation_id": "observation-7c1fcade3f8e4888",
+              "evidence": [
+                "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-7c1fcade3f8e4888.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "action-9f76800326cc4d91",
+          "index": 96,
+          "title": null,
+          "kind": "tap",
+          "label": "点击",
+          "startedAt": "2026-11-30T08:36:32.554172+00:00",
+          "durationMs": 826.86,
+          "actionStatus": "succeeded",
+          "verificationStatus": "success",
+          "reason": "材料两个勾",
+          "beforeScreen": "螺丝消失",
+          "afterScreen": "圆木螺丝完成",
+          "beforeImage": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-fa561f56a8564775.jpg",
+          "afterImage": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-440fb8e422424a3c.jpg",
+          "parameters": {
+            "x": 34,
+            "y": 273
+          },
+          "coordinateSpace": "screenshot",
+          "raw": {
+            "session_id": "session-dcd90b4fc1aa4cae",
+            "action_id": "action-9f76800326cc4d91",
+            "action": "tap",
+            "parameters": {
+              "x": 34,
+              "y": 273
+            },
+            "before_observation_id": "observation-fa561f56a8564775",
+            "observation_id": "observation-440fb8e422424a3c",
+            "action_status": "succeeded",
+            "verification_status": "success",
+            "started_at": "2026-11-30T08:36:32.554172+00:00",
+            "failure_key": "[\"tap\", {\"x\": 34, \"y\": 273}, \"screws\"]",
+            "error": null,
+            "input_coordinate_space": "screenshot",
+            "input_parameters": {
+              "x": 34,
+              "y": 273
+            },
+            "waited_ms": 500,
+            "condition": "screws",
+            "cumulative_seconds": 2,
+            "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-440fb8e422424a3c.jpg",
+            "captured_at": "2026-11-30T08:36:33.361700+00:00",
+            "device_id": "127.0.0.1:5555",
+            "package_name": "com.photonfox.g001",
+            "game_version": "2.89.0",
+            "width": 640,
+            "height": 380,
+            "rotation": 1,
+            "screenshot_width": 640,
+            "screenshot_height": 380,
+            "screenshot_format": "jpeg",
+            "screenshot_quality": 90,
+            "screenshot_to_native": {
+              "scale_x": 1,
+              "scale_y": 1
+            },
+            "orientation": "landscape",
+            "coordinates": {
+              "space": "native_screenshot_pixels",
+              "scale_x": 1,
+              "scale_y": 1,
+              "offset_x": 0,
+              "offset_y": 0,
+              "calibration": "unverified"
+            },
+            "ui_tree": null,
+            "auxiliary_error": null,
+            "command_status": "completed",
+            "finished_at": "2026-11-30T08:36:33.383493+00:00",
+            "duration_ms": 826.86,
+            "verification": {
+              "action_id": "action-9f76800326cc4d91",
+              "result": "success",
+              "reason": "材料两个勾",
+              "observation_id": "observation-440fb8e422424a3c",
+              "at": "2026-11-30T08:36:41.348165+00:00",
+              "evidence": [
+                "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-440fb8e422424a3c.jpg"
+              ]
+            }
+          },
+          "annotation": {
+            "annotation_id": "annotation-c81f1740138c457f",
+            "at": "2026-11-30T08:36:41.349019+00:00",
+            "observation_id": "observation-440fb8e422424a3c",
+            "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-440fb8e422424a3c.jpg",
+            "image_viewed": true,
+            "state": {
+              "current_screen": "圆木螺丝完成"
+            },
+            "condition_key": "main",
+            "verification": {
+              "action_id": "action-9f76800326cc4d91",
+              "result": "success",
+              "reason": "材料两个勾"
+            }
+          },
+          "events": [
+            {
+              "event": "action_started",
+              "at": "2026-11-30T08:36:32.554204+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-9f76800326cc4d91",
+              "action": "tap",
+              "parameters": {
+                "x": 34,
+                "y": 273
+              },
+              "before_observation_id": "observation-fa561f56a8564775",
+              "observation_id": null,
+              "action_status": "not_started",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T08:36:32.554172+00:00",
+              "failure_key": "[\"tap\", {\"x\": 34, \"y\": 273}, \"screws\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 34,
+                "y": 273
+              }
+            },
+            {
+              "event": "input_completed",
+              "at": "2026-11-30T08:36:32.588901+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-9f76800326cc4d91",
+              "action_status": "succeeded"
+            },
+            {
+              "event": "action_finished",
+              "at": "2026-11-30T08:36:33.383742+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-9f76800326cc4d91",
+              "action": "tap",
+              "parameters": {
+                "x": 34,
+                "y": 273
+              },
+              "before_observation_id": "observation-fa561f56a8564775",
+              "observation_id": "observation-440fb8e422424a3c",
+              "action_status": "succeeded",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T08:36:32.554172+00:00",
+              "failure_key": "[\"tap\", {\"x\": 34, \"y\": 273}, \"screws\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 34,
+                "y": 273
+              },
+              "waited_ms": 500,
+              "condition": "screws",
+              "cumulative_seconds": 2,
+              "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-440fb8e422424a3c.jpg",
+              "captured_at": "2026-11-30T08:36:33.361700+00:00",
+              "device_id": "127.0.0.1:5555",
+              "package_name": "com.photonfox.g001",
+              "game_version": "2.89.0",
+              "width": 640,
+              "height": 380,
+              "rotation": 1,
+              "screenshot_width": 640,
+              "screenshot_height": 380,
+              "screenshot_format": "jpeg",
+              "screenshot_quality": 90,
+              "screenshot_to_native": {
+                "scale_x": 1,
+                "scale_y": 1
+              },
+              "orientation": "landscape",
+              "coordinates": {
+                "space": "native_screenshot_pixels",
+                "scale_x": 1,
+                "scale_y": 1,
+                "offset_x": 0,
+                "offset_y": 0,
+                "calibration": "unverified"
+              },
+              "ui_tree": null,
+              "auxiliary_error": null,
+              "command_status": "completed",
+              "finished_at": "2026-11-30T08:36:33.383493+00:00",
+              "duration_ms": 826.86
+            },
+            {
+              "event": "verification",
+              "at": "2026-11-30T08:36:41.348165+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-9f76800326cc4d91",
+              "result": "success",
+              "reason": "材料两个勾",
+              "observation_id": "observation-440fb8e422424a3c",
+              "evidence": [
+                "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-440fb8e422424a3c.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "action-f3553b4141ac434f",
+          "index": 97,
+          "title": null,
+          "kind": "tap",
+          "label": "点击",
+          "startedAt": "2026-11-30T08:36:41.408399+00:00",
+          "durationMs": 807.255,
+          "actionStatus": "succeeded",
+          "verificationStatus": "success",
+          "reason": "详情打开",
+          "beforeScreen": "圆木螺丝完成",
+          "afterScreen": "修补椅子0/1",
+          "beforeImage": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-440fb8e422424a3c.jpg",
+          "afterImage": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-78573dad9f674609.jpg",
+          "parameters": {
+            "x": 382,
+            "y": 251
+          },
+          "coordinateSpace": "screenshot",
+          "raw": {
+            "session_id": "session-dcd90b4fc1aa4cae",
+            "action_id": "action-f3553b4141ac434f",
+            "action": "tap",
+            "parameters": {
+              "x": 382,
+              "y": 251
+            },
+            "before_observation_id": "observation-440fb8e422424a3c",
+            "observation_id": "observation-78573dad9f674609",
+            "action_status": "succeeded",
+            "verification_status": "success",
+            "started_at": "2026-11-30T08:36:41.408399+00:00",
+            "failure_key": "[\"tap\", {\"x\": 382, \"y\": 251}, \"main\"]",
+            "error": null,
+            "input_coordinate_space": "screenshot",
+            "input_parameters": {
+              "x": 382,
+              "y": 251
+            },
+            "waited_ms": 500,
+            "condition": "main",
+            "cumulative_seconds": 10.5,
+            "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-78573dad9f674609.jpg",
+            "captured_at": "2026-11-30T08:36:42.198528+00:00",
+            "device_id": "127.0.0.1:5555",
+            "package_name": "com.photonfox.g001",
+            "game_version": "2.89.0",
+            "width": 640,
+            "height": 380,
+            "rotation": 1,
+            "screenshot_width": 640,
+            "screenshot_height": 380,
+            "screenshot_format": "jpeg",
+            "screenshot_quality": 90,
+            "screenshot_to_native": {
+              "scale_x": 1,
+              "scale_y": 1
+            },
+            "orientation": "landscape",
+            "coordinates": {
+              "space": "native_screenshot_pixels",
+              "scale_x": 1,
+              "scale_y": 1,
+              "offset_x": 0,
+              "offset_y": 0,
+              "calibration": "unverified"
+            },
+            "ui_tree": null,
+            "auxiliary_error": null,
+            "command_status": "completed",
+            "finished_at": "2026-11-30T08:36:42.217084+00:00",
+            "duration_ms": 807.255,
+            "verification": {
+              "action_id": "action-f3553b4141ac434f",
+              "result": "success",
+              "reason": "详情打开",
+              "observation_id": "observation-78573dad9f674609",
+              "at": "2026-11-30T08:36:47.838737+00:00",
+              "evidence": [
+                "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-78573dad9f674609.jpg"
+              ]
+            }
+          },
+          "annotation": {
+            "annotation_id": "annotation-c414dd82e32f4f35",
+            "at": "2026-11-30T08:36:47.839411+00:00",
+            "observation_id": "observation-78573dad9f674609",
+            "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-78573dad9f674609.jpg",
+            "image_viewed": true,
+            "state": {
+              "current_screen": "修补椅子0/1"
+            },
+            "condition_key": "task",
+            "verification": {
+              "action_id": "action-f3553b4141ac434f",
+              "result": "success",
+              "reason": "详情打开"
+            }
+          },
+          "events": [
+            {
+              "event": "action_started",
+              "at": "2026-11-30T08:36:41.408424+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-f3553b4141ac434f",
+              "action": "tap",
+              "parameters": {
+                "x": 382,
+                "y": 251
+              },
+              "before_observation_id": "observation-440fb8e422424a3c",
+              "observation_id": null,
+              "action_status": "not_started",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T08:36:41.408399+00:00",
+              "failure_key": "[\"tap\", {\"x\": 382, \"y\": 251}, \"main\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 382,
+                "y": 251
+              }
+            },
+            {
+              "event": "input_completed",
+              "at": "2026-11-30T08:36:41.440105+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-f3553b4141ac434f",
+              "action_status": "succeeded"
+            },
+            {
+              "event": "action_finished",
+              "at": "2026-11-30T08:36:42.217394+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-f3553b4141ac434f",
+              "action": "tap",
+              "parameters": {
+                "x": 382,
+                "y": 251
+              },
+              "before_observation_id": "observation-440fb8e422424a3c",
+              "observation_id": "observation-78573dad9f674609",
+              "action_status": "succeeded",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T08:36:41.408399+00:00",
+              "failure_key": "[\"tap\", {\"x\": 382, \"y\": 251}, \"main\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 382,
+                "y": 251
+              },
+              "waited_ms": 500,
+              "condition": "main",
+              "cumulative_seconds": 10.5,
+              "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-78573dad9f674609.jpg",
+              "captured_at": "2026-11-30T08:36:42.198528+00:00",
+              "device_id": "127.0.0.1:5555",
+              "package_name": "com.photonfox.g001",
+              "game_version": "2.89.0",
+              "width": 640,
+              "height": 380,
+              "rotation": 1,
+              "screenshot_width": 640,
+              "screenshot_height": 380,
+              "screenshot_format": "jpeg",
+              "screenshot_quality": 90,
+              "screenshot_to_native": {
+                "scale_x": 1,
+                "scale_y": 1
+              },
+              "orientation": "landscape",
+              "coordinates": {
+                "space": "native_screenshot_pixels",
+                "scale_x": 1,
+                "scale_y": 1,
+                "offset_x": 0,
+                "offset_y": 0,
+                "calibration": "unverified"
+              },
+              "ui_tree": null,
+              "auxiliary_error": null,
+              "command_status": "completed",
+              "finished_at": "2026-11-30T08:36:42.217084+00:00",
+              "duration_ms": 807.255
+            },
+            {
+              "event": "verification",
+              "at": "2026-11-30T08:36:47.838737+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-f3553b4141ac434f",
+              "result": "success",
+              "reason": "详情打开",
+              "observation_id": "observation-78573dad9f674609",
+              "evidence": [
+                "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-78573dad9f674609.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "action-4f962d044b7d4f67",
+          "index": 98,
+          "title": null,
+          "kind": "tap",
+          "label": "点击",
+          "startedAt": "2026-11-30T08:36:47.893908+00:00",
+          "durationMs": 774.828,
+          "actionStatus": "succeeded",
+          "verificationStatus": "success",
+          "reason": "镜头移动",
+          "beforeScreen": "修补椅子0/1",
+          "afterScreen": "椅子指引移动",
+          "beforeImage": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-78573dad9f674609.jpg",
+          "afterImage": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-85690f0b63614084.jpg",
+          "parameters": {
+            "x": 494,
+            "y": 262
+          },
+          "coordinateSpace": "screenshot",
+          "raw": {
+            "session_id": "session-dcd90b4fc1aa4cae",
+            "action_id": "action-4f962d044b7d4f67",
+            "action": "tap",
+            "parameters": {
+              "x": 494,
+              "y": 262
+            },
+            "before_observation_id": "observation-78573dad9f674609",
+            "observation_id": "observation-85690f0b63614084",
+            "action_status": "succeeded",
+            "verification_status": "success",
+            "started_at": "2026-11-30T08:36:47.893908+00:00",
+            "failure_key": "[\"tap\", {\"x\": 494, \"y\": 262}, \"task\"]",
+            "error": null,
+            "input_coordinate_space": "screenshot",
+            "input_parameters": {
+              "x": 494,
+              "y": 262
+            },
+            "waited_ms": 500,
+            "condition": "task",
+            "cumulative_seconds": 8,
+            "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-85690f0b63614084.jpg",
+            "captured_at": "2026-11-30T08:36:48.650743+00:00",
+            "device_id": "127.0.0.1:5555",
+            "package_name": "com.photonfox.g001",
+            "game_version": "2.89.0",
+            "width": 640,
+            "height": 380,
+            "rotation": 1,
+            "screenshot_width": 640,
+            "screenshot_height": 380,
+            "screenshot_format": "jpeg",
+            "screenshot_quality": 90,
+            "screenshot_to_native": {
+              "scale_x": 1,
+              "scale_y": 1
+            },
+            "orientation": "landscape",
+            "coordinates": {
+              "space": "native_screenshot_pixels",
+              "scale_x": 1,
+              "scale_y": 1,
+              "offset_x": 0,
+              "offset_y": 0,
+              "calibration": "unverified"
+            },
+            "ui_tree": null,
+            "auxiliary_error": null,
+            "command_status": "completed",
+            "finished_at": "2026-11-30T08:36:48.670181+00:00",
+            "duration_ms": 774.828,
+            "verification": {
+              "action_id": "action-4f962d044b7d4f67",
+              "result": "success",
+              "reason": "镜头移动",
+              "observation_id": "observation-85690f0b63614084",
+              "at": "2026-11-30T08:36:59.512576+00:00",
+              "evidence": [
+                "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-85690f0b63614084.jpg"
+              ]
+            }
+          },
+          "annotation": {
+            "annotation_id": "annotation-6e83d633fe644022",
+            "at": "2026-11-30T08:36:59.513564+00:00",
+            "observation_id": "observation-85690f0b63614084",
+            "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-85690f0b63614084.jpg",
+            "image_viewed": true,
+            "state": {
+              "current_screen": "椅子指引移动"
+            },
+            "condition_key": "chair",
+            "verification": {
+              "action_id": "action-4f962d044b7d4f67",
+              "result": "success",
+              "reason": "镜头移动"
+            }
+          },
+          "events": [
+            {
+              "event": "action_started",
+              "at": "2026-11-30T08:36:47.893931+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-4f962d044b7d4f67",
+              "action": "tap",
+              "parameters": {
+                "x": 494,
+                "y": 262
+              },
+              "before_observation_id": "observation-78573dad9f674609",
+              "observation_id": null,
+              "action_status": "not_started",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T08:36:47.893908+00:00",
+              "failure_key": "[\"tap\", {\"x\": 494, \"y\": 262}, \"task\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 494,
+                "y": 262
+              }
+            },
+            {
+              "event": "input_completed",
+              "at": "2026-11-30T08:36:47.923489+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-4f962d044b7d4f67",
+              "action_status": "succeeded"
+            },
+            {
+              "event": "action_finished",
+              "at": "2026-11-30T08:36:48.670437+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-4f962d044b7d4f67",
+              "action": "tap",
+              "parameters": {
+                "x": 494,
+                "y": 262
+              },
+              "before_observation_id": "observation-78573dad9f674609",
+              "observation_id": "observation-85690f0b63614084",
+              "action_status": "succeeded",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T08:36:47.893908+00:00",
+              "failure_key": "[\"tap\", {\"x\": 494, \"y\": 262}, \"task\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 494,
+                "y": 262
+              },
+              "waited_ms": 500,
+              "condition": "task",
+              "cumulative_seconds": 8,
+              "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-85690f0b63614084.jpg",
+              "captured_at": "2026-11-30T08:36:48.650743+00:00",
+              "device_id": "127.0.0.1:5555",
+              "package_name": "com.photonfox.g001",
+              "game_version": "2.89.0",
+              "width": 640,
+              "height": 380,
+              "rotation": 1,
+              "screenshot_width": 640,
+              "screenshot_height": 380,
+              "screenshot_format": "jpeg",
+              "screenshot_quality": 90,
+              "screenshot_to_native": {
+                "scale_x": 1,
+                "scale_y": 1
+              },
+              "orientation": "landscape",
+              "coordinates": {
+                "space": "native_screenshot_pixels",
+                "scale_x": 1,
+                "scale_y": 1,
+                "offset_x": 0,
+                "offset_y": 0,
+                "calibration": "unverified"
+              },
+              "ui_tree": null,
+              "auxiliary_error": null,
+              "command_status": "completed",
+              "finished_at": "2026-11-30T08:36:48.670181+00:00",
+              "duration_ms": 774.828
+            },
+            {
+              "event": "verification",
+              "at": "2026-11-30T08:36:59.512576+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-4f962d044b7d4f67",
+              "result": "success",
+              "reason": "镜头移动",
+              "observation_id": "observation-85690f0b63614084",
+              "evidence": [
+                "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-85690f0b63614084.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "action-307eee82788a4153",
+          "index": 99,
+          "title": null,
+          "kind": "tap",
+          "label": "点击",
+          "startedAt": "2026-11-30T08:37:26.321815+00:00",
+          "durationMs": 779.36,
+          "actionStatus": "succeeded",
+          "verificationStatus": "failure",
+          "reason": "提示前置任务",
+          "beforeScreen": "树桌旁椅子",
+          "afterScreen": "点击椅子提示先完成前置任务",
+          "beforeImage": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-5a1a2c92e22d4ec7.jpg",
+          "afterImage": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-c757fd2220024d56.jpg",
+          "parameters": {
+            "x": 372,
+            "y": 236
+          },
+          "coordinateSpace": "screenshot",
+          "raw": {
+            "session_id": "session-dcd90b4fc1aa4cae",
+            "action_id": "action-307eee82788a4153",
+            "action": "tap",
+            "parameters": {
+              "x": 372,
+              "y": 236
+            },
+            "before_observation_id": "observation-5a1a2c92e22d4ec7",
+            "observation_id": "observation-c757fd2220024d56",
+            "action_status": "succeeded",
+            "verification_status": "failure",
+            "started_at": "2026-11-30T08:37:26.321815+00:00",
+            "failure_key": "[\"tap\", {\"x\": 372, \"y\": 236}, \"chair\"]",
+            "error": null,
+            "input_coordinate_space": "screenshot",
+            "input_parameters": {
+              "x": 372,
+              "y": 236
+            },
+            "waited_ms": 500,
+            "condition": "chair",
+            "cumulative_seconds": 1,
+            "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-c757fd2220024d56.jpg",
+            "captured_at": "2026-11-30T08:37:27.076722+00:00",
+            "device_id": "127.0.0.1:5555",
+            "package_name": "com.photonfox.g001",
+            "game_version": "2.89.0",
+            "width": 640,
+            "height": 380,
+            "rotation": 1,
+            "screenshot_width": 640,
+            "screenshot_height": 380,
+            "screenshot_format": "jpeg",
+            "screenshot_quality": 90,
+            "screenshot_to_native": {
+              "scale_x": 1,
+              "scale_y": 1
+            },
+            "orientation": "landscape",
+            "coordinates": {
+              "space": "native_screenshot_pixels",
+              "scale_x": 1,
+              "scale_y": 1,
+              "offset_x": 0,
+              "offset_y": 0,
+              "calibration": "unverified"
+            },
+            "ui_tree": null,
+            "auxiliary_error": null,
+            "command_status": "completed",
+            "finished_at": "2026-11-30T08:37:27.102597+00:00",
+            "duration_ms": 779.36,
+            "verification": {
+              "action_id": "action-307eee82788a4153",
+              "result": "failure",
+              "reason": "提示前置任务",
+              "observation_id": "observation-c757fd2220024d56",
+              "at": "2026-11-30T08:37:32.495022+00:00",
+              "evidence": [
+                "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-c757fd2220024d56.jpg"
+              ]
+            }
+          },
+          "annotation": {
+            "annotation_id": "annotation-34179f9b6a0b4d66",
+            "at": "2026-11-30T08:37:32.495680+00:00",
+            "observation_id": "observation-c757fd2220024d56",
+            "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-c757fd2220024d56.jpg",
+            "image_viewed": true,
+            "state": {
+              "current_screen": "点击椅子提示先完成前置任务"
+            },
+            "condition_key": "chair",
+            "verification": {
+              "action_id": "action-307eee82788a4153",
+              "result": "failure",
+              "reason": "提示前置任务"
+            }
+          },
+          "events": [
+            {
+              "event": "action_started",
+              "at": "2026-11-30T08:37:26.321842+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-307eee82788a4153",
+              "action": "tap",
+              "parameters": {
+                "x": 372,
+                "y": 236
+              },
+              "before_observation_id": "observation-5a1a2c92e22d4ec7",
+              "observation_id": null,
+              "action_status": "not_started",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T08:37:26.321815+00:00",
+              "failure_key": "[\"tap\", {\"x\": 372, \"y\": 236}, \"chair\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 372,
+                "y": 236
+              }
+            },
+            {
+              "event": "input_completed",
+              "at": "2026-11-30T08:37:26.354372+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-307eee82788a4153",
+              "action_status": "succeeded"
+            },
+            {
+              "event": "action_finished",
+              "at": "2026-11-30T08:37:27.102920+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-307eee82788a4153",
+              "action": "tap",
+              "parameters": {
+                "x": 372,
+                "y": 236
+              },
+              "before_observation_id": "observation-5a1a2c92e22d4ec7",
+              "observation_id": "observation-c757fd2220024d56",
+              "action_status": "succeeded",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T08:37:26.321815+00:00",
+              "failure_key": "[\"tap\", {\"x\": 372, \"y\": 236}, \"chair\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 372,
+                "y": 236
+              },
+              "waited_ms": 500,
+              "condition": "chair",
+              "cumulative_seconds": 1,
+              "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-c757fd2220024d56.jpg",
+              "captured_at": "2026-11-30T08:37:27.076722+00:00",
+              "device_id": "127.0.0.1:5555",
+              "package_name": "com.photonfox.g001",
+              "game_version": "2.89.0",
+              "width": 640,
+              "height": 380,
+              "rotation": 1,
+              "screenshot_width": 640,
+              "screenshot_height": 380,
+              "screenshot_format": "jpeg",
+              "screenshot_quality": 90,
+              "screenshot_to_native": {
+                "scale_x": 1,
+                "scale_y": 1
+              },
+              "orientation": "landscape",
+              "coordinates": {
+                "space": "native_screenshot_pixels",
+                "scale_x": 1,
+                "scale_y": 1,
+                "offset_x": 0,
+                "offset_y": 0,
+                "calibration": "unverified"
+              },
+              "ui_tree": null,
+              "auxiliary_error": null,
+              "command_status": "completed",
+              "finished_at": "2026-11-30T08:37:27.102597+00:00",
+              "duration_ms": 779.36
+            },
+            {
+              "event": "verification",
+              "at": "2026-11-30T08:37:32.495022+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-307eee82788a4153",
+              "result": "failure",
+              "reason": "提示前置任务",
+              "observation_id": "observation-c757fd2220024d56",
+              "evidence": [
+                "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-c757fd2220024d56.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "action-5dd9196d194b4d0a",
+          "index": 100,
+          "title": null,
+          "kind": "tap",
+          "label": "点击",
+          "startedAt": "2026-11-30T08:37:32.552070+00:00",
+          "durationMs": 778.636,
+          "actionStatus": "succeeded",
+          "verificationStatus": "failure",
+          "reason": "未出现任务交互",
+          "beforeScreen": "点击椅子提示先完成前置任务",
+          "afterScreen": "另一椅子无气泡",
+          "beforeImage": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-c757fd2220024d56.jpg",
+          "afterImage": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-3db322a7d3df4e4a.jpg",
+          "parameters": {
+            "x": 217,
+            "y": 216
+          },
+          "coordinateSpace": "screenshot",
+          "raw": {
+            "session_id": "session-dcd90b4fc1aa4cae",
+            "action_id": "action-5dd9196d194b4d0a",
+            "action": "tap",
+            "parameters": {
+              "x": 217,
+              "y": 216
+            },
+            "before_observation_id": "observation-c757fd2220024d56",
+            "observation_id": "observation-3db322a7d3df4e4a",
+            "action_status": "succeeded",
+            "verification_status": "failure",
+            "started_at": "2026-11-30T08:37:32.552070+00:00",
+            "failure_key": "[\"tap\", {\"x\": 217, \"y\": 216}, \"chair\"]",
+            "error": null,
+            "input_coordinate_space": "screenshot",
+            "input_parameters": {
+              "x": 217,
+              "y": 216
+            },
+            "waited_ms": 500,
+            "condition": "chair",
+            "cumulative_seconds": 1.5,
+            "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-3db322a7d3df4e4a.jpg",
+            "captured_at": "2026-11-30T08:37:33.307933+00:00",
+            "device_id": "127.0.0.1:5555",
+            "package_name": "com.photonfox.g001",
+            "game_version": "2.89.0",
+            "width": 640,
+            "height": 380,
+            "rotation": 1,
+            "screenshot_width": 640,
+            "screenshot_height": 380,
+            "screenshot_format": "jpeg",
+            "screenshot_quality": 90,
+            "screenshot_to_native": {
+              "scale_x": 1,
+              "scale_y": 1
+            },
+            "orientation": "landscape",
+            "coordinates": {
+              "space": "native_screenshot_pixels",
+              "scale_x": 1,
+              "scale_y": 1,
+              "offset_x": 0,
+              "offset_y": 0,
+              "calibration": "unverified"
+            },
+            "ui_tree": null,
+            "auxiliary_error": null,
+            "command_status": "completed",
+            "finished_at": "2026-11-30T08:37:33.332072+00:00",
+            "duration_ms": 778.636,
+            "verification": {
+              "action_id": "action-5dd9196d194b4d0a",
+              "result": "failure",
+              "reason": "未出现任务交互",
+              "observation_id": "observation-3db322a7d3df4e4a",
+              "at": "2026-11-30T08:37:38.041979+00:00",
+              "evidence": [
+                "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-3db322a7d3df4e4a.jpg"
+              ]
+            }
+          },
+          "annotation": {
+            "annotation_id": "annotation-c2c52e5c73b247ae",
+            "at": "2026-11-30T08:37:38.042621+00:00",
+            "observation_id": "observation-3db322a7d3df4e4a",
+            "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-3db322a7d3df4e4a.jpg",
+            "image_viewed": true,
+            "state": {
+              "current_screen": "另一椅子无气泡"
+            },
+            "condition_key": "chair",
+            "verification": {
+              "action_id": "action-5dd9196d194b4d0a",
+              "result": "failure",
+              "reason": "未出现任务交互"
+            }
+          },
+          "events": [
+            {
+              "event": "action_started",
+              "at": "2026-11-30T08:37:32.552099+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-5dd9196d194b4d0a",
+              "action": "tap",
+              "parameters": {
+                "x": 217,
+                "y": 216
+              },
+              "before_observation_id": "observation-c757fd2220024d56",
+              "observation_id": null,
+              "action_status": "not_started",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T08:37:32.552070+00:00",
+              "failure_key": "[\"tap\", {\"x\": 217, \"y\": 216}, \"chair\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 217,
+                "y": 216
+              }
+            },
+            {
+              "event": "input_completed",
+              "at": "2026-11-30T08:37:32.585517+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-5dd9196d194b4d0a",
+              "action_status": "succeeded"
+            },
+            {
+              "event": "action_finished",
+              "at": "2026-11-30T08:37:33.332388+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-5dd9196d194b4d0a",
+              "action": "tap",
+              "parameters": {
+                "x": 217,
+                "y": 216
+              },
+              "before_observation_id": "observation-c757fd2220024d56",
+              "observation_id": "observation-3db322a7d3df4e4a",
+              "action_status": "succeeded",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T08:37:32.552070+00:00",
+              "failure_key": "[\"tap\", {\"x\": 217, \"y\": 216}, \"chair\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 217,
+                "y": 216
+              },
+              "waited_ms": 500,
+              "condition": "chair",
+              "cumulative_seconds": 1.5,
+              "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-3db322a7d3df4e4a.jpg",
+              "captured_at": "2026-11-30T08:37:33.307933+00:00",
+              "device_id": "127.0.0.1:5555",
+              "package_name": "com.photonfox.g001",
+              "game_version": "2.89.0",
+              "width": 640,
+              "height": 380,
+              "rotation": 1,
+              "screenshot_width": 640,
+              "screenshot_height": 380,
+              "screenshot_format": "jpeg",
+              "screenshot_quality": 90,
+              "screenshot_to_native": {
+                "scale_x": 1,
+                "scale_y": 1
+              },
+              "orientation": "landscape",
+              "coordinates": {
+                "space": "native_screenshot_pixels",
+                "scale_x": 1,
+                "scale_y": 1,
+                "offset_x": 0,
+                "offset_y": 0,
+                "calibration": "unverified"
+              },
+              "ui_tree": null,
+              "auxiliary_error": null,
+              "command_status": "completed",
+              "finished_at": "2026-11-30T08:37:33.332072+00:00",
+              "duration_ms": 778.636
+            },
+            {
+              "event": "verification",
+              "at": "2026-11-30T08:37:38.041979+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-5dd9196d194b4d0a",
+              "result": "failure",
+              "reason": "未出现任务交互",
+              "observation_id": "observation-3db322a7d3df4e4a",
+              "evidence": [
+                "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-3db322a7d3df4e4a.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "action-e5ce63948c194e52",
+          "index": 101,
+          "title": null,
+          "kind": "tap",
+          "label": "点击",
+          "startedAt": "2026-11-30T08:37:38.117156+00:00",
+          "durationMs": 945.418,
+          "actionStatus": "succeeded",
+          "verificationStatus": "success",
+          "reason": "主线打开",
+          "beforeScreen": "另一椅子无气泡",
+          "afterScreen": "树椅修补页",
+          "beforeImage": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-3db322a7d3df4e4a.jpg",
+          "afterImage": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-52ac3268ca6d45ef.jpg",
+          "parameters": {
+            "x": 34,
+            "y": 273
+          },
+          "coordinateSpace": "screenshot",
+          "raw": {
+            "session_id": "session-dcd90b4fc1aa4cae",
+            "action_id": "action-e5ce63948c194e52",
+            "action": "tap",
+            "parameters": {
+              "x": 34,
+              "y": 273
+            },
+            "before_observation_id": "observation-3db322a7d3df4e4a",
+            "observation_id": "observation-52ac3268ca6d45ef",
+            "action_status": "succeeded",
+            "verification_status": "success",
+            "started_at": "2026-11-30T08:37:38.117156+00:00",
+            "failure_key": "[\"tap\", {\"x\": 34, \"y\": 273}, \"chair\"]",
+            "error": null,
+            "input_coordinate_space": "screenshot",
+            "input_parameters": {
+              "x": 34,
+              "y": 273
+            },
+            "waited_ms": 500,
+            "condition": "chair",
+            "cumulative_seconds": 2,
+            "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-52ac3268ca6d45ef.jpg",
+            "captured_at": "2026-11-30T08:37:39.046685+00:00",
+            "device_id": "127.0.0.1:5555",
+            "package_name": "com.photonfox.g001",
+            "game_version": "2.89.0",
+            "width": 640,
+            "height": 380,
+            "rotation": 1,
+            "screenshot_width": 640,
+            "screenshot_height": 380,
+            "screenshot_format": "jpeg",
+            "screenshot_quality": 90,
+            "screenshot_to_native": {
+              "scale_x": 1,
+              "scale_y": 1
+            },
+            "orientation": "landscape",
+            "coordinates": {
+              "space": "native_screenshot_pixels",
+              "scale_x": 1,
+              "scale_y": 1,
+              "offset_x": 0,
+              "offset_y": 0,
+              "calibration": "unverified"
+            },
+            "ui_tree": null,
+            "auxiliary_error": null,
+            "command_status": "completed",
+            "finished_at": "2026-11-30T08:37:39.064203+00:00",
+            "duration_ms": 945.418,
+            "verification": {
+              "action_id": "action-e5ce63948c194e52",
+              "result": "success",
+              "reason": "主线打开",
+              "observation_id": "observation-52ac3268ca6d45ef",
+              "at": "2026-11-30T08:37:45.052140+00:00",
+              "evidence": [
+                "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-52ac3268ca6d45ef.jpg"
+              ]
+            }
+          },
+          "annotation": {
+            "annotation_id": "annotation-e717a44cdf604629",
+            "at": "2026-11-30T08:37:45.052893+00:00",
+            "observation_id": "observation-52ac3268ca6d45ef",
+            "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-52ac3268ca6d45ef.jpg",
+            "image_viewed": true,
+            "state": {
+              "current_screen": "树椅修补页"
+            },
+            "condition_key": "main",
+            "verification": {
+              "action_id": "action-e5ce63948c194e52",
+              "result": "success",
+              "reason": "主线打开"
+            }
+          },
+          "events": [
+            {
+              "event": "action_started",
+              "at": "2026-11-30T08:37:38.117182+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-e5ce63948c194e52",
+              "action": "tap",
+              "parameters": {
+                "x": 34,
+                "y": 273
+              },
+              "before_observation_id": "observation-3db322a7d3df4e4a",
+              "observation_id": null,
+              "action_status": "not_started",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T08:37:38.117156+00:00",
+              "failure_key": "[\"tap\", {\"x\": 34, \"y\": 273}, \"chair\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 34,
+                "y": 273
+              }
+            },
+            {
+              "event": "input_completed",
+              "at": "2026-11-30T08:37:38.154605+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-e5ce63948c194e52",
+              "action_status": "succeeded"
+            },
+            {
+              "event": "action_finished",
+              "at": "2026-11-30T08:37:39.064473+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-e5ce63948c194e52",
+              "action": "tap",
+              "parameters": {
+                "x": 34,
+                "y": 273
+              },
+              "before_observation_id": "observation-3db322a7d3df4e4a",
+              "observation_id": "observation-52ac3268ca6d45ef",
+              "action_status": "succeeded",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T08:37:38.117156+00:00",
+              "failure_key": "[\"tap\", {\"x\": 34, \"y\": 273}, \"chair\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 34,
+                "y": 273
+              },
+              "waited_ms": 500,
+              "condition": "chair",
+              "cumulative_seconds": 2,
+              "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-52ac3268ca6d45ef.jpg",
+              "captured_at": "2026-11-30T08:37:39.046685+00:00",
+              "device_id": "127.0.0.1:5555",
+              "package_name": "com.photonfox.g001",
+              "game_version": "2.89.0",
+              "width": 640,
+              "height": 380,
+              "rotation": 1,
+              "screenshot_width": 640,
+              "screenshot_height": 380,
+              "screenshot_format": "jpeg",
+              "screenshot_quality": 90,
+              "screenshot_to_native": {
+                "scale_x": 1,
+                "scale_y": 1
+              },
+              "orientation": "landscape",
+              "coordinates": {
+                "space": "native_screenshot_pixels",
+                "scale_x": 1,
+                "scale_y": 1,
+                "offset_x": 0,
+                "offset_y": 0,
+                "calibration": "unverified"
+              },
+              "ui_tree": null,
+              "auxiliary_error": null,
+              "command_status": "completed",
+              "finished_at": "2026-11-30T08:37:39.064203+00:00",
+              "duration_ms": 945.418
+            },
+            {
+              "event": "verification",
+              "at": "2026-11-30T08:37:45.052140+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-e5ce63948c194e52",
+              "result": "success",
+              "reason": "主线打开",
+              "observation_id": "observation-52ac3268ca6d45ef",
+              "evidence": [
+                "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-52ac3268ca6d45ef.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "action-8c8bb79ddcb049b9",
+          "index": 102,
+          "title": null,
+          "kind": "tap",
+          "label": "点击",
+          "startedAt": "2026-11-30T08:37:45.120391+00:00",
+          "durationMs": 800.877,
+          "actionStatus": "succeeded",
+          "verificationStatus": "success",
+          "reason": "详情打开",
+          "beforeScreen": "树椅修补页",
+          "afterScreen": "修椅子0/1",
+          "beforeImage": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-52ac3268ca6d45ef.jpg",
+          "afterImage": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-e9d2a5dfe1aa4abc.jpg",
+          "parameters": {
+            "x": 381,
+            "y": 252
+          },
+          "coordinateSpace": "screenshot",
+          "raw": {
+            "session_id": "session-dcd90b4fc1aa4cae",
+            "action_id": "action-8c8bb79ddcb049b9",
+            "action": "tap",
+            "parameters": {
+              "x": 381,
+              "y": 252
+            },
+            "before_observation_id": "observation-52ac3268ca6d45ef",
+            "observation_id": "observation-e9d2a5dfe1aa4abc",
+            "action_status": "succeeded",
+            "verification_status": "success",
+            "started_at": "2026-11-30T08:37:45.120391+00:00",
+            "failure_key": "[\"tap\", {\"x\": 381, \"y\": 252}, \"main\"]",
+            "error": null,
+            "input_coordinate_space": "screenshot",
+            "input_parameters": {
+              "x": 381,
+              "y": 252
+            },
+            "waited_ms": 500,
+            "condition": "main",
+            "cumulative_seconds": 11,
+            "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-e9d2a5dfe1aa4abc.jpg",
+            "captured_at": "2026-11-30T08:37:45.903731+00:00",
+            "device_id": "127.0.0.1:5555",
+            "package_name": "com.photonfox.g001",
+            "game_version": "2.89.0",
+            "width": 640,
+            "height": 380,
+            "rotation": 1,
+            "screenshot_width": 640,
+            "screenshot_height": 380,
+            "screenshot_format": "jpeg",
+            "screenshot_quality": 90,
+            "screenshot_to_native": {
+              "scale_x": 1,
+              "scale_y": 1
+            },
+            "orientation": "landscape",
+            "coordinates": {
+              "space": "native_screenshot_pixels",
+              "scale_x": 1,
+              "scale_y": 1,
+              "offset_x": 0,
+              "offset_y": 0,
+              "calibration": "unverified"
+            },
+            "ui_tree": null,
+            "auxiliary_error": null,
+            "command_status": "completed",
+            "finished_at": "2026-11-30T08:37:45.922930+00:00",
+            "duration_ms": 800.877,
+            "verification": {
+              "action_id": "action-8c8bb79ddcb049b9",
+              "result": "success",
+              "reason": "详情打开",
+              "observation_id": "observation-e9d2a5dfe1aa4abc",
+              "at": "2026-11-30T08:37:49.967612+00:00",
+              "evidence": [
+                "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-e9d2a5dfe1aa4abc.jpg"
+              ]
+            }
+          },
+          "annotation": {
+            "annotation_id": "annotation-7ccc114952a64f28",
+            "at": "2026-11-30T08:37:49.968476+00:00",
+            "observation_id": "observation-e9d2a5dfe1aa4abc",
+            "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-e9d2a5dfe1aa4abc.jpg",
+            "image_viewed": true,
+            "state": {
+              "current_screen": "修椅子0/1"
+            },
+            "condition_key": "task",
+            "verification": {
+              "action_id": "action-8c8bb79ddcb049b9",
+              "result": "success",
+              "reason": "详情打开"
+            }
+          },
+          "events": [
+            {
+              "event": "action_started",
+              "at": "2026-11-30T08:37:45.120419+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-8c8bb79ddcb049b9",
+              "action": "tap",
+              "parameters": {
+                "x": 381,
+                "y": 252
+              },
+              "before_observation_id": "observation-52ac3268ca6d45ef",
+              "observation_id": null,
+              "action_status": "not_started",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T08:37:45.120391+00:00",
+              "failure_key": "[\"tap\", {\"x\": 381, \"y\": 252}, \"main\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 381,
+                "y": 252
+              }
+            },
+            {
+              "event": "input_completed",
+              "at": "2026-11-30T08:37:45.149338+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-8c8bb79ddcb049b9",
+              "action_status": "succeeded"
+            },
+            {
+              "event": "action_finished",
+              "at": "2026-11-30T08:37:45.923251+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-8c8bb79ddcb049b9",
+              "action": "tap",
+              "parameters": {
+                "x": 381,
+                "y": 252
+              },
+              "before_observation_id": "observation-52ac3268ca6d45ef",
+              "observation_id": "observation-e9d2a5dfe1aa4abc",
+              "action_status": "succeeded",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T08:37:45.120391+00:00",
+              "failure_key": "[\"tap\", {\"x\": 381, \"y\": 252}, \"main\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 381,
+                "y": 252
+              },
+              "waited_ms": 500,
+              "condition": "main",
+              "cumulative_seconds": 11,
+              "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-e9d2a5dfe1aa4abc.jpg",
+              "captured_at": "2026-11-30T08:37:45.903731+00:00",
+              "device_id": "127.0.0.1:5555",
+              "package_name": "com.photonfox.g001",
+              "game_version": "2.89.0",
+              "width": 640,
+              "height": 380,
+              "rotation": 1,
+              "screenshot_width": 640,
+              "screenshot_height": 380,
+              "screenshot_format": "jpeg",
+              "screenshot_quality": 90,
+              "screenshot_to_native": {
+                "scale_x": 1,
+                "scale_y": 1
+              },
+              "orientation": "landscape",
+              "coordinates": {
+                "space": "native_screenshot_pixels",
+                "scale_x": 1,
+                "scale_y": 1,
+                "offset_x": 0,
+                "offset_y": 0,
+                "calibration": "unverified"
+              },
+              "ui_tree": null,
+              "auxiliary_error": null,
+              "command_status": "completed",
+              "finished_at": "2026-11-30T08:37:45.922930+00:00",
+              "duration_ms": 800.877
+            },
+            {
+              "event": "verification",
+              "at": "2026-11-30T08:37:49.967612+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-8c8bb79ddcb049b9",
+              "result": "success",
+              "reason": "详情打开",
+              "observation_id": "observation-e9d2a5dfe1aa4abc",
+              "evidence": [
+                "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-e9d2a5dfe1aa4abc.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "action-2eedcb167cc3440c",
+          "index": 103,
+          "title": null,
+          "kind": "tap",
+          "label": "点击",
+          "startedAt": "2026-11-30T08:37:50.037626+00:00",
+          "durationMs": 757.92,
+          "actionStatus": "succeeded",
+          "verificationStatus": "success",
+          "reason": "关闭详情并定位",
+          "beforeScreen": "修椅子0/1",
+          "afterScreen": "目标镜头移动中",
+          "beforeImage": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-e9d2a5dfe1aa4abc.jpg",
+          "afterImage": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-0ed95c3cc9b34c93.jpg",
+          "parameters": {
+            "x": 494,
+            "y": 262
+          },
+          "coordinateSpace": "screenshot",
+          "raw": {
+            "session_id": "session-dcd90b4fc1aa4cae",
+            "action_id": "action-2eedcb167cc3440c",
+            "action": "tap",
+            "parameters": {
+              "x": 494,
+              "y": 262
+            },
+            "before_observation_id": "observation-e9d2a5dfe1aa4abc",
+            "observation_id": "observation-0ed95c3cc9b34c93",
+            "action_status": "succeeded",
+            "verification_status": "success",
+            "started_at": "2026-11-30T08:37:50.037626+00:00",
+            "failure_key": "[\"tap\", {\"x\": 494, \"y\": 262}, \"task\"]",
+            "error": null,
+            "input_coordinate_space": "screenshot",
+            "input_parameters": {
+              "x": 494,
+              "y": 262
+            },
+            "waited_ms": 500,
+            "condition": "task",
+            "cumulative_seconds": 8.5,
+            "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-0ed95c3cc9b34c93.jpg",
+            "captured_at": "2026-11-30T08:37:50.775485+00:00",
+            "device_id": "127.0.0.1:5555",
+            "package_name": "com.photonfox.g001",
+            "game_version": "2.89.0",
+            "width": 640,
+            "height": 380,
+            "rotation": 1,
+            "screenshot_width": 640,
+            "screenshot_height": 380,
+            "screenshot_format": "jpeg",
+            "screenshot_quality": 90,
+            "screenshot_to_native": {
+              "scale_x": 1,
+              "scale_y": 1
+            },
+            "orientation": "landscape",
+            "coordinates": {
+              "space": "native_screenshot_pixels",
+              "scale_x": 1,
+              "scale_y": 1,
+              "offset_x": 0,
+              "offset_y": 0,
+              "calibration": "unverified"
+            },
+            "ui_tree": null,
+            "auxiliary_error": null,
+            "command_status": "completed",
+            "finished_at": "2026-11-30T08:37:50.797564+00:00",
+            "duration_ms": 757.92,
+            "verification": {
+              "action_id": "action-2eedcb167cc3440c",
+              "result": "success",
+              "reason": "关闭详情并定位",
+              "observation_id": "observation-0ed95c3cc9b34c93",
+              "at": "2026-11-30T08:37:56.123394+00:00",
+              "evidence": [
+                "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-0ed95c3cc9b34c93.jpg"
+              ]
+            }
+          },
+          "annotation": {
+            "annotation_id": "annotation-96cc3286147c4aa7",
+            "at": "2026-11-30T08:37:56.124123+00:00",
+            "observation_id": "observation-0ed95c3cc9b34c93",
+            "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-0ed95c3cc9b34c93.jpg",
+            "image_viewed": true,
+            "state": {
+              "current_screen": "目标镜头移动中"
+            },
+            "condition_key": "chair",
+            "verification": {
+              "action_id": "action-2eedcb167cc3440c",
+              "result": "success",
+              "reason": "关闭详情并定位"
+            }
+          },
+          "events": [
+            {
+              "event": "action_started",
+              "at": "2026-11-30T08:37:50.037662+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-2eedcb167cc3440c",
+              "action": "tap",
+              "parameters": {
+                "x": 494,
+                "y": 262
+              },
+              "before_observation_id": "observation-e9d2a5dfe1aa4abc",
+              "observation_id": null,
+              "action_status": "not_started",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T08:37:50.037626+00:00",
+              "failure_key": "[\"tap\", {\"x\": 494, \"y\": 262}, \"task\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 494,
+                "y": 262
+              }
+            },
+            {
+              "event": "input_completed",
+              "at": "2026-11-30T08:37:50.066553+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-2eedcb167cc3440c",
+              "action_status": "succeeded"
+            },
+            {
+              "event": "action_finished",
+              "at": "2026-11-30T08:37:50.797966+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-2eedcb167cc3440c",
+              "action": "tap",
+              "parameters": {
+                "x": 494,
+                "y": 262
+              },
+              "before_observation_id": "observation-e9d2a5dfe1aa4abc",
+              "observation_id": "observation-0ed95c3cc9b34c93",
+              "action_status": "succeeded",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T08:37:50.037626+00:00",
+              "failure_key": "[\"tap\", {\"x\": 494, \"y\": 262}, \"task\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 494,
+                "y": 262
+              },
+              "waited_ms": 500,
+              "condition": "task",
+              "cumulative_seconds": 8.5,
+              "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-0ed95c3cc9b34c93.jpg",
+              "captured_at": "2026-11-30T08:37:50.775485+00:00",
+              "device_id": "127.0.0.1:5555",
+              "package_name": "com.photonfox.g001",
+              "game_version": "2.89.0",
+              "width": 640,
+              "height": 380,
+              "rotation": 1,
+              "screenshot_width": 640,
+              "screenshot_height": 380,
+              "screenshot_format": "jpeg",
+              "screenshot_quality": 90,
+              "screenshot_to_native": {
+                "scale_x": 1,
+                "scale_y": 1
+              },
+              "orientation": "landscape",
+              "coordinates": {
+                "space": "native_screenshot_pixels",
+                "scale_x": 1,
+                "scale_y": 1,
+                "offset_x": 0,
+                "offset_y": 0,
+                "calibration": "unverified"
+              },
+              "ui_tree": null,
+              "auxiliary_error": null,
+              "command_status": "completed",
+              "finished_at": "2026-11-30T08:37:50.797564+00:00",
+              "duration_ms": 757.92
+            },
+            {
+              "event": "verification",
+              "at": "2026-11-30T08:37:56.123394+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-2eedcb167cc3440c",
+              "result": "success",
+              "reason": "关闭详情并定位",
+              "observation_id": "observation-0ed95c3cc9b34c93",
+              "evidence": [
+                "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-0ed95c3cc9b34c93.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "action-f165ec46b67d47e9",
+          "index": 104,
+          "title": null,
+          "kind": "tap",
+          "label": "点击",
+          "startedAt": "2026-11-30T08:38:01.521615+00:00",
+          "durationMs": 756.1,
+          "actionStatus": "succeeded",
+          "verificationStatus": "unverified",
+          "reason": null,
+          "beforeScreen": "桌上方中央有倒下的椅子",
+          "afterScreen": null,
+          "beforeImage": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-1f9d4e8d6e9348ba.jpg",
+          "afterImage": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-4eaf3712343646cb.jpg",
+          "parameters": {
+            "x": 312,
+            "y": 237
+          },
+          "coordinateSpace": "screenshot",
+          "raw": {
+            "session_id": "session-dcd90b4fc1aa4cae",
+            "action_id": "action-f165ec46b67d47e9",
+            "action": "tap",
+            "parameters": {
+              "x": 312,
+              "y": 237
+            },
+            "before_observation_id": "observation-1f9d4e8d6e9348ba",
+            "observation_id": "observation-4eaf3712343646cb",
+            "action_status": "succeeded",
+            "verification_status": "unverified",
+            "started_at": "2026-11-30T08:38:01.521615+00:00",
+            "failure_key": "[\"tap\", {\"x\": 312, \"y\": 237}, \"chair\"]",
+            "error": null,
+            "input_coordinate_space": "screenshot",
+            "input_parameters": {
+              "x": 312,
+              "y": 237
+            },
+            "waited_ms": 500,
+            "condition": "chair",
+            "cumulative_seconds": 3,
+            "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-4eaf3712343646cb.jpg",
+            "captured_at": "2026-11-30T08:38:02.261809+00:00",
+            "device_id": "127.0.0.1:5555",
+            "package_name": "com.photonfox.g001",
+            "game_version": "2.89.0",
+            "width": 640,
+            "height": 380,
+            "rotation": 1,
+            "screenshot_width": 640,
+            "screenshot_height": 380,
+            "screenshot_format": "jpeg",
+            "screenshot_quality": 90,
+            "screenshot_to_native": {
+              "scale_x": 1,
+              "scale_y": 1
+            },
+            "orientation": "landscape",
+            "coordinates": {
+              "space": "native_screenshot_pixels",
+              "scale_x": 1,
+              "scale_y": 1,
+              "offset_x": 0,
+              "offset_y": 0,
+              "calibration": "unverified"
+            },
+            "ui_tree": null,
+            "auxiliary_error": null,
+            "command_status": "completed",
+            "finished_at": "2026-11-30T08:38:02.279541+00:00",
+            "duration_ms": 756.1
+          },
+          "annotation": null,
+          "events": [
+            {
+              "event": "action_started",
+              "at": "2026-11-30T08:38:01.521659+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-f165ec46b67d47e9",
+              "action": "tap",
+              "parameters": {
+                "x": 312,
+                "y": 237
+              },
+              "before_observation_id": "observation-1f9d4e8d6e9348ba",
+              "observation_id": null,
+              "action_status": "not_started",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T08:38:01.521615+00:00",
+              "failure_key": "[\"tap\", {\"x\": 312, \"y\": 237}, \"chair\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 312,
+                "y": 237
+              }
+            },
+            {
+              "event": "input_completed",
+              "at": "2026-11-30T08:38:01.552665+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-f165ec46b67d47e9",
+              "action_status": "succeeded"
+            },
+            {
+              "event": "action_finished",
+              "at": "2026-11-30T08:38:02.279886+00:00",
+              "session_id": "session-dcd90b4fc1aa4cae",
+              "action_id": "action-f165ec46b67d47e9",
+              "action": "tap",
+              "parameters": {
+                "x": 312,
+                "y": 237
+              },
+              "before_observation_id": "observation-1f9d4e8d6e9348ba",
+              "observation_id": "observation-4eaf3712343646cb",
+              "action_status": "succeeded",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T08:38:01.521615+00:00",
+              "failure_key": "[\"tap\", {\"x\": 312, \"y\": 237}, \"chair\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 312,
+                "y": 237
+              },
+              "waited_ms": 500,
+              "condition": "chair",
+              "cumulative_seconds": 3,
+              "screenshot_path": "games/dream-magic-house/traces/session-dcd90b4fc1aa4cae/observation-4eaf3712343646cb.jpg",
+              "captured_at": "2026-11-30T08:38:02.261809+00:00",
+              "device_id": "127.0.0.1:5555",
+              "package_name": "com.photonfox.g001",
+              "game_version": "2.89.0",
+              "width": 640,
+              "height": 380,
+              "rotation": 1,
+              "screenshot_width": 640,
+              "screenshot_height": 380,
+              "screenshot_format": "jpeg",
+              "screenshot_quality": 90,
+              "screenshot_to_native": {
+                "scale_x": 1,
+                "scale_y": 1
+              },
+              "orientation": "landscape",
+              "coordinates": {
+                "space": "native_screenshot_pixels",
+                "scale_x": 1,
+                "scale_y": 1,
+                "offset_x": 0,
+                "offset_y": 0,
+                "calibration": "unverified"
+              },
+              "ui_tree": null,
+              "auxiliary_error": null,
+              "command_status": "completed",
+              "finished_at": "2026-11-30T08:38:02.279541+00:00",
+              "duration_ms": 756.1
+            }
+          ]
+        }
+      ],
+      "state": {
+        "schema_version": 1,
+        "root": ".",
+        "game_id": "dream-magic-house",
+        "session_id": "session-dcd90b4fc1aa4cae",
+        "device_id": "127.0.0.1:5555",
+        "package_name": "com.photonfox.g001",
+        "game_version": "2.89.0",
+        "status": "active",
+        "started_at": "2026-11-30T08:23:10.003108+00:00",
+        "started_epoch": 1796026990.003108,
+        "deadline_epoch": 1796028790.003108,
+        "limits": {
+          "segment_timeout_seconds": 1800,
+          "wait_threshold_seconds": 60,
+          "same_action_failure_threshold": 3,
+          "command_timeout_seconds": 15,
+          "max_input_duration_ms": 5000
+        },
+        "deadline_at": "2026-11-30T08:53:10.003108+00:00",
+        "previous_session_id": "session-24d1f3ac4e52422a",
+        "observation_id": "observation-4eaf3712343646cb",
+        "state_estimate": null,
+        "active_task": {
+          "description": "矮人树都主线达到30%",
+          "completion_criteria": "主线进度页显示至少30%",
+          "completed_steps": [
+            "树都大门和大扫除已完成，先前进度4%"
+          ],
+          "result": null,
+          "evidence": [
+            "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-3f12bdaa8ca74a23.jpg"
+          ]
+        },
+        "blocked_reason": null,
+        "pending_action_id": "action-f165ec46b67d47e9",
+        "unresolved_actions": [],
+        "wait_totals": {
+          "map": 2.5,
+          "main": 11,
+          "task": 8.5,
+          "chief": 8,
+          "story": 2,
+          "flower": 2,
+          "craft": 8.5,
+          "boards": 18.5,
+          "doors": 4,
+          "key": 2,
+          "chest": 2,
+          "log": 1.5,
+          "screws": 2,
+          "chair": 3
+        },
+        "failure_streak": {},
+        "knowledge_used": [
+          "knowledge/global-task-guidance-rules.json",
+          "knowledge/global-story-skip-rules.json"
+        ],
+        "human_adaptation": [],
+        "recovery_required": false,
+        "controller_actor": "main",
+        "updated_at": "2026-11-30T08:38:02.280037+00:00"
+      }
+    },
+    {
+      "id": "session-24d1f3ac4e52422a",
+      "startedAt": "2026-11-30T07:33:18.049789+00:00",
+      "updatedAt": "2026-11-30T07:55:07.498148+00:00",
+      "deadlineAt": "2026-11-30T08:03:18.049789+00:00",
+      "status": "ended",
+      "task": {
+        "description": "矮人树都主线推进至30%",
+        "completion_criteria": "主线进度页面显示至少30%",
+        "completed_steps": [
+          "树都大门完成并领取，进度2%",
+          "大扫除扫帚3/3、落叶3/3并领取，进度4%",
+          "花蜜红花1/2，已定位下一株红花"
+        ],
+        "result": null,
+        "evidence": [
+          "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-3f12bdaa8ca74a23.jpg",
+          "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-13ab737efb9d4e28.jpg"
+        ]
+      },
+      "screen": "红花气泡6能量",
+      "device": "127.0.0.1:5555",
+      "pendingActionId": null,
+      "blockedReason": {
+        "kind": "connection",
+        "details": "设备127.0.0.1:5555离线；两次通过gamectl connect恢复仍报告device offline。另一设备标识在线，但尚未确认是同一游戏实例，未切换。恢复原设备连接后观察并继续红花采集。",
+        "evidence": [
+          "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-13ab737efb9d4e28.jpg"
+        ],
+        "no_feasible_tasks": true
+      },
+      "counts": {
+        "actions": 56,
+        "verified": 55,
+        "failed": 1,
+        "pending": 0
+      },
+      "steps": [
+        {
+          "id": "action-975b0c33d28b4df4",
+          "index": 53,
+          "title": null,
+          "kind": "tap",
+          "label": "点击",
+          "startedAt": "2026-11-30T07:53:53.458840+00:00",
+          "durationMs": 834.936,
+          "actionStatus": "succeeded",
+          "verificationStatus": "success",
+          "reason": "显示领取按钮",
+          "beforeScreen": "地图，大扫除可领取",
+          "afterScreen": "大扫除可领取",
+          "beforeImage": "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-028fee8d04244357.jpg",
+          "afterImage": "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-7426b4110c444b71.jpg",
+          "parameters": {
+            "x": 34,
+            "y": 273
+          },
+          "coordinateSpace": "screenshot",
+          "raw": {
+            "session_id": "session-24d1f3ac4e52422a",
+            "action_id": "action-975b0c33d28b4df4",
+            "action": "tap",
+            "parameters": {
+              "x": 34,
+              "y": 273
+            },
+            "before_observation_id": "observation-028fee8d04244357",
+            "observation_id": "observation-7426b4110c444b71",
+            "action_status": "succeeded",
+            "verification_status": "success",
+            "started_at": "2026-11-30T07:53:53.458840+00:00",
+            "failure_key": "[\"tap\", {\"x\": 34, \"y\": 273}, \"map\"]",
+            "error": null,
+            "input_coordinate_space": "screenshot",
+            "input_parameters": {
+              "x": 34,
+              "y": 273
+            },
+            "waited_ms": 500,
+            "condition": "map",
+            "cumulative_seconds": 1.5,
+            "screenshot_path": "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-7426b4110c444b71.jpg",
+            "captured_at": "2026-11-30T07:53:54.260076+00:00",
+            "device_id": "127.0.0.1:5555",
+            "package_name": "com.photonfox.g001",
+            "game_version": "2.89.0",
+            "width": 640,
+            "height": 380,
+            "rotation": 1,
+            "screenshot_width": 640,
+            "screenshot_height": 380,
+            "screenshot_format": "jpeg",
+            "screenshot_quality": 90,
+            "screenshot_to_native": {
+              "scale_x": 1,
+              "scale_y": 1
+            },
+            "orientation": "landscape",
+            "coordinates": {
+              "space": "native_screenshot_pixels",
+              "scale_x": 1,
+              "scale_y": 1,
+              "offset_x": 0,
+              "offset_y": 0,
+              "calibration": "unverified"
+            },
+            "ui_tree": null,
+            "auxiliary_error": null,
+            "command_status": "completed",
+            "finished_at": "2026-11-30T07:53:54.295123+00:00",
+            "duration_ms": 834.936,
+            "verification": {
+              "action_id": "action-975b0c33d28b4df4",
+              "result": "success",
+              "reason": "显示领取按钮",
+              "observation_id": "observation-7426b4110c444b71",
+              "at": "2026-11-30T07:54:00.942229+00:00",
+              "evidence": [
+                "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-7426b4110c444b71.jpg"
+              ]
+            }
+          },
+          "annotation": {
+            "annotation_id": "annotation-5224645b2ff7451b",
+            "at": "2026-11-30T07:54:00.942945+00:00",
+            "observation_id": "observation-7426b4110c444b71",
+            "screenshot_path": "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-7426b4110c444b71.jpg",
+            "image_viewed": true,
+            "state": {
+              "current_screen": "大扫除可领取"
+            },
+            "condition_key": "main",
+            "verification": {
+              "action_id": "action-975b0c33d28b4df4",
+              "result": "success",
+              "reason": "显示领取按钮"
+            }
+          },
+          "events": [
+            {
+              "event": "action_started",
+              "at": "2026-11-30T07:53:53.458863+00:00",
+              "session_id": "session-24d1f3ac4e52422a",
+              "action_id": "action-975b0c33d28b4df4",
+              "action": "tap",
+              "parameters": {
+                "x": 34,
+                "y": 273
+              },
+              "before_observation_id": "observation-028fee8d04244357",
+              "observation_id": null,
+              "action_status": "not_started",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T07:53:53.458840+00:00",
+              "failure_key": "[\"tap\", {\"x\": 34, \"y\": 273}, \"map\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 34,
+                "y": 273
+              }
+            },
+            {
+              "event": "input_completed",
+              "at": "2026-11-30T07:53:53.486539+00:00",
+              "session_id": "session-24d1f3ac4e52422a",
+              "action_id": "action-975b0c33d28b4df4",
+              "action_status": "succeeded"
+            },
+            {
+              "event": "action_finished",
+              "at": "2026-11-30T07:53:54.295649+00:00",
+              "session_id": "session-24d1f3ac4e52422a",
+              "action_id": "action-975b0c33d28b4df4",
+              "action": "tap",
+              "parameters": {
+                "x": 34,
+                "y": 273
+              },
+              "before_observation_id": "observation-028fee8d04244357",
+              "observation_id": "observation-7426b4110c444b71",
+              "action_status": "succeeded",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T07:53:53.458840+00:00",
+              "failure_key": "[\"tap\", {\"x\": 34, \"y\": 273}, \"map\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 34,
+                "y": 273
+              },
+              "waited_ms": 500,
+              "condition": "map",
+              "cumulative_seconds": 1.5,
+              "screenshot_path": "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-7426b4110c444b71.jpg",
+              "captured_at": "2026-11-30T07:53:54.260076+00:00",
+              "device_id": "127.0.0.1:5555",
+              "package_name": "com.photonfox.g001",
+              "game_version": "2.89.0",
+              "width": 640,
+              "height": 380,
+              "rotation": 1,
+              "screenshot_width": 640,
+              "screenshot_height": 380,
+              "screenshot_format": "jpeg",
+              "screenshot_quality": 90,
+              "screenshot_to_native": {
+                "scale_x": 1,
+                "scale_y": 1
+              },
+              "orientation": "landscape",
+              "coordinates": {
+                "space": "native_screenshot_pixels",
+                "scale_x": 1,
+                "scale_y": 1,
+                "offset_x": 0,
+                "offset_y": 0,
+                "calibration": "unverified"
+              },
+              "ui_tree": null,
+              "auxiliary_error": null,
+              "command_status": "completed",
+              "finished_at": "2026-11-30T07:53:54.295123+00:00",
+              "duration_ms": 834.936
+            },
+            {
+              "event": "verification",
+              "at": "2026-11-30T07:54:00.942229+00:00",
+              "session_id": "session-24d1f3ac4e52422a",
+              "action_id": "action-975b0c33d28b4df4",
+              "result": "success",
+              "reason": "显示领取按钮",
+              "observation_id": "observation-7426b4110c444b71",
+              "evidence": [
+                "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-7426b4110c444b71.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "action-969f417c9cb44a6b",
+          "index": 54,
+          "title": null,
+          "kind": "tap",
+          "label": "点击",
+          "startedAt": "2026-11-30T07:54:01.000001+00:00",
+          "durationMs": 859.064,
+          "actionStatus": "succeeded",
+          "verificationStatus": "success",
+          "reason": "奖励动画和进度4%",
+          "beforeScreen": "大扫除可领取",
+          "afterScreen": "主线4%",
+          "beforeImage": "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-7426b4110c444b71.jpg",
+          "afterImage": "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-3f12bdaa8ca74a23.jpg",
+          "parameters": {
+            "x": 320,
+            "y": 279
+          },
+          "coordinateSpace": "screenshot",
+          "raw": {
+            "session_id": "session-24d1f3ac4e52422a",
+            "action_id": "action-969f417c9cb44a6b",
+            "action": "tap",
+            "parameters": {
+              "x": 320,
+              "y": 279
+            },
+            "before_observation_id": "observation-7426b4110c444b71",
+            "observation_id": "observation-3f12bdaa8ca74a23",
+            "action_status": "succeeded",
+            "verification_status": "success",
+            "started_at": "2026-11-30T07:54:01.000001+00:00",
+            "failure_key": "[\"tap\", {\"x\": 320, \"y\": 279}, \"main\"]",
+            "error": null,
+            "input_coordinate_space": "screenshot",
+            "input_parameters": {
+              "x": 320,
+              "y": 279
+            },
+            "waited_ms": 500,
+            "condition": "main",
+            "cumulative_seconds": 4.5,
+            "screenshot_path": "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-3f12bdaa8ca74a23.jpg",
+            "captured_at": "2026-11-30T07:54:01.827374+00:00",
+            "device_id": "127.0.0.1:5555",
+            "package_name": "com.photonfox.g001",
+            "game_version": "2.89.0",
+            "width": 640,
+            "height": 380,
+            "rotation": 1,
+            "screenshot_width": 640,
+            "screenshot_height": 380,
+            "screenshot_format": "jpeg",
+            "screenshot_quality": 90,
+            "screenshot_to_native": {
+              "scale_x": 1,
+              "scale_y": 1
+            },
+            "orientation": "landscape",
+            "coordinates": {
+              "space": "native_screenshot_pixels",
+              "scale_x": 1,
+              "scale_y": 1,
+              "offset_x": 0,
+              "offset_y": 0,
+              "calibration": "unverified"
+            },
+            "ui_tree": null,
+            "auxiliary_error": null,
+            "command_status": "completed",
+            "finished_at": "2026-11-30T07:54:01.860831+00:00",
+            "duration_ms": 859.064,
+            "verification": {
+              "action_id": "action-969f417c9cb44a6b",
+              "result": "success",
+              "reason": "奖励动画和进度4%",
+              "observation_id": "observation-3f12bdaa8ca74a23",
+              "at": "2026-11-30T07:54:09.428892+00:00",
+              "evidence": [
+                "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-3f12bdaa8ca74a23.jpg"
+              ]
+            }
+          },
+          "annotation": {
+            "annotation_id": "annotation-def446affc224bbe",
+            "at": "2026-11-30T07:54:09.429662+00:00",
+            "observation_id": "observation-3f12bdaa8ca74a23",
+            "screenshot_path": "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-3f12bdaa8ca74a23.jpg",
+            "image_viewed": true,
+            "state": {
+              "current_screen": "主线4%"
+            },
+            "condition_key": "main",
+            "verification": {
+              "action_id": "action-969f417c9cb44a6b",
+              "result": "success",
+              "reason": "奖励动画和进度4%"
+            }
+          },
+          "events": [
+            {
+              "event": "action_started",
+              "at": "2026-11-30T07:54:01.000028+00:00",
+              "session_id": "session-24d1f3ac4e52422a",
+              "action_id": "action-969f417c9cb44a6b",
+              "action": "tap",
+              "parameters": {
+                "x": 320,
+                "y": 279
+              },
+              "before_observation_id": "observation-7426b4110c444b71",
+              "observation_id": null,
+              "action_status": "not_started",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T07:54:01.000001+00:00",
+              "failure_key": "[\"tap\", {\"x\": 320, \"y\": 279}, \"main\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 320,
+                "y": 279
+              }
+            },
+            {
+              "event": "input_completed",
+              "at": "2026-11-30T07:54:01.028456+00:00",
+              "session_id": "session-24d1f3ac4e52422a",
+              "action_id": "action-969f417c9cb44a6b",
+              "action_status": "succeeded"
+            },
+            {
+              "event": "action_finished",
+              "at": "2026-11-30T07:54:01.861099+00:00",
+              "session_id": "session-24d1f3ac4e52422a",
+              "action_id": "action-969f417c9cb44a6b",
+              "action": "tap",
+              "parameters": {
+                "x": 320,
+                "y": 279
+              },
+              "before_observation_id": "observation-7426b4110c444b71",
+              "observation_id": "observation-3f12bdaa8ca74a23",
+              "action_status": "succeeded",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T07:54:01.000001+00:00",
+              "failure_key": "[\"tap\", {\"x\": 320, \"y\": 279}, \"main\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 320,
+                "y": 279
+              },
+              "waited_ms": 500,
+              "condition": "main",
+              "cumulative_seconds": 4.5,
+              "screenshot_path": "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-3f12bdaa8ca74a23.jpg",
+              "captured_at": "2026-11-30T07:54:01.827374+00:00",
+              "device_id": "127.0.0.1:5555",
+              "package_name": "com.photonfox.g001",
+              "game_version": "2.89.0",
+              "width": 640,
+              "height": 380,
+              "rotation": 1,
+              "screenshot_width": 640,
+              "screenshot_height": 380,
+              "screenshot_format": "jpeg",
+              "screenshot_quality": 90,
+              "screenshot_to_native": {
+                "scale_x": 1,
+                "scale_y": 1
+              },
+              "orientation": "landscape",
+              "coordinates": {
+                "space": "native_screenshot_pixels",
+                "scale_x": 1,
+                "scale_y": 1,
+                "offset_x": 0,
+                "offset_y": 0,
+                "calibration": "unverified"
+              },
+              "ui_tree": null,
+              "auxiliary_error": null,
+              "command_status": "completed",
+              "finished_at": "2026-11-30T07:54:01.860831+00:00",
+              "duration_ms": 859.064
+            },
+            {
+              "event": "verification",
+              "at": "2026-11-30T07:54:09.428892+00:00",
+              "session_id": "session-24d1f3ac4e52422a",
+              "action_id": "action-969f417c9cb44a6b",
+              "result": "success",
+              "reason": "奖励动画和进度4%",
+              "observation_id": "observation-3f12bdaa8ca74a23",
+              "evidence": [
+                "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-3f12bdaa8ca74a23.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "action-468135f880504375",
+          "index": 55,
+          "title": null,
+          "kind": "tap",
+          "label": "点击",
+          "startedAt": "2026-11-30T07:54:09.484252+00:00",
+          "durationMs": 955.297,
+          "actionStatus": "succeeded",
+          "verificationStatus": "success",
+          "reason": "打开花蜜详情",
+          "beforeScreen": "主线4%",
+          "afterScreen": "花蜜红花1/2",
+          "beforeImage": "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-3f12bdaa8ca74a23.jpg",
+          "afterImage": "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-c6ef35535c104b8e.jpg",
+          "parameters": {
+            "x": 512,
+            "y": 235
+          },
+          "coordinateSpace": "screenshot",
+          "raw": {
+            "session_id": "session-24d1f3ac4e52422a",
+            "action_id": "action-468135f880504375",
+            "action": "tap",
+            "parameters": {
+              "x": 512,
+              "y": 235
+            },
+            "before_observation_id": "observation-3f12bdaa8ca74a23",
+            "observation_id": "observation-c6ef35535c104b8e",
+            "action_status": "succeeded",
+            "verification_status": "success",
+            "started_at": "2026-11-30T07:54:09.484252+00:00",
+            "failure_key": "[\"tap\", {\"x\": 512, \"y\": 235}, \"main\"]",
+            "error": null,
+            "input_coordinate_space": "screenshot",
+            "input_parameters": {
+              "x": 512,
+              "y": 235
+            },
+            "waited_ms": 500,
+            "condition": "main",
+            "cumulative_seconds": 5,
+            "screenshot_path": "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-c6ef35535c104b8e.jpg",
+            "captured_at": "2026-11-30T07:54:10.410996+00:00",
+            "device_id": "127.0.0.1:5555",
+            "package_name": "com.photonfox.g001",
+            "game_version": "2.89.0",
+            "width": 640,
+            "height": 380,
+            "rotation": 1,
+            "screenshot_width": 640,
+            "screenshot_height": 380,
+            "screenshot_format": "jpeg",
+            "screenshot_quality": 90,
+            "screenshot_to_native": {
+              "scale_x": 1,
+              "scale_y": 1
+            },
+            "orientation": "landscape",
+            "coordinates": {
+              "space": "native_screenshot_pixels",
+              "scale_x": 1,
+              "scale_y": 1,
+              "offset_x": 0,
+              "offset_y": 0,
+              "calibration": "unverified"
+            },
+            "ui_tree": null,
+            "auxiliary_error": null,
+            "command_status": "completed",
+            "finished_at": "2026-11-30T07:54:10.441091+00:00",
+            "duration_ms": 955.297,
+            "verification": {
+              "action_id": "action-468135f880504375",
+              "result": "success",
+              "reason": "打开花蜜详情",
+              "observation_id": "observation-c6ef35535c104b8e",
+              "at": "2026-11-30T07:54:18.405749+00:00",
+              "evidence": [
+                "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-c6ef35535c104b8e.jpg"
+              ]
+            }
+          },
+          "annotation": {
+            "annotation_id": "annotation-9acab1b0699a41d2",
+            "at": "2026-11-30T07:54:18.406441+00:00",
+            "observation_id": "observation-c6ef35535c104b8e",
+            "screenshot_path": "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-c6ef35535c104b8e.jpg",
+            "image_viewed": true,
+            "state": {
+              "current_screen": "花蜜红花1/2"
+            },
+            "condition_key": "task",
+            "verification": {
+              "action_id": "action-468135f880504375",
+              "result": "success",
+              "reason": "打开花蜜详情"
+            }
+          },
+          "events": [
+            {
+              "event": "action_started",
+              "at": "2026-11-30T07:54:09.484278+00:00",
+              "session_id": "session-24d1f3ac4e52422a",
+              "action_id": "action-468135f880504375",
+              "action": "tap",
+              "parameters": {
+                "x": 512,
+                "y": 235
+              },
+              "before_observation_id": "observation-3f12bdaa8ca74a23",
+              "observation_id": null,
+              "action_status": "not_started",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T07:54:09.484252+00:00",
+              "failure_key": "[\"tap\", {\"x\": 512, \"y\": 235}, \"main\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 512,
+                "y": 235
+              }
+            },
+            {
+              "event": "input_completed",
+              "at": "2026-11-30T07:54:09.512558+00:00",
+              "session_id": "session-24d1f3ac4e52422a",
+              "action_id": "action-468135f880504375",
+              "action_status": "succeeded"
+            },
+            {
+              "event": "action_finished",
+              "at": "2026-11-30T07:54:10.441340+00:00",
+              "session_id": "session-24d1f3ac4e52422a",
+              "action_id": "action-468135f880504375",
+              "action": "tap",
+              "parameters": {
+                "x": 512,
+                "y": 235
+              },
+              "before_observation_id": "observation-3f12bdaa8ca74a23",
+              "observation_id": "observation-c6ef35535c104b8e",
+              "action_status": "succeeded",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T07:54:09.484252+00:00",
+              "failure_key": "[\"tap\", {\"x\": 512, \"y\": 235}, \"main\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 512,
+                "y": 235
+              },
+              "waited_ms": 500,
+              "condition": "main",
+              "cumulative_seconds": 5,
+              "screenshot_path": "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-c6ef35535c104b8e.jpg",
+              "captured_at": "2026-11-30T07:54:10.410996+00:00",
+              "device_id": "127.0.0.1:5555",
+              "package_name": "com.photonfox.g001",
+              "game_version": "2.89.0",
+              "width": 640,
+              "height": 380,
+              "rotation": 1,
+              "screenshot_width": 640,
+              "screenshot_height": 380,
+              "screenshot_format": "jpeg",
+              "screenshot_quality": 90,
+              "screenshot_to_native": {
+                "scale_x": 1,
+                "scale_y": 1
+              },
+              "orientation": "landscape",
+              "coordinates": {
+                "space": "native_screenshot_pixels",
+                "scale_x": 1,
+                "scale_y": 1,
+                "offset_x": 0,
+                "offset_y": 0,
+                "calibration": "unverified"
+              },
+              "ui_tree": null,
+              "auxiliary_error": null,
+              "command_status": "completed",
+              "finished_at": "2026-11-30T07:54:10.441091+00:00",
+              "duration_ms": 955.297
+            },
+            {
+              "event": "verification",
+              "at": "2026-11-30T07:54:18.405749+00:00",
+              "session_id": "session-24d1f3ac4e52422a",
+              "action_id": "action-468135f880504375",
+              "result": "success",
+              "reason": "打开花蜜详情",
+              "observation_id": "observation-c6ef35535c104b8e",
+              "evidence": [
+                "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-c6ef35535c104b8e.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "action-dee39249cd264dc7",
+          "index": 56,
+          "title": null,
+          "kind": "tap",
+          "label": "点击",
+          "startedAt": "2026-11-30T07:54:18.485913+00:00",
+          "durationMs": 900.6,
+          "actionStatus": "succeeded",
+          "verificationStatus": "success",
+          "reason": "镜头移动",
+          "beforeScreen": "花蜜红花1/2",
+          "afterScreen": "红花指引移动中",
+          "beforeImage": "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-c6ef35535c104b8e.jpg",
+          "afterImage": "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-853d806e9ff64384.jpg",
+          "parameters": {
+            "x": 494,
+            "y": 127
+          },
+          "coordinateSpace": "screenshot",
+          "raw": {
+            "session_id": "session-24d1f3ac4e52422a",
+            "action_id": "action-dee39249cd264dc7",
+            "action": "tap",
+            "parameters": {
+              "x": 494,
+              "y": 127
+            },
+            "before_observation_id": "observation-c6ef35535c104b8e",
+            "observation_id": "observation-853d806e9ff64384",
+            "action_status": "succeeded",
+            "verification_status": "success",
+            "started_at": "2026-11-30T07:54:18.485913+00:00",
+            "failure_key": "[\"tap\", {\"x\": 494, \"y\": 127}, \"task\"]",
+            "error": null,
+            "input_coordinate_space": "screenshot",
+            "input_parameters": {
+              "x": 494,
+              "y": 127
+            },
+            "waited_ms": 500,
+            "condition": "task",
+            "cumulative_seconds": 4,
+            "screenshot_path": "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-853d806e9ff64384.jpg",
+            "captured_at": "2026-11-30T07:54:19.342624+00:00",
+            "device_id": "127.0.0.1:5555",
+            "package_name": "com.photonfox.g001",
+            "game_version": "2.89.0",
+            "width": 640,
+            "height": 380,
+            "rotation": 1,
+            "screenshot_width": 640,
+            "screenshot_height": 380,
+            "screenshot_format": "jpeg",
+            "screenshot_quality": 90,
+            "screenshot_to_native": {
+              "scale_x": 1,
+              "scale_y": 1
+            },
+            "orientation": "landscape",
+            "coordinates": {
+              "space": "native_screenshot_pixels",
+              "scale_x": 1,
+              "scale_y": 1,
+              "offset_x": 0,
+              "offset_y": 0,
+              "calibration": "unverified"
+            },
+            "ui_tree": null,
+            "auxiliary_error": null,
+            "command_status": "completed",
+            "finished_at": "2026-11-30T07:54:19.388005+00:00",
+            "duration_ms": 900.6,
+            "verification": {
+              "action_id": "action-dee39249cd264dc7",
+              "result": "success",
+              "reason": "镜头移动",
+              "observation_id": "observation-853d806e9ff64384",
+              "at": "2026-11-30T07:54:25.775523+00:00",
+              "evidence": [
+                "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-853d806e9ff64384.jpg"
+              ]
+            }
+          },
+          "annotation": {
+            "annotation_id": "annotation-03dfb180e2b94a73",
+            "at": "2026-11-30T07:54:25.776189+00:00",
+            "observation_id": "observation-853d806e9ff64384",
+            "screenshot_path": "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-853d806e9ff64384.jpg",
+            "image_viewed": true,
+            "state": {
+              "current_screen": "红花指引移动中"
+            },
+            "condition_key": "flower",
+            "verification": {
+              "action_id": "action-dee39249cd264dc7",
+              "result": "success",
+              "reason": "镜头移动"
+            }
+          },
+          "events": [
+            {
+              "event": "action_started",
+              "at": "2026-11-30T07:54:18.485941+00:00",
+              "session_id": "session-24d1f3ac4e52422a",
+              "action_id": "action-dee39249cd264dc7",
+              "action": "tap",
+              "parameters": {
+                "x": 494,
+                "y": 127
+              },
+              "before_observation_id": "observation-c6ef35535c104b8e",
+              "observation_id": null,
+              "action_status": "not_started",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T07:54:18.485913+00:00",
+              "failure_key": "[\"tap\", {\"x\": 494, \"y\": 127}, \"task\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 494,
+                "y": 127
+              }
+            },
+            {
+              "event": "input_completed",
+              "at": "2026-11-30T07:54:18.520877+00:00",
+              "session_id": "session-24d1f3ac4e52422a",
+              "action_id": "action-dee39249cd264dc7",
+              "action_status": "succeeded"
+            },
+            {
+              "event": "action_finished",
+              "at": "2026-11-30T07:54:19.388452+00:00",
+              "session_id": "session-24d1f3ac4e52422a",
+              "action_id": "action-dee39249cd264dc7",
+              "action": "tap",
+              "parameters": {
+                "x": 494,
+                "y": 127
+              },
+              "before_observation_id": "observation-c6ef35535c104b8e",
+              "observation_id": "observation-853d806e9ff64384",
+              "action_status": "succeeded",
+              "verification_status": "unverified",
+              "started_at": "2026-11-30T07:54:18.485913+00:00",
+              "failure_key": "[\"tap\", {\"x\": 494, \"y\": 127}, \"task\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 494,
+                "y": 127
+              },
+              "waited_ms": 500,
+              "condition": "task",
+              "cumulative_seconds": 4,
+              "screenshot_path": "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-853d806e9ff64384.jpg",
+              "captured_at": "2026-11-30T07:54:19.342624+00:00",
+              "device_id": "127.0.0.1:5555",
+              "package_name": "com.photonfox.g001",
+              "game_version": "2.89.0",
+              "width": 640,
+              "height": 380,
+              "rotation": 1,
+              "screenshot_width": 640,
+              "screenshot_height": 380,
+              "screenshot_format": "jpeg",
+              "screenshot_quality": 90,
+              "screenshot_to_native": {
+                "scale_x": 1,
+                "scale_y": 1
+              },
+              "orientation": "landscape",
+              "coordinates": {
+                "space": "native_screenshot_pixels",
+                "scale_x": 1,
+                "scale_y": 1,
+                "offset_x": 0,
+                "offset_y": 0,
+                "calibration": "unverified"
+              },
+              "ui_tree": null,
+              "auxiliary_error": null,
+              "command_status": "completed",
+              "finished_at": "2026-11-30T07:54:19.388005+00:00",
+              "duration_ms": 900.6
+            },
+            {
+              "event": "verification",
+              "at": "2026-11-30T07:54:25.775523+00:00",
+              "session_id": "session-24d1f3ac4e52422a",
+              "action_id": "action-dee39249cd264dc7",
+              "result": "success",
+              "reason": "镜头移动",
+              "observation_id": "observation-853d806e9ff64384",
+              "evidence": [
+                "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-853d806e9ff64384.jpg"
+              ]
+            }
+          ]
+        }
+      ],
+      "state": {
+        "schema_version": 1,
+        "root": ".",
+        "game_id": "dream-magic-house",
+        "session_id": "session-24d1f3ac4e52422a",
+        "device_id": "127.0.0.1:5555",
+        "package_name": "com.photonfox.g001",
+        "game_version": "2.89.0",
+        "status": "ended",
+        "started_at": "2026-11-30T07:33:18.049789+00:00",
+        "started_epoch": 1796023998.049789,
+        "deadline_epoch": 1796025798.049789,
+        "limits": {
+          "segment_timeout_seconds": 1800,
+          "wait_threshold_seconds": 60,
+          "same_action_failure_threshold": 3,
+          "command_timeout_seconds": 15,
+          "max_input_duration_ms": 5000
+        },
+        "deadline_at": "2026-11-30T08:03:18.049789+00:00",
+        "previous_session_id": "session-8681ceaa17e54a02",
+        "observation_id": "observation-13ab737efb9d4e28",
+        "state_estimate": {
+          "current_screen": "红花气泡6能量",
+          "condition_key": "flower",
+          "observation_id": "observation-13ab737efb9d4e28",
+          "observed_at": "2026-11-30T07:54:26.557266+00:00",
+          "evidence": [
+            "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-13ab737efb9d4e28.jpg"
+          ],
+          "uncertainties": []
+        },
+        "active_task": {
+          "description": "矮人树都主线推进至30%",
+          "completion_criteria": "主线进度页面显示至少30%",
+          "completed_steps": [
+            "树都大门完成并领取，进度2%",
+            "大扫除扫帚3/3、落叶3/3并领取，进度4%",
+            "花蜜红花1/2，已定位下一株红花"
+          ],
+          "result": null,
+          "evidence": [
+            "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-3f12bdaa8ca74a23.jpg",
+            "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-13ab737efb9d4e28.jpg"
+          ]
+        },
+        "blocked_reason": {
+          "kind": "connection",
+          "details": "设备127.0.0.1:5555离线；两次通过gamectl connect恢复仍报告device offline。另一设备标识在线，但尚未确认是同一游戏实例，未切换。恢复原设备连接后观察并继续红花采集。",
+          "evidence": [
+            "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-13ab737efb9d4e28.jpg"
+          ],
+          "no_feasible_tasks": true
+        },
+        "pending_action_id": null,
+        "unresolved_actions": [],
+        "wait_totals": {
+          "adventure-map-courtyard": 0.5,
+          "courtyard": 0.5,
+          "main": 5,
+          "task": 4,
+          "gate": 1,
+          "story": 2,
+          "ranking": 1,
+          "map": 1.5,
+          "flower": 4,
+          "screen-response": 1,
+          "broom": 10.5,
+          "leaves": 5
+        },
+        "failure_streak": {},
+        "knowledge_used": [
+          "knowledge/global-task-guidance-rules.json",
+          "knowledge/global-story-skip-rules.json"
+        ],
+        "human_adaptation": [],
+        "recovery_required": false,
+        "controller_actor": "main",
+        "updated_at": "2026-11-30T07:55:07.498148+00:00",
+        "ended_at": "2026-11-30T07:55:07.497774+00:00"
+      }
+    },
+    {
+      "id": "session-8681ceaa17e54a02",
+      "startedAt": "2026-11-06T06:42:41.505135+00:00",
+      "updatedAt": "2026-11-06T07:02:58.241983+00:00",
+      "deadlineAt": "2026-11-06T07:12:41.505135+00:00",
+      "status": "stopped",
+      "task": {
+        "description": "鬼怪監獄冒险地图主线全部完成并领取",
+        "completion_criteria": "游戏显示主线进度100%，全部主线任务奖励已领取",
+        "completed_steps": [
+          "历史主线5%；本轮为赠礼求情采集鲜花至2/4、鲜果至4/4",
+          "美味花糖红花2/2，已找到熬煮锅但未确认制作花糖",
+          "游戏提示活动已经结束，鬼怪监狱已经被封印；用户明确要求停止"
+        ],
+        "result": null,
+        "evidence": [
+          "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-b9b628adfcfd4a38.jpg",
+          "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-c141a46233d344a1.jpg",
+          "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-af1a12b5d1064cf7.jpg"
+        ]
+      },
+      "screen": "提示活动已经结束，鬼怪监狱已经被封印",
+      "device": "127.0.0.1:5555",
+      "pendingActionId": "action-df450a7b7f544227",
+      "blockedReason": {
+        "kind": "user_stop"
+      },
+      "counts": {
+        "actions": 53,
+        "verified": 42,
+        "failed": 11,
+        "pending": 0
+      },
+      "steps": [
+        {
+          "id": "action-75b74d1376894955",
+          "index": 50,
+          "title": null,
+          "kind": "tap",
+          "label": "点击",
+          "startedAt": "2026-11-06T07:01:31.242295+00:00",
+          "durationMs": 819.439,
+          "actionStatus": "succeeded",
+          "verificationStatus": "failure",
+          "reason": "单击配方未启动制作",
+          "beforeScreen": "熬煮锅显示红花2/2、花蜜5秒",
+          "afterScreen": "点击花蜜图标后队列仍为空",
+          "beforeImage": "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-610288bcee2e496d.jpg",
+          "afterImage": "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-f6dbf7de60ee4325.jpg",
+          "parameters": {
+            "x": 518,
+            "y": 188
+          },
+          "coordinateSpace": "screenshot",
+          "raw": {
+            "session_id": "session-8681ceaa17e54a02",
+            "action_id": "action-75b74d1376894955",
+            "action": "tap",
+            "parameters": {
+              "x": 518,
+              "y": 188
+            },
+            "before_observation_id": "observation-610288bcee2e496d",
+            "observation_id": "observation-f6dbf7de60ee4325",
+            "action_status": "succeeded",
+            "verification_status": "failure",
+            "started_at": "2026-11-06T07:01:31.242295+00:00",
+            "failure_key": "[\"tap\", {\"x\": 518, \"y\": 188}, \"candy-craft\"]",
+            "error": null,
+            "input_coordinate_space": "screenshot",
+            "input_parameters": {
+              "x": 518,
+              "y": 188
+            },
+            "waited_ms": 500,
+            "condition": "candy-craft",
+            "cumulative_seconds": 0.5,
+            "screenshot_path": "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-f6dbf7de60ee4325.jpg",
+            "captured_at": "2026-11-06T07:01:32.040855+00:00",
+            "device_id": "127.0.0.1:5555",
+            "package_name": "com.photonfox.g001",
+            "game_version": "2.89.0",
+            "width": 640,
+            "height": 380,
+            "rotation": 1,
+            "screenshot_width": 640,
+            "screenshot_height": 380,
+            "screenshot_format": "jpeg",
+            "screenshot_quality": 90,
+            "screenshot_to_native": {
+              "scale_x": 1,
+              "scale_y": 1
+            },
+            "orientation": "landscape",
+            "coordinates": {
+              "space": "native_screenshot_pixels",
+              "scale_x": 1,
+              "scale_y": 1,
+              "offset_x": 0,
+              "offset_y": 0,
+              "calibration": "unverified"
+            },
+            "ui_tree": null,
+            "auxiliary_error": null,
+            "command_status": "completed",
+            "finished_at": "2026-11-06T07:01:32.063167+00:00",
+            "duration_ms": 819.439,
+            "verification": {
+              "action_id": "action-75b74d1376894955",
+              "result": "failure",
+              "reason": "单击配方未启动制作",
+              "observation_id": "observation-f6dbf7de60ee4325",
+              "at": "2026-11-06T07:01:52.928817+00:00",
+              "evidence": [
+                "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-f6dbf7de60ee4325.jpg"
+              ]
+            }
+          },
+          "annotation": {
+            "annotation_id": "annotation-a5084f165a904257",
+            "at": "2026-11-06T07:01:52.929779+00:00",
+            "observation_id": "observation-f6dbf7de60ee4325",
+            "screenshot_path": "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-f6dbf7de60ee4325.jpg",
+            "image_viewed": true,
+            "state": {
+              "current_screen": "点击花蜜图标后队列仍为空"
+            },
+            "condition_key": "candy-craft",
+            "verification": {
+              "action_id": "action-75b74d1376894955",
+              "result": "failure",
+              "reason": "单击配方未启动制作"
+            }
+          },
+          "events": [
+            {
+              "event": "action_started",
+              "at": "2026-11-06T07:01:31.242317+00:00",
+              "session_id": "session-8681ceaa17e54a02",
+              "action_id": "action-75b74d1376894955",
+              "action": "tap",
+              "parameters": {
+                "x": 518,
+                "y": 188
+              },
+              "before_observation_id": "observation-610288bcee2e496d",
+              "observation_id": null,
+              "action_status": "not_started",
+              "verification_status": "unverified",
+              "started_at": "2026-11-06T07:01:31.242295+00:00",
+              "failure_key": "[\"tap\", {\"x\": 518, \"y\": 188}, \"candy-craft\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 518,
+                "y": 188
+              }
+            },
+            {
+              "event": "input_completed",
+              "at": "2026-11-06T07:01:31.273832+00:00",
+              "session_id": "session-8681ceaa17e54a02",
+              "action_id": "action-75b74d1376894955",
+              "action_status": "succeeded"
+            },
+            {
+              "event": "action_finished",
+              "at": "2026-11-06T07:01:32.063506+00:00",
+              "session_id": "session-8681ceaa17e54a02",
+              "action_id": "action-75b74d1376894955",
+              "action": "tap",
+              "parameters": {
+                "x": 518,
+                "y": 188
+              },
+              "before_observation_id": "observation-610288bcee2e496d",
+              "observation_id": "observation-f6dbf7de60ee4325",
+              "action_status": "succeeded",
+              "verification_status": "unverified",
+              "started_at": "2026-11-06T07:01:31.242295+00:00",
+              "failure_key": "[\"tap\", {\"x\": 518, \"y\": 188}, \"candy-craft\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 518,
+                "y": 188
+              },
+              "waited_ms": 500,
+              "condition": "candy-craft",
+              "cumulative_seconds": 0.5,
+              "screenshot_path": "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-f6dbf7de60ee4325.jpg",
+              "captured_at": "2026-11-06T07:01:32.040855+00:00",
+              "device_id": "127.0.0.1:5555",
+              "package_name": "com.photonfox.g001",
+              "game_version": "2.89.0",
+              "width": 640,
+              "height": 380,
+              "rotation": 1,
+              "screenshot_width": 640,
+              "screenshot_height": 380,
+              "screenshot_format": "jpeg",
+              "screenshot_quality": 90,
+              "screenshot_to_native": {
+                "scale_x": 1,
+                "scale_y": 1
+              },
+              "orientation": "landscape",
+              "coordinates": {
+                "space": "native_screenshot_pixels",
+                "scale_x": 1,
+                "scale_y": 1,
+                "offset_x": 0,
+                "offset_y": 0,
+                "calibration": "unverified"
+              },
+              "ui_tree": null,
+              "auxiliary_error": null,
+              "command_status": "completed",
+              "finished_at": "2026-11-06T07:01:32.063167+00:00",
+              "duration_ms": 819.439
+            },
+            {
+              "event": "verification",
+              "at": "2026-11-06T07:01:52.928817+00:00",
+              "session_id": "session-8681ceaa17e54a02",
+              "action_id": "action-75b74d1376894955",
+              "result": "failure",
+              "reason": "单击配方未启动制作",
+              "observation_id": "observation-f6dbf7de60ee4325",
+              "evidence": [
+                "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-f6dbf7de60ee4325.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "action-a5ccba5935b04f59",
+          "index": 51,
+          "title": null,
+          "kind": "swipe",
+          "label": "滑动",
+          "startedAt": "2026-11-06T07:01:53.018038+00:00",
+          "durationMs": 1509.762,
+          "actionStatus": "succeeded",
+          "verificationStatus": "failure",
+          "reason": "滑动切换配方而非加入队列",
+          "beforeScreen": "点击花蜜图标后队列仍为空",
+          "afterScreen": "配方切换到积分，花蜜图标在上方，制作队列仍空",
+          "beforeImage": "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-f6dbf7de60ee4325.jpg",
+          "afterImage": "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-bc3e5054fb2a4335.jpg",
+          "parameters": {
+            "from_x": 517,
+            "from_y": 187,
+            "to_x": 275,
+            "to_y": 35,
+            "duration_ms": 700
+          },
+          "coordinateSpace": "screenshot",
+          "raw": {
+            "session_id": "session-8681ceaa17e54a02",
+            "action_id": "action-a5ccba5935b04f59",
+            "action": "swipe",
+            "parameters": {
+              "from_x": 517,
+              "from_y": 187,
+              "to_x": 275,
+              "to_y": 35,
+              "duration_ms": 700
+            },
+            "before_observation_id": "observation-f6dbf7de60ee4325",
+            "observation_id": "observation-bc3e5054fb2a4335",
+            "action_status": "succeeded",
+            "verification_status": "failure",
+            "started_at": "2026-11-06T07:01:53.018038+00:00",
+            "failure_key": "[\"swipe\", {\"duration_ms\": 700, \"from_x\": 517, \"from_y\": 187, \"to_x\": 275, \"to_y\": 35}, \"candy-craft\"]",
+            "error": null,
+            "input_coordinate_space": "screenshot",
+            "input_parameters": {
+              "from_x": 517,
+              "from_y": 187,
+              "to_x": 275,
+              "to_y": 35,
+              "duration_ms": 700
+            },
+            "waited_ms": 500,
+            "condition": "candy-craft",
+            "cumulative_seconds": 1,
+            "screenshot_path": "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-bc3e5054fb2a4335.jpg",
+            "captured_at": "2026-11-06T07:01:54.508467+00:00",
+            "device_id": "127.0.0.1:5555",
+            "package_name": "com.photonfox.g001",
+            "game_version": "2.89.0",
+            "width": 640,
+            "height": 380,
+            "rotation": 1,
+            "screenshot_width": 640,
+            "screenshot_height": 380,
+            "screenshot_format": "jpeg",
+            "screenshot_quality": 90,
+            "screenshot_to_native": {
+              "scale_x": 1,
+              "scale_y": 1
+            },
+            "orientation": "landscape",
+            "coordinates": {
+              "space": "native_screenshot_pixels",
+              "scale_x": 1,
+              "scale_y": 1,
+              "offset_x": 0,
+              "offset_y": 0,
+              "calibration": "unverified"
+            },
+            "ui_tree": null,
+            "auxiliary_error": null,
+            "command_status": "completed",
+            "finished_at": "2026-11-06T07:01:54.531005+00:00",
+            "duration_ms": 1509.762,
+            "verification": {
+              "action_id": "action-a5ccba5935b04f59",
+              "result": "failure",
+              "reason": "滑动切换配方而非加入队列",
+              "observation_id": "observation-bc3e5054fb2a4335",
+              "at": "2026-11-06T07:02:11.225627+00:00",
+              "evidence": [
+                "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-bc3e5054fb2a4335.jpg"
+              ]
+            }
+          },
+          "annotation": {
+            "annotation_id": "annotation-9709f23cb4c24cdd",
+            "at": "2026-11-06T07:02:11.226477+00:00",
+            "observation_id": "observation-bc3e5054fb2a4335",
+            "screenshot_path": "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-bc3e5054fb2a4335.jpg",
+            "image_viewed": true,
+            "state": {
+              "current_screen": "配方切换到积分，花蜜图标在上方，制作队列仍空"
+            },
+            "condition_key": "candy-craft",
+            "verification": {
+              "action_id": "action-a5ccba5935b04f59",
+              "result": "failure",
+              "reason": "滑动切换配方而非加入队列"
+            }
+          },
+          "events": [
+            {
+              "event": "action_started",
+              "at": "2026-11-06T07:01:53.018150+00:00",
+              "session_id": "session-8681ceaa17e54a02",
+              "action_id": "action-a5ccba5935b04f59",
+              "action": "swipe",
+              "parameters": {
+                "from_x": 517,
+                "from_y": 187,
+                "to_x": 275,
+                "to_y": 35,
+                "duration_ms": 700
+              },
+              "before_observation_id": "observation-f6dbf7de60ee4325",
+              "observation_id": null,
+              "action_status": "not_started",
+              "verification_status": "unverified",
+              "started_at": "2026-11-06T07:01:53.018038+00:00",
+              "failure_key": "[\"swipe\", {\"duration_ms\": 700, \"from_x\": 517, \"from_y\": 187, \"to_x\": 275, \"to_y\": 35}, \"candy-craft\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "from_x": 517,
+                "from_y": 187,
+                "to_x": 275,
+                "to_y": 35,
+                "duration_ms": 700
+              }
+            },
+            {
+              "event": "input_completed",
+              "at": "2026-11-06T07:01:53.754843+00:00",
+              "session_id": "session-8681ceaa17e54a02",
+              "action_id": "action-a5ccba5935b04f59",
+              "action_status": "succeeded"
+            },
+            {
+              "event": "action_finished",
+              "at": "2026-11-06T07:01:54.531363+00:00",
+              "session_id": "session-8681ceaa17e54a02",
+              "action_id": "action-a5ccba5935b04f59",
+              "action": "swipe",
+              "parameters": {
+                "from_x": 517,
+                "from_y": 187,
+                "to_x": 275,
+                "to_y": 35,
+                "duration_ms": 700
+              },
+              "before_observation_id": "observation-f6dbf7de60ee4325",
+              "observation_id": "observation-bc3e5054fb2a4335",
+              "action_status": "succeeded",
+              "verification_status": "unverified",
+              "started_at": "2026-11-06T07:01:53.018038+00:00",
+              "failure_key": "[\"swipe\", {\"duration_ms\": 700, \"from_x\": 517, \"from_y\": 187, \"to_x\": 275, \"to_y\": 35}, \"candy-craft\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "from_x": 517,
+                "from_y": 187,
+                "to_x": 275,
+                "to_y": 35,
+                "duration_ms": 700
+              },
+              "waited_ms": 500,
+              "condition": "candy-craft",
+              "cumulative_seconds": 1,
+              "screenshot_path": "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-bc3e5054fb2a4335.jpg",
+              "captured_at": "2026-11-06T07:01:54.508467+00:00",
+              "device_id": "127.0.0.1:5555",
+              "package_name": "com.photonfox.g001",
+              "game_version": "2.89.0",
+              "width": 640,
+              "height": 380,
+              "rotation": 1,
+              "screenshot_width": 640,
+              "screenshot_height": 380,
+              "screenshot_format": "jpeg",
+              "screenshot_quality": 90,
+              "screenshot_to_native": {
+                "scale_x": 1,
+                "scale_y": 1
+              },
+              "orientation": "landscape",
+              "coordinates": {
+                "space": "native_screenshot_pixels",
+                "scale_x": 1,
+                "scale_y": 1,
+                "offset_x": 0,
+                "offset_y": 0,
+                "calibration": "unverified"
+              },
+              "ui_tree": null,
+              "auxiliary_error": null,
+              "command_status": "completed",
+              "finished_at": "2026-11-06T07:01:54.531005+00:00",
+              "duration_ms": 1509.762
+            },
+            {
+              "event": "verification",
+              "at": "2026-11-06T07:02:11.225627+00:00",
+              "session_id": "session-8681ceaa17e54a02",
+              "action_id": "action-a5ccba5935b04f59",
+              "result": "failure",
+              "reason": "滑动切换配方而非加入队列",
+              "observation_id": "observation-bc3e5054fb2a4335",
+              "evidence": [
+                "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-bc3e5054fb2a4335.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "action-e3888409eaa1485c",
+          "index": 52,
+          "title": null,
+          "kind": "tap",
+          "label": "点击",
+          "startedAt": "2026-11-06T07:02:11.286940+00:00",
+          "durationMs": 791.384,
+          "actionStatus": "succeeded",
+          "verificationStatus": "failure",
+          "reason": "未切回配方，游戏显示活动结束及地图封印提示",
+          "beforeScreen": "配方切换到积分，花蜜图标在上方，制作队列仍空",
+          "afterScreen": "提示：活动已经结束，鬼怪监狱已经被封印",
+          "beforeImage": "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-bc3e5054fb2a4335.jpg",
+          "afterImage": "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-af1a12b5d1064cf7.jpg",
+          "parameters": {
+            "x": 503,
+            "y": 120
+          },
+          "coordinateSpace": "screenshot",
+          "raw": {
+            "session_id": "session-8681ceaa17e54a02",
+            "action_id": "action-e3888409eaa1485c",
+            "action": "tap",
+            "parameters": {
+              "x": 503,
+              "y": 120
+            },
+            "before_observation_id": "observation-bc3e5054fb2a4335",
+            "observation_id": "observation-af1a12b5d1064cf7",
+            "action_status": "succeeded",
+            "verification_status": "failure",
+            "started_at": "2026-11-06T07:02:11.286940+00:00",
+            "failure_key": "[\"tap\", {\"x\": 503, \"y\": 120}, \"candy-craft\"]",
+            "error": null,
+            "input_coordinate_space": "screenshot",
+            "input_parameters": {
+              "x": 503,
+              "y": 120
+            },
+            "waited_ms": 500,
+            "condition": "candy-craft",
+            "cumulative_seconds": 1.5,
+            "screenshot_path": "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-af1a12b5d1064cf7.jpg",
+            "captured_at": "2026-11-06T07:02:12.058184+00:00",
+            "device_id": "127.0.0.1:5555",
+            "package_name": "com.photonfox.g001",
+            "game_version": "2.89.0",
+            "width": 640,
+            "height": 380,
+            "rotation": 1,
+            "screenshot_width": 640,
+            "screenshot_height": 380,
+            "screenshot_format": "jpeg",
+            "screenshot_quality": 90,
+            "screenshot_to_native": {
+              "scale_x": 1,
+              "scale_y": 1
+            },
+            "orientation": "landscape",
+            "coordinates": {
+              "space": "native_screenshot_pixels",
+              "scale_x": 1,
+              "scale_y": 1,
+              "offset_x": 0,
+              "offset_y": 0,
+              "calibration": "unverified"
+            },
+            "ui_tree": null,
+            "auxiliary_error": null,
+            "command_status": "completed",
+            "finished_at": "2026-11-06T07:02:12.080812+00:00",
+            "duration_ms": 791.384,
+            "verification": {
+              "action_id": "action-e3888409eaa1485c",
+              "result": "failure",
+              "reason": "未切回配方，游戏显示活动结束及地图封印提示",
+              "observation_id": "observation-af1a12b5d1064cf7",
+              "at": "2026-11-06T07:02:33.611073+00:00",
+              "evidence": [
+                "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-af1a12b5d1064cf7.jpg"
+              ]
+            }
+          },
+          "annotation": {
+            "annotation_id": "annotation-379e27e9df3a407a",
+            "at": "2026-11-06T07:02:33.612576+00:00",
+            "observation_id": "observation-af1a12b5d1064cf7",
+            "screenshot_path": "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-af1a12b5d1064cf7.jpg",
+            "image_viewed": true,
+            "state": {
+              "current_screen": "提示：活动已经结束，鬼怪监狱已经被封印"
+            },
+            "condition_key": "activity-ended",
+            "verification": {
+              "action_id": "action-e3888409eaa1485c",
+              "result": "failure",
+              "reason": "未切回配方，游戏显示活动结束及地图封印提示"
+            }
+          },
+          "events": [
+            {
+              "event": "action_started",
+              "at": "2026-11-06T07:02:11.286985+00:00",
+              "session_id": "session-8681ceaa17e54a02",
+              "action_id": "action-e3888409eaa1485c",
+              "action": "tap",
+              "parameters": {
+                "x": 503,
+                "y": 120
+              },
+              "before_observation_id": "observation-bc3e5054fb2a4335",
+              "observation_id": null,
+              "action_status": "not_started",
+              "verification_status": "unverified",
+              "started_at": "2026-11-06T07:02:11.286940+00:00",
+              "failure_key": "[\"tap\", {\"x\": 503, \"y\": 120}, \"candy-craft\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 503,
+                "y": 120
+              }
+            },
+            {
+              "event": "input_completed",
+              "at": "2026-11-06T07:02:11.314265+00:00",
+              "session_id": "session-8681ceaa17e54a02",
+              "action_id": "action-e3888409eaa1485c",
+              "action_status": "succeeded"
+            },
+            {
+              "event": "action_finished",
+              "at": "2026-11-06T07:02:12.081142+00:00",
+              "session_id": "session-8681ceaa17e54a02",
+              "action_id": "action-e3888409eaa1485c",
+              "action": "tap",
+              "parameters": {
+                "x": 503,
+                "y": 120
+              },
+              "before_observation_id": "observation-bc3e5054fb2a4335",
+              "observation_id": "observation-af1a12b5d1064cf7",
+              "action_status": "succeeded",
+              "verification_status": "unverified",
+              "started_at": "2026-11-06T07:02:11.286940+00:00",
+              "failure_key": "[\"tap\", {\"x\": 503, \"y\": 120}, \"candy-craft\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 503,
+                "y": 120
+              },
+              "waited_ms": 500,
+              "condition": "candy-craft",
+              "cumulative_seconds": 1.5,
+              "screenshot_path": "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-af1a12b5d1064cf7.jpg",
+              "captured_at": "2026-11-06T07:02:12.058184+00:00",
+              "device_id": "127.0.0.1:5555",
+              "package_name": "com.photonfox.g001",
+              "game_version": "2.89.0",
+              "width": 640,
+              "height": 380,
+              "rotation": 1,
+              "screenshot_width": 640,
+              "screenshot_height": 380,
+              "screenshot_format": "jpeg",
+              "screenshot_quality": 90,
+              "screenshot_to_native": {
+                "scale_x": 1,
+                "scale_y": 1
+              },
+              "orientation": "landscape",
+              "coordinates": {
+                "space": "native_screenshot_pixels",
+                "scale_x": 1,
+                "scale_y": 1,
+                "offset_x": 0,
+                "offset_y": 0,
+                "calibration": "unverified"
+              },
+              "ui_tree": null,
+              "auxiliary_error": null,
+              "command_status": "completed",
+              "finished_at": "2026-11-06T07:02:12.080812+00:00",
+              "duration_ms": 791.384
+            },
+            {
+              "event": "verification",
+              "at": "2026-11-06T07:02:33.611073+00:00",
+              "session_id": "session-8681ceaa17e54a02",
+              "action_id": "action-e3888409eaa1485c",
+              "result": "failure",
+              "reason": "未切回配方，游戏显示活动结束及地图封印提示",
+              "observation_id": "observation-af1a12b5d1064cf7",
+              "evidence": [
+                "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-af1a12b5d1064cf7.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "action-df450a7b7f544227",
+          "index": 53,
+          "title": null,
+          "kind": "tap",
+          "label": "点击",
+          "startedAt": "2026-11-06T07:02:33.695285+00:00",
+          "durationMs": 796.716,
+          "actionStatus": "succeeded",
+          "verificationStatus": "failure",
+          "reason": "上一会话点击「好的」后500ms截图对话框仍在，未关闭",
+          "beforeScreen": "提示：活动已经结束，鬼怪监狱已经被封印",
+          "afterScreen": "提示活动已经结束，鬼怪监狱已经被封印",
+          "beforeImage": "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-af1a12b5d1064cf7.jpg",
+          "afterImage": "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-796a85e81df14a37.jpg",
+          "parameters": {
+            "x": 319,
+            "y": 258
+          },
+          "coordinateSpace": "screenshot",
+          "raw": {
+            "session_id": "session-8681ceaa17e54a02",
+            "action_id": "action-df450a7b7f544227",
+            "action": "tap",
+            "parameters": {
+              "x": 319,
+              "y": 258
+            },
+            "before_observation_id": "observation-af1a12b5d1064cf7",
+            "observation_id": "observation-796a85e81df14a37",
+            "action_status": "succeeded",
+            "verification_status": "failure",
+            "started_at": "2026-11-06T07:02:33.695285+00:00",
+            "failure_key": "[\"tap\", {\"x\": 319, \"y\": 258}, \"activity-ended\"]",
+            "error": null,
+            "input_coordinate_space": "screenshot",
+            "input_parameters": {
+              "x": 319,
+              "y": 258
+            },
+            "waited_ms": 500,
+            "condition": "activity-ended",
+            "cumulative_seconds": 0.5,
+            "screenshot_path": "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-796a85e81df14a37.jpg",
+            "captured_at": "2026-11-06T07:02:34.472559+00:00",
+            "device_id": "127.0.0.1:5555",
+            "package_name": "com.photonfox.g001",
+            "game_version": "2.89.0",
+            "width": 640,
+            "height": 380,
+            "rotation": 1,
+            "screenshot_width": 640,
+            "screenshot_height": 380,
+            "screenshot_format": "jpeg",
+            "screenshot_quality": 90,
+            "screenshot_to_native": {
+              "scale_x": 1,
+              "scale_y": 1
+            },
+            "orientation": "landscape",
+            "coordinates": {
+              "space": "native_screenshot_pixels",
+              "scale_x": 1,
+              "scale_y": 1,
+              "offset_x": 0,
+              "offset_y": 0,
+              "calibration": "unverified"
+            },
+            "ui_tree": null,
+            "auxiliary_error": null,
+            "command_status": "completed",
+            "finished_at": "2026-11-06T07:02:34.493721+00:00",
+            "duration_ms": 796.716,
+            "verification": {
+              "action_id": "action-df450a7b7f544227",
+              "result": "failure",
+              "reason": "上一会话点击「好的」后500ms截图对话框仍在，未关闭",
+              "evidence": [
+                "games/dream-magic-house/traces/session-24d1f3ac4e52422a/observation-1b0f36c1f0c94652.jpg"
+              ],
+              "observation_id": "observation-1b0f36c1f0c94652",
+              "at": "2026-11-30T07:37:52.781601+00:00"
+            }
+          },
+          "annotation": {
+            "annotation_id": "annotation-78a588c0b7e94c7f",
+            "at": "2026-11-06T07:02:57.972321+00:00",
+            "observation_id": "observation-796a85e81df14a37",
+            "screenshot_path": "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-796a85e81df14a37.jpg",
+            "image_viewed": true,
+            "state": {
+              "current_screen": "提示活动已经结束，鬼怪监狱已经被封印"
+            },
+            "condition_key": "activity-ended",
+            "verification": {
+              "action_id": "action-df450a7b7f544227",
+              "result": "unknown",
+              "reason": "点击确认后提示仍在，未能确认退出结果；用户要求立即停止，不再设备输入"
+            }
+          },
+          "events": [
+            {
+              "event": "action_started",
+              "at": "2026-11-06T07:02:33.695318+00:00",
+              "session_id": "session-8681ceaa17e54a02",
+              "action_id": "action-df450a7b7f544227",
+              "action": "tap",
+              "parameters": {
+                "x": 319,
+                "y": 258
+              },
+              "before_observation_id": "observation-af1a12b5d1064cf7",
+              "observation_id": null,
+              "action_status": "not_started",
+              "verification_status": "unverified",
+              "started_at": "2026-11-06T07:02:33.695285+00:00",
+              "failure_key": "[\"tap\", {\"x\": 319, \"y\": 258}, \"activity-ended\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 319,
+                "y": 258
+              }
+            },
+            {
+              "event": "input_completed",
+              "at": "2026-11-06T07:02:33.728488+00:00",
+              "session_id": "session-8681ceaa17e54a02",
+              "action_id": "action-df450a7b7f544227",
+              "action_status": "succeeded"
+            },
+            {
+              "event": "action_finished",
+              "at": "2026-11-06T07:02:34.493977+00:00",
+              "session_id": "session-8681ceaa17e54a02",
+              "action_id": "action-df450a7b7f544227",
+              "action": "tap",
+              "parameters": {
+                "x": 319,
+                "y": 258
+              },
+              "before_observation_id": "observation-af1a12b5d1064cf7",
+              "observation_id": "observation-796a85e81df14a37",
+              "action_status": "succeeded",
+              "verification_status": "unverified",
+              "started_at": "2026-11-06T07:02:33.695285+00:00",
+              "failure_key": "[\"tap\", {\"x\": 319, \"y\": 258}, \"activity-ended\"]",
+              "error": null,
+              "input_coordinate_space": "screenshot",
+              "input_parameters": {
+                "x": 319,
+                "y": 258
+              },
+              "waited_ms": 500,
+              "condition": "activity-ended",
+              "cumulative_seconds": 0.5,
+              "screenshot_path": "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-796a85e81df14a37.jpg",
+              "captured_at": "2026-11-06T07:02:34.472559+00:00",
+              "device_id": "127.0.0.1:5555",
+              "package_name": "com.photonfox.g001",
+              "game_version": "2.89.0",
+              "width": 640,
+              "height": 380,
+              "rotation": 1,
+              "screenshot_width": 640,
+              "screenshot_height": 380,
+              "screenshot_format": "jpeg",
+              "screenshot_quality": 90,
+              "screenshot_to_native": {
+                "scale_x": 1,
+                "scale_y": 1
+              },
+              "orientation": "landscape",
+              "coordinates": {
+                "space": "native_screenshot_pixels",
+                "scale_x": 1,
+                "scale_y": 1,
+                "offset_x": 0,
+                "offset_y": 0,
+                "calibration": "unverified"
+              },
+              "ui_tree": null,
+              "auxiliary_error": null,
+              "command_status": "completed",
+              "finished_at": "2026-11-06T07:02:34.493721+00:00",
+              "duration_ms": 796.716
+            },
+            {
+              "event": "verification",
+              "at": "2026-11-06T07:02:57.971287+00:00",
+              "session_id": "session-8681ceaa17e54a02",
+              "action_id": "action-df450a7b7f544227",
+              "result": "unknown",
+              "reason": "点击确认后提示仍在，未能确认退出结果；用户要求立即停止，不再设备输入",
+              "observation_id": "observation-796a85e81df14a37",
+              "evidence": [
+                "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-796a85e81df14a37.jpg"
+              ]
+            }
+          ]
+        }
+      ],
+      "state": {
+        "schema_version": 1,
+        "root": ".",
+        "game_id": "dream-magic-house",
+        "session_id": "session-8681ceaa17e54a02",
+        "device_id": "127.0.0.1:5555",
+        "package_name": "com.photonfox.g001",
+        "game_version": "2.89.0",
+        "status": "stopped",
+        "started_at": "2026-11-06T06:42:41.505135+00:00",
+        "started_epoch": 1793947361.505135,
+        "deadline_epoch": 1793949161.505135,
+        "limits": {
+          "segment_timeout_seconds": 1800,
+          "wait_threshold_seconds": 60,
+          "same_action_failure_threshold": 3,
+          "command_timeout_seconds": 15,
+          "max_input_duration_ms": 5000
+        },
+        "deadline_at": "2026-11-06T07:12:41.505135+00:00",
+        "previous_session_id": "session-c4f53d941fa5441c",
+        "observation_id": "observation-796a85e81df14a37",
+        "state_estimate": {
+          "current_screen": "提示活动已经结束，鬼怪监狱已经被封印",
+          "condition_key": "activity-ended",
+          "observation_id": "observation-796a85e81df14a37",
+          "observed_at": "2026-11-06T07:02:34.472559+00:00",
+          "evidence": [
+            "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-796a85e81df14a37.jpg"
+          ],
+          "uncertainties": []
+        },
+        "active_task": {
+          "description": "鬼怪監獄冒险地图主线全部完成并领取",
+          "completion_criteria": "游戏显示主线进度100%，全部主线任务奖励已领取",
+          "completed_steps": [
+            "历史主线5%；本轮为赠礼求情采集鲜花至2/4、鲜果至4/4",
+            "美味花糖红花2/2，已找到熬煮锅但未确认制作花糖",
+            "游戏提示活动已经结束，鬼怪监狱已经被封印；用户明确要求停止"
+          ],
+          "result": null,
+          "evidence": [
+            "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-b9b628adfcfd4a38.jpg",
+            "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-c141a46233d344a1.jpg",
+            "games/dream-magic-house/traces/session-8681ceaa17e54a02/observation-af1a12b5d1064cf7.jpg"
+          ]
+        },
+        "blocked_reason": {
+          "kind": "user_stop"
+        },
+        "pending_action_id": "action-df450a7b7f544227",
+        "unresolved_actions": [],
+        "wait_totals": {
+          "adventure-courtyard": 0.5,
+          "main-progress": 3.5,
+          "task-122804": 2.5,
+          "flower-goto": 6.5,
+          "flower-gate": 3,
+          "flower-area": 1,
+          "flower-harvest": 3,
+          "fruit-harvest": 3,
+          "promo-popup": 1,
+          "basket-goto": 1,
+          "basket-workshop": 0.5,
+          "flower-edge": 1,
+          "task-122886": 1,
+          "red-flower-goto": 0.5,
+          "red-flower": 1.5,
+          "candy-goto": 1.5,
+          "candy-gate": 1.5,
+          "candy-craft": 1.5,
+          "activity-ended": 0.5
+        },
+        "failure_streak": {
+          "[\"tap\", {\"x\": 503, \"y\": 120}, \"candy-craft\"]": 1
+        },
+        "knowledge_used": [
+          "knowledge/ui-adventure-map-garden-bloom-harvest.json",
+          "knowledge/global-task-guidance-rules.json",
+          "knowledge/ui-adventure-map-main-task-cycle.json"
+        ],
+        "human_adaptation": [],
+        "recovery_required": false,
+        "controller_actor": "main",
+        "updated_at": "2026-11-06T07:02:58.241983+00:00"
+      }
+    }
+  ]
+}

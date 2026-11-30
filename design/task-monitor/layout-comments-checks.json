@@ -1,0 +1,42 @@
+[
+  {
+    "viewport": 938,
+    "width": 938,
+    "taskInSteps": true,
+    "taskBeforeHeading": true,
+    "filesLast": true,
+    "listHeight": 368.25,
+    "errors": [],
+    "filesOpen": true
+  },
+  {
+    "viewport": 1440,
+    "width": 1440,
+    "taskInSteps": true,
+    "taskBeforeHeading": true,
+    "filesLast": true,
+    "listHeight": 391.25,
+    "errors": [],
+    "filesOpen": true
+  },
+  {
+    "viewport": 375,
+    "width": 375,
+    "taskInSteps": true,
+    "taskBeforeHeading": true,
+    "filesLast": true,
+    "listHeight": 0,
+    "errors": [],
+    "filesOpen": true
+  },
+  {
+    "viewport": 812,
+    "width": 812,
+    "taskInSteps": true,
+    "taskBeforeHeading": true,
+    "filesLast": true,
+    "listHeight": 4971,
+    "errors": [],
+    "filesOpen": true
+  }
+]

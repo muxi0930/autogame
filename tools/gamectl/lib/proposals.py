@@ -41,7 +41,7 @@ class Proposals:
             path = self.directory(state) / f"{proposal['proposal_id']}.json"
             write_json(path, proposal)
             path.with_suffix(".diff").write_text(proposal["diff"], encoding="utf-8")
-            return {"proposal_path": str(path), "proposal": proposal}
+            return {"proposal_path": self.sessions.reference(path), "proposal": proposal}
 
     def decide(self, sid, proposal_id, data):
         with self.sessions.locked(sid, active=False) as state:

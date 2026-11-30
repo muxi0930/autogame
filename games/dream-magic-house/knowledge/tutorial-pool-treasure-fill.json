@@ -1,0 +1,25 @@
+{
+  "id": "tutorial-pool-treasure-fill",
+  "statement": "金燦燦的寶藏任务中连续点击泳池内的金币堆/宝箱可收集宝藏，进度0/6→6/6（金币2615→4015、体力99995→99969）；6/6并跳过剧情后泳池自动注满蓝色水并出现完成字幕，即泳池修复完成。",
+  "status": "probable",
+  "applicable_conditions": {
+    "scene": "泳池宝藏收集与注水",
+    "game_version": "2.89.0",
+    "task": "金燦燦的寶藏"
+  },
+  "experiments": [
+    "experiment-117444f3efa24d4c"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 1,
+  "evidence": [
+    "games/dream-magic-house/traces/session-dc61a57b6b2c4273/observation-77771248264b442f.json",
+    "games/dream-magic-house/traces/session-dc61a57b6b2c4273/action-a22ffa3af5084881.json",
+    "games/dream-magic-house/traces/session-dc61a57b6b2c4273/observation-d9886baad61849b9.json",
+    "games/dream-magic-house/traces/session-dc61a57b6b2c4273/observation-77771248264b442f.jpg",
+    "games/dream-magic-house/traces/session-dc61a57b6b2c4273/observation-d9886baad61849b9.jpg"
+  ],
+  "updated_at": "2026-11-06T04:16:25.555897+00:00",
+  "revision": 1
+}

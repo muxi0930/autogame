@@ -42,7 +42,7 @@ class MapTests(Harness):
         experiments, observations = [], []
         for _ in range(2):
             before = self.observe()
-            action = self.controller.action(self.sid, "tap", {"x": 1, "y": 1}, observe=True)
+            action = self.controller.action(self.sid, "tap", {"x": 1, "y": 1}, observe=True, coordinate_space="native")
             self.annotate(action, action=action)
             experiment = self.records.experiment(self.sid, {
                 "hypothesis": "a connects to b", "conditions": conditions, "result": "supported",

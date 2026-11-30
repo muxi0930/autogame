@@ -32,9 +32,13 @@ class Sessions:
     def load(self, sid):
         pointer = read_json(self.runtime / "sessions" / f"{identifier(sid)}.json")
         state = read_json(pointer["path"])
-        if Path(state["root"]) != self.root:
+        if Path(pointer["path"]).resolve() != self.trace_dir(state) / "session.json":
             raise GamectlError("WRONG_PROJECT", "会话属于另一个项目")
         return state
+
+    def reference(self, path):
+        """Persist project-local references independently of the checkout location."""
+        return Path(path).resolve().relative_to(self.root).as_posix()
 
     def trace_dir(self, state):
         return self.root / "games" / state["game_id"] / "traces" / state["session_id"]
@@ -51,24 +55,26 @@ class Sessions:
         append_json(self.trace_dir(state) / "events.jsonl", event)
         return event
 
-    def check(self, state):
-        if self.stop_path(state["session_id"]).exists():
-            raise GamectlError("STOPPED", "本轮已请求停止")
-        if state["status"] != "active":
-            raise GamectlError("SESSION_ENDED", "本轮已经结束")
-        if time.time() >= state["deadline_epoch"]:
-            raise GamectlError("DEADLINE", "本轮总时限已到")
+    def check(self, state, *, record_only=False):
+        # Saved evidence may be finalized after cancellation; device work may not.
+        if not record_only:
+            if self.stop_path(state["session_id"]).exists():
+                raise GamectlError("STOPPED", "本轮已请求停止")
+            if state["status"] != "active":
+                raise GamectlError("SESSION_ENDED", "本轮已经结束")
+            if time.time() >= state["deadline_epoch"]:
+                raise GamectlError("DEADLINE", "本轮总时限已到")
         owner = read_json(self.runtime / "owners.json").get(state["device_id"])
         if owner != state["session_id"]:
             raise GamectlError("NOT_OWNER", "会话已失去设备控制权")
 
     @contextmanager
-    def locked(self, sid, *, active=True):
+    def locked(self, sid, *, active=True, record_only=False):
         state = self.load(sid)
         with file_lock(self.device_lock(state["device_id"])):
             state = self.load(sid)
             if active:
-                self.check(state)
+                self.check(state, record_only=record_only)
                 if state.get("controller_actor", "main") != os.environ.get("GAMECTL_ACTOR", "main"):
                     raise GamectlError("WRONG_CONTROLLER", "设备已交接其他执行者；等待显式归还控制权")
             yield state
@@ -103,7 +109,7 @@ class Sessions:
                     raise GamectlError("GAME_OWNED", "该游戏已有活动会话")
                 start = time.time()
                 sid = new_id("session")
-                state = {"schema_version": 1, "root": str(self.root), "game_id": game,
+                state = {"schema_version": 1, "root": ".", "game_id": game,
                          "session_id": sid, "device_id": device, "package_name": manifest["package_name"],
                          "game_version": manifest.get("game_version"), "status": "active",
                          "started_at": stamp(start), "started_epoch": start,

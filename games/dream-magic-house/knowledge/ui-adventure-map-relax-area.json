@@ -1,0 +1,26 @@
+{
+  "id": "ui-adventure-map-relax-area",
+  "statement": "放鬆時間(taskId:122803)：点子任务行goto后会显示橙色虚线与白色光点，光点引导到铁门；点击铁门出现蓝色气泡26，点击气泡后任务完成；进度页出现領取，点击后进度3%→4%。地图可通过左右拖动平移，用来查看被墙挡住的房间。",
+  "status": "probable",
+  "applicable_conditions": {
+    "game_version": "2.89.0",
+    "scene": "adventure-map",
+    "map": "鬼怪監獄",
+    "task": "放鬆時間"
+  },
+  "experiments": [
+    "experiment-cdd318cb957e4314"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 1,
+  "evidence": [
+    "games/dream-magic-house/traces/session-38dd9d6343d84ca7/observation-e0648672d1404450.json",
+    "games/dream-magic-house/traces/session-38dd9d6343d84ca7/action-2f6d57c7be724fa0.json",
+    "games/dream-magic-house/traces/session-38dd9d6343d84ca7/observation-4ac72b8b2ddf444b.json",
+    "games/dream-magic-house/traces/session-38dd9d6343d84ca7/observation-e0648672d1404450.jpg",
+    "games/dream-magic-house/traces/session-38dd9d6343d84ca7/observation-4ac72b8b2ddf444b.jpg"
+  ],
+  "updated_at": "2026-11-06T06:22:45.765355+00:00",
+  "revision": 1
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "direction": 1,
+    "width": 1440,
+    "errors": [],
+    "dimensions": {
+      "viewport": 1440,
+      "width": 1440,
+      "broken": []
+    },
+    "small": [],
+    "bodySmall": [],
+    "lowContrast": [],
+    "eyebrows": [],
+    "dots": 10,
+    "arrows": 0
+  },
+  {
+    "direction": 1,
+    "width": 375,
+    "errors": [],
+    "dimensions": {
+      "viewport": 375,
+      "width": 375,
+      "broken": []
+    },
+    "small": [],
+    "bodySmall": [],
+    "lowContrast": [],
+    "eyebrows": [],
+    "dots": 6,
+    "arrows": 0
+  },
+  {
+    "direction": 1,
+    "width": 812,
+    "errors": [],
+    "dimensions": {
+      "viewport": 812,
+      "width": 812,
+      "broken": []
+    },
+    "small": [],
+    "bodySmall": [],
+    "lowContrast": [],
+    "eyebrows": [],
+    "dots": 10,
+    "arrows": 0
+  },
+  {
+    "direction": 2,
+    "width": 1440,
+    "errors": [],
+    "dimensions": {
+      "viewport": 1440,
+      "width": 1440,
+      "broken": []
+    },
+    "small": [],
+    "bodySmall": [],
+    "lowContrast": [],
+    "eyebrows": [],
+    "dots": 1,
+    "arrows": 0
+  },
+  {
+    "direction": 2,
+    "width": 375,
+    "errors": [],
+    "dimensions": {
+      "viewport": 375,
+      "width": 375,
+      "broken": []
+    },
+    "small": [],
+    "bodySmall": [],
+    "lowContrast": [],
+    "eyebrows": [],
+    "dots": 1,
+    "arrows": 0
+  },
+  {
+    "direction": 2,
+    "width": 812,
+    "errors": [],
+    "dimensions": {
+      "viewport": 812,
+      "width": 812,
+      "broken": []
+    },
+    "small": [],
+    "bodySmall": [],
+    "lowContrast": [],
+    "eyebrows": [],
+    "dots": 1,
+    "arrows": 0
+  },
+  {
+    "direction": 3,
+    "width": 1440,
+    "errors": [],
+    "dimensions": {
+      "viewport": 1440,
+      "width": 1440,
+      "broken": []
+    },
+    "small": [],
+    "bodySmall": [],
+    "lowContrast": [],
+    "eyebrows": [],
+    "dots": 20,
+    "arrows": 0
+  },
+  {
+    "direction": 3,
+    "width": 375,
+    "errors": [],
+    "dimensions": {
+      "viewport": 375,
+      "width": 375,
+      "broken": []
+    },
+    "small": [],
+    "bodySmall": [],
+    "lowContrast": [],
+    "eyebrows": [],
+    "dots": 18,
+    "arrows": 0
+  },
+  {
+    "direction": 3,
+    "width": 812,
+    "errors": [],
+    "dimensions": {
+      "viewport": 812,
+      "width": 812,
+      "broken": []
+    },
+    "small": [],
+    "bodySmall": [],
+    "lowContrast": [],
+    "eyebrows": [],
+    "dots": 20,
+    "arrows": 0
+  }
+]

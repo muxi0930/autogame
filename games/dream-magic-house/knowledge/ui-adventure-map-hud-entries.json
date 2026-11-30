@@ -1,0 +1,31 @@
+{
+  "id": "ui-adventure-map-hud-entries",
+  "statement": "鬼怪監獄冒险地图底部HUD：左侧三个入口依次为黄星卡片=積分任務、纸笔=每日任務、蓝色徽章=公會（截图约30/97/160,322）；右侧红书=佳節風物錄收藏（约450,325）；其余为蜂蜜、背包与地图入口。左列另有活动/故事图标，其中带倒计时的书本图标为主线与故事推进入口。",
+  "status": "probable",
+  "applicable_conditions": {
+    "game_version": "2.89.0",
+    "scene": "adventure-map",
+    "map": "鬼怪監獄"
+  },
+  "experiments": [
+    "experiment-1f0ed4906c7a4894",
+    "experiment-bda3e87dfca642dc"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 2,
+  "evidence": [
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/observation-349e62c689724f2f.json",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/action-7a61aea74fc9491e.json",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/observation-2bc192a4e6284354.json",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/observation-349e62c689724f2f.jpg",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/observation-2bc192a4e6284354.jpg",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/observation-5b44176a75974e91.json",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/action-a32f5a9b4e4749eb.json",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/observation-a7018c104df540c1.json",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/observation-5b44176a75974e91.jpg",
+    "games/dream-magic-house/traces/session-edf246b8f3804eec/observation-a7018c104df540c1.jpg"
+  ],
+  "updated_at": "2026-11-06T05:12:22.875251+00:00",
+  "revision": 1
+}

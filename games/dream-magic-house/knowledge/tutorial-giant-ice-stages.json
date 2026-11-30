@@ -1,0 +1,25 @@
+{
+  "id": "tutorial-giant-ice-stages",
+  "statement": "新手找到神秘人路径的三格巨型冰块需分阶段消除；首阶段按钮32能量，点击后体力76降至44、冰块缩为两格，下一阶段显示24。不能把一次点击当成整块冰已清除。后续本次观察费用依次24、16并最终触发神秘人剧情；仅单个对象经历，不推广所有冰块。",
+  "status": "probable",
+  "applicable_conditions": {
+    "game_version": "2.89.0",
+    "object": "新手找到神秘人路径的巨型冰块",
+    "stage": "首阶段三格"
+  },
+  "experiments": [
+    "experiment-5fda4e6172414230"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 1,
+  "evidence": [
+    "games/dream-magic-house/traces/session-ec1672ed4acd4aa2/observation-9d08209dfe9a4d60.json",
+    "games/dream-magic-house/traces/session-ec1672ed4acd4aa2/action-a5ef66a08bef48c7.json",
+    "games/dream-magic-house/traces/session-ec1672ed4acd4aa2/observation-cbb56aac84cf4ef7.json",
+    "games/dream-magic-house/traces/session-ec1672ed4acd4aa2/observation-9d08209dfe9a4d60.jpg",
+    "games/dream-magic-house/traces/session-ec1672ed4acd4aa2/observation-cbb56aac84cf4ef7.jpg"
+  ],
+  "updated_at": "2026-11-05T13:43:41.441592+00:00",
+  "revision": 1
+}

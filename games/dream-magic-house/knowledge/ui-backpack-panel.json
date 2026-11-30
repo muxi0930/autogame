@@ -1,0 +1,24 @@
+{
+  "id": "ui-backpack-panel",
+  "statement": "点击底栏橙色背包图标（截图像素约548,330）打开背包；顶部5个分类标签页，内容为5列材料格，每格显示图标与持有数量，右上X关闭。",
+  "status": "probable",
+  "applicable_conditions": {
+    "scene": "main-hub",
+    "action": "tap-bottom-backpack"
+  },
+  "experiments": [
+    "experiment-e3bcf9901bec4868"
+  ],
+  "game_id": "dream-magic-house",
+  "game_version": "2.89.0",
+  "verified_count": 1,
+  "evidence": [
+    "games/dream-magic-house/traces/session-8661653c27a64abc/observation-8d991dec079b4dd4.json",
+    "games/dream-magic-house/traces/session-8661653c27a64abc/action-1529c5b368dd43ae.json",
+    "games/dream-magic-house/traces/session-8661653c27a64abc/observation-8cc2367b27954669.json",
+    "games/dream-magic-house/traces/session-8661653c27a64abc/observation-8d991dec079b4dd4.jpg",
+    "games/dream-magic-house/traces/session-8661653c27a64abc/observation-8cc2367b27954669.jpg"
+  ],
+  "updated_at": "2026-11-06T04:36:37.686912+00:00",
+  "revision": 1
+}
